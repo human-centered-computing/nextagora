@@ -1,0 +1,80 @@
+# NextAgora
+
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> Forschung, Artikel, Diskussionen, Vorlagen und Vorschläge wurden aus dem Framework übernommen; die Quellhistorie bleibt dort erhalten. Forschungsentwürfe sind keine validierten Erkenntnisse.
+>
+> [Quellspezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md) · [Planung und Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+**Von Ideen zu Geschichten, von Geschichten zu Erkenntnissen – und von Erkenntnissen zu Forschung und Umsetzung.**
+
+NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb von NextLife. Ideen, wissenschaftliche Fragen, Artikelentwürfe und Projektvorschläge werden hier gesammelt, kritisch geprüft und gemeinsam weiterentwickelt.
+
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
+- [Framework-Repository-Katalog](https://github.com/human-centered-computing/nextlife-framework/blob/main/README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework-Spezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextKnowledge/README.de.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework-Spezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.de.md)
+
+## Warum der Name „Agora“?
+
+In antiken griechischen Städten war die **Agora** ein öffentlicher Treffpunkt für Versammlungen, gesellschaftliche Debatten, Austausch, Handel und das tägliche Leben. **NextAgora** überträgt diesen Gedanken in die digitale Welt von NextLife: einen gemeinsamen Raum, in dem Menschen und KI-Systeme zusammen nachdenken, Vorschläge diskutieren, Beiträge dokumentieren und Ideen zu wissenschaftlicher Forschung oder verantwortungsvoll umsetzbaren Projekten weiterentwickeln. Anders als in einem gewöhnlichen Forum bleiben Begründungen, Gegenpositionen und Beiträge nachvollziehbar festgehalten.
+
+## Zwei sich ergänzende Umgebungen
+
+**NextAgora – Ort für Diskussion und Weiterentwicklung.** Vorschläge werden begründet, kontrovers diskutiert, anhand von Quellen geprüft und unter rechtlichen sowie ethischen Gesichtspunkten überarbeitet.
+
+**[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) – narratives Gedankenlabor.** Ausgewählte Ideen lassen sich als Geschichten, alternative Szenarien, verknüpfte Erzählknoten und Entscheidungen von Beobachtenden erkunden. Die dortigen Zentren HUMAN, LIGHT und DARK ermöglichen unterschiedliche Blickwinkel auf denkbare Konsequenzen.
+
+[**Human-Centered Universe online erkunden**](https://human-centered-computing.github.io/human-centered-universe/) · [Projektbeschreibung lesen](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
+
+Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen hervorgehen. **Eine fiktive Entwicklung beweist jedoch nicht, dass eine Idee in der Wirklichkeit funktioniert oder scheitert.** Dafür sind Forschung, Prototypen, geeignete Prüfverfahren und empirische Evaluation erforderlich.
+
+## Der iterative Lernkreislauf
+
+1. **Diskutieren:** Mit einer Frage oder einem menschlichen Bedarf in einem Themenordner unter [discussions](discussions/README.de.md) beginnen und Belege, Gegenargumente sowie offene Fragen erhalten.
+2. **Idee formulieren:** Ein ausreichend begründeter Vorschlag wird mit Annahmen und offenen Fragen unter [ideas](ideas/README.de.md) dokumentiert und mit der Ursprungsdiskussion verknüpft.
+3. **Gedankenexperimente nutzen:** Bei Bedarf Szenarien im Human-Centered Universe erkunden, ohne Fiktion als empirischen Nachweis zu behandeln.
+4. **Auswerten und verbessern:** Links zu HCU-Geschichten, Annahmen und Erkenntnisse im README des jeweiligen Themas oder einer Diskussionsnotiz dokumentieren und zur Idee zurückführen.
+5. **Ergebnisse entwickeln:** Wissenschaftliche Texte unter [article](article/README.de.md) und/oder Umsetzungsprojekte unter [projects](projects/README.de.md) erstellen, mit Rückverweisen zur Diskussion.
+6. **Erneut prüfen:** Belege, Kritik und Tests berücksichtigen. Bei ausreichender Reife und geklärten Zugangsrechten kann GitHub Discussions für eine breitere Beteiligung genutzt werden.
+
+**Der Prozess ist ein Lernkreislauf und keine einmalige Abfolge.**
+
+## Arbeitsbereiche
+
+- [Ideen](ideas/README.md)
+- [Diskussionen](discussions/README.md)
+- [Arbeit und Beiträge](discussions/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
+- [Partizipative Governance](discussions/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
+- [Menschenzentrierte Wirkungsbewertung](discussions/human-centered-impact-assessment/README.de.md) — drittes Thema zur tatsächlichen menschlichen Wirkung, zu Rechten, Schäden und erforderlichen Korrekturen.
+- [Artikelentwicklung](article/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
+- [Projekte](projects/README.md)
+
+## Standard für Ordner- und Projektdokumentation
+
+**Jeder neue Ordner unter NextAgora** muss eine eigene `README.md` enthalten. Sie beschreibt **Zweck**, Inhalte, Nutzung und Verantwortliche des Ordners. Jeder neue Ordner wird in der README seines übergeordneten Verzeichnisses verlinkt. Englisch ist die maßgebliche Dokumentationssprache; `README.de.md`, `README.tr.md` und `README.ar.md` werden als Übersetzungen ergänzt. Undokumentierte oder leere Ordner werden nicht angelegt.
+
+**Jedes Projekt** erhält einen eigenen Ordner unter [projects](projects/README.de.md) mit einem kurzen, eindeutigen Namen in Kleinbuchstaben und `kebab-case` (z. B. `projects/citizen-feedback/`). Eine `README.md` auf Basis der [Projektvorlage](projects/PROJECT_TEMPLATE.de.md) erläutert Ziel, Umfang, Verantwortliche, Status, verknüpfte Ideen, Diskussionen, Forschung und Szenarien sowie Beiträge. Neue Projekte werden im [Projektverzeichnis](projects/README.de.md) eingetragen. Ideen und Diskussionen bleiben in ihren jeweiligen Arbeitsbereichen und werden verlinkt statt dupliziert.
+
+**Artikelstandard:** Jeder wissenschaftliche Artikel wird im eigenen Verzeichnis `article/<article-slug>/` mit erklärender README, Manuskript, Quellen, nachgewiesenen Beiträgen und Verweisen auf die Diskussionen seines Ursprungsthemas erarbeitet. Jeder Artikel wird im [Artikelverzeichnis](article/README.de.md) aufgeführt und relevante Ergebnisse werden beim Ursprungsthema verlinkt. Zuerst wird im Themenordner gearbeitet; eine breitere GitHub-Discussions-Runde ist erst bei hinreichender Reife vorgesehen.
+
+Ordner, README-Dateien und Verzeichniseinträge werden derzeit manuell in GitHub angelegt und gepflegt; eine automatische Synchronisierung ist nicht implementiert.
+
+## Grundsätze
+
+- Jede wichtige Idee erhält eine stabile Kennung und Links zu Diskussionen, Geschichten, Artikeln und Projekten.
+- Ursprung und spätere Beiträge werden getrennt dokumentiert; siehe [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md).
+- Abweichende Ansichten, Unsicherheit und Entscheidungen bleiben nachvollziehbar.
+- Narrative Überlegungen werden von empirisch überprüften Ergebnissen getrennt.
+- Vertrauliche Inhalte werden ohne entsprechende Freigaben nicht in öffentlich zugänglichen HCU-Geschichten veröffentlicht.
+- Freigegebene Umsetzungsaufgaben können später über [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) verfolgt werden.
+
+**Status:** Dokumentations- und Verzeichnisstruktur vorhanden; automatische HCU-Synchronisierung, Veröffentlichung und Projektübertragung sind noch nicht implementiert.
