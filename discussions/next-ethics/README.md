@@ -17,3 +17,7 @@
 **Example for debate:** Feedback collected to improve a service could help identify accessibility barriers. Reusing named feedback to rank staff is a different purpose and may create new risks. Consider the best arguments on both sides, alternatives, and who should have a say. Use fictional or anonymized cases; do not post actual personal records.
 
 Record proposals, counterarguments, evidence and unresolved points. Agreed operational proposals can be reviewed in [NextData's analysis](https://github.com/human-centered-computing/nextroadmap/blob/main/NextData/ANALYSIS.md), without treating discussion as authorization. See the [discussion index](../README.md).
+
+### Open question: Can blockchain support person-by-person approvals?
+
+How could a person use a verifiable approval system to confirm an exact decision or declaration, without exposing personal data or a secret ballot? Compare secure e-signatures and a restricted signed audit trail with optional permissioned blockchain evidence. Ask what proves identity and intent, who can authorize, what a ledger independently adds, what must stay off-chain, and how disputes, revocation and outages should be handled. Start with fictional examples and preserve objections. This is an open question, not a decision to use blockchain. [NextApproval analysis (draft)](https://github.com/human-centered-computing/nextroadmap/pull/59).
