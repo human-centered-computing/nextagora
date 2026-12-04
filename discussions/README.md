@@ -12,6 +12,10 @@ Record arguments, counterarguments, evidence, stakeholder positions, unresolved 
 
 Each topic and subtopic must have a descriptive README explaining its purpose, research questions, contributors/maintenance responsibility (if assigned), source records and next steps. Use a separate named Markdown note for an extensive individual question when needed. The README is an index and current summary, not a raw conversation transcript. GitHub Discussions may be enabled later for broader debate after appropriate access and privacy review; no such feature is assumed active.
 
+### Handoff to NextRoadmap
+
+Use NextAgora for uncertainties, conflicting assumptions and topics still under discussion. When a point becomes clear enough to act on or review, record what was resolved, why, what remains disputed and the source discussion link. Transfer that bounded conclusion or decision into the relevant NextRoadmap analysis, clearly labeled as proposed or approved. Leave unresolved questions here; do not transfer them as settled facts.
+
 ### Topic directory
 
 - [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md) · [AR](effort-and-contribution/README.ar.md)
