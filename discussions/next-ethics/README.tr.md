@@ -9,3 +9,7 @@
 Erişim izni olsa bile, bir veriyi yeni bir amaç için kullanmak ne zaman doğru? Beklenen faydayı, olası zararı, en az veriyle çözüm seçeneklerini, anonimleştirmenin sınırlarını ve kişilerin itiraz hakkını konuşalım. Örneğin hizmeti iyileştirmek amacıyla verilen geri bildirimler çalışanları puanlamak için kullanılmalı mı? Gerçek kişisel kayıt paylaşmadan görüşleri, karşı görüşleri ve açık soruları kaydedelim.
 
 Uygulamaya dönük öneriler ayrıca [NextData analizinde](https://github.com/human-centered-computing/nextroadmap/blob/main/NextData/ANALYSIS.md) değerlendirilir. [Tartışma dizini](../README.md).
+
+### Açık soru: Blockchain kişi bazında onayları destekleyebilir mi?
+
+Bir kişi, kimliğini ya da gizli oy tercihini açığa çıkarmadan belirli bir karar veya beyanı doğrulanabilir biçimde nasıl onaylayabilir? E-imzayı ve imzalı denetim kaydını, isteğe bağlı izinli blockchain kanıtıyla karşılaştıralım. Kimlik, irade, yetki, iptal, itiraz ve kesintileri ayrı tartışalım; örnekler hayalî olsun. Bu, henüz bir teknoloji kararı değil. [NextApproval analiz taslağı](https://github.com/human-centered-computing/nextroadmap/pull/59).
