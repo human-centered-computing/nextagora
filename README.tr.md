@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[Human-Centered Universe'ü keşfet](https://human-centered-computing.github.io/human-centered-universe/)**
+
 > Araştırmalar, makaleler, tartışmalar, şablonlar ve öneriler Framework'ten aktarıldı; kaynak geçmişi orada korunur. Araştırma taslakları doğrulanmış bulgular değildir.
 >
 > [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
@@ -36,6 +38,25 @@ NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çal�
 [**Human-Centered Universe canlı uygulaması**](https://human-centered-computing.github.io/human-centered-universe/) · [Projenin ana açıklaması](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
 
 Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayımlar NextAgora'ya geri taşınır. **Bir hikâyenin sonucu, fikrin gerçekte doğru ya da yanlış olduğunun bilimsel kanıtı değildir.** Gerçek uygulanabilirlik için araştırma, prototip, etik değerlendirme ve saha testleri gereklidir.
+
+## İnsan merkezli geri bildirim, karar ve doğrulanmış etki
+
+NextAgora **tartışma ve bilimsel değerlendirme katmanıdır**; kişisel geri bildirimlerin, oyların veya operasyonel etki verilerinin tutulduğu ana sistem değildir. NextLife tasarımında görevler ayrıdır:
+
+1. **[NextVoice](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice)** sorun, öneri, teşekkür ve uygun şekilde toplanan insan merkezli etki verilerini alır. Geri bildirim **bilgilendirme ve kapatma**, **görevlendirme** veya **tekrarlayan eksikliğin projeye dönüştürülmesi** yollarından birine gidebilir. Bunlar çözümün gerçekleştiği anlamına gelmez.
+2. **[NextVote](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVote)** belirli kişilerin veya grupların görüşlerinin alınmasını ve yapılandırılmış karar süreçlerini destekler. Oylama, temel hakların veya gerekli yetkili onayların yerine geçmez.
+3. **NextAgora** ihtiyaçları, kanıt ve karşı kanıtları, etkilenen kişileri, alternatifleri, etik paradoksları, hukuki sınırları ve belirsizlikleri tartışır.
+4. **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** uygun soruları birbirine bağlı hikâye ve düşünce deneylerine taşır. HUMAN / LIGHT / DARK değerleri ve okuyucu seçimleri **gerçek insan faydasının ölçümü değildir**.
+5. **[NextRoadmap](https://github.com/human-centered-computing/nextroadmap)** gerekçeli analizi planlama ve inceleme için kaydeder. Önerilen **NextHuman** insan merkezli yapay zekâ denetimi ve **NextCouncil** insan gözetimi tasarımda destekleyici rollerdir; çalışır entegrasyon olarak sunulmaz.
+6. Onaylanan işler NextTask / NextDeveloper gibi uygulama süreçlerine aktarılabilir. **[NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult)** yapılan değişikliğin **kime, ne ölçüde, hangi kanıtla** yarar sağladığını; anonimleştirme, yöntem ve sınırlılıkları açıklayarak ortaya koymayı hedefler.
+
+**Döngü kapanmaz:** Beklenmedik, zararlı veya belirsiz sonuçlar yeni sorular olarak NextAgora'ya döner. Yapılan iş sayısı, tamamlanmış görev, kurgusal hikâye veya yapay zekâ puanı tek başına insan faydasını kanıtlamaz.
+
+### Konu bazında izlenebilirlik
+
+Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan geri bildirim bağlantısı, etkilenen gruplar, başlangıç durumu, beklenen sonuç, karşıt hipotezler, kaynaklar, belirsizlik, etik ve hak riskleri, ilgili HCU hikâye kimlikleri, karar durumu, NextRoadmap analizi ve varsa etki değerlendirmesi bulunmalıdır. İçerik **öneri, kurgusal varsayım, araştırma bulgusu veya ölçülen sonuç** olarak açıkça etiketlenmelidir.
+
+**Entegrasyon durumu:** Bu bölüm modüller arası önerilen iş akışını açıklar; otomatik bağlantıların veya NextHuman / NextCouncil yapılarının çalıştığı iddia edilmez.
 
 ## Birlikte geliştirme döngüsü
 
