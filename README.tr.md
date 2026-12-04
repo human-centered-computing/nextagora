@@ -14,6 +14,12 @@
 
 NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
 
+## Mimari ve yol haritası kaynakları
+
+**Sorumluluk ayrımı:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) ortak mimariyi ve modül arayüzlerini belirler; [NextAgora mimari tanımı](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) bu modülün referansıdır. **Bağımsız NextAgora deposu** tartışma ve araştırma içeriğini yönetir. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ise analiz ve planlama için **esas kayıt yeridir**. İlgili analizler: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Fikrin analizle bağlantılanması uygulama onayı anlamına gelmez.
+
+Framework'te [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) bireysel geri bildirim; [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) toplu bilgi ve yetkili karar; [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) gerçek insan etkisinin kanıta dayalı değerlendirilmesi için tanımlanmıştır. **Human-Centered Universe ilişkili bağımsız bir hikâye projesidir; Framework uygulama modülü değildir.** Hikâye, tartışma, analiz ve kanıtları ayrı kimlikleriyle ilişkilendir. Bağlantılar **çalışan otomatik entegrasyonun kanıtı değildir**.
+
 ## Depo ve modül bağımlılıkları
 
 - **Bağımsız ürün deposu:** [NextAgora](https://github.com/human-centered-computing/nextagora)
