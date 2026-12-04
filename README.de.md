@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[Human-Centered Universe erkunden](https://human-centered-computing.github.io/human-centered-universe/)**
+
 > Forschung, Artikel, Diskussionen, Vorlagen und Vorschläge wurden aus dem Framework übernommen; die Quellhistorie bleibt dort erhalten. Forschungsentwürfe sind keine validierten Erkenntnisse.
 >
 > [Quellspezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md) · [Planung und Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
@@ -36,6 +38,25 @@ In antiken griechischen Städten war die **Agora** ein öffentlicher Treffpunkt 
 [**Human-Centered Universe online erkunden**](https://human-centered-computing.github.io/human-centered-universe/) · [Projektbeschreibung lesen](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
 
 Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen hervorgehen. **Eine fiktive Entwicklung beweist jedoch nicht, dass eine Idee in der Wirklichkeit funktioniert oder scheitert.** Dafür sind Forschung, Prototypen, geeignete Prüfverfahren und empirische Evaluation erforderlich.
+
+## Menschenzentriertes Feedback, Entscheidungen und überprüfbare Wirkung
+
+NextAgora ist der **Diskussions- und Forschungsraum**, nicht das führende System für personenbezogenes Feedback, Abstimmungen oder Wirkungsdaten. Im NextLife-Konzept sind die Rollen getrennt:
+
+1. **[NextVoice](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice)** nimmt Probleme, Vorschläge, Dank und datenschutzgerecht erhobene Wirkungsinformationen auf. Mögliche Wege: **Auskunft und Abschluss**, **Zuweisung zur Bearbeitung** oder **Bündelung wiederkehrender Defizite zu einem Projekt**.
+2. **[NextVote](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVote)** dient der strukturierten Beteiligung definierter Gruppen. Eine Abstimmung ersetzt weder Grundrechte noch notwendige Genehmigungen.
+3. **NextAgora** prüft Fragen, Belege und Gegenbelege, Betroffene, Alternativen, ethische Paradoxien, rechtliche Grenzen und Unsicherheiten.
+4. **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** untersucht geeignete Fragen anhand verknüpfter Geschichten und Gedankenexperimente. HUMAN / LIGHT / DARK und Leserentscheidungen sind **keine Messwerte für tatsächlichen menschlichen Nutzen**.
+5. **[NextRoadmap](https://github.com/human-centered-computing/nextroadmap)** hält begründete Analysen zur Planung und Prüfung fest. Die vorgeschlagenen Rollen **NextHuman** (KI-gestützte menschenzentrierte Prüfung) und **NextCouncil** (menschliche Aufsicht) gelten nicht als implementierte Integrationen.
+6. Freigegebene Arbeiten können an NextTask / NextDeveloper übergehen. **[NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult)** soll später anhand von Belegen, Methodik, Grenzen und anonymisierten Ergebnissen zeigen, **wem eine Änderung in welchem Ausmaß genutzt hat**.
+
+**Rückkopplung:** Unklare, schädliche oder widersprüchliche Ergebnisse werden als neue Fragen in NextAgora diskutiert. Erledigte Aufgaben, narrative Szenarien und KI-Scores belegen keinen realen menschlichen Nutzen.
+
+### Nachvollziehbarkeit je Thema
+
+Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerecht referenziertes Feedback, Betroffene, Ausgangslage, Ziel, Gegenhypothesen, Belege, Unsicherheiten, Rechte- und Ethikrisiken, HCU-Story-IDs, Entscheidung, NextRoadmap-Eintrag und gegebenenfalls Wirkungsbewertung. Unterscheidet ausdrücklich **Vorschlag, fiktionale Hypothese, Forschungsergebnis und gemessene Wirkung**.
+
+**Stand:** Dies beschreibt einen geplanten modulübergreifenden Ablauf, keine nachgewiesene technische Integration.
 
 ## Der iterative Lernkreislauf
 
