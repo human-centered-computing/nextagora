@@ -9,3 +9,7 @@
 Wann ist eine neue Datennutzung gerechtfertigt, auch wenn der Zugriff technisch erlaubt ist? Diskutiert erwarteten Nutzen, mögliche Schäden, Datenminimierung, Grenzen der Anonymisierung und Möglichkeiten für Widerspruch. Beispiel: Darf Feedback zur Verbesserung eines Dienstes später für die Bewertung von Beschäftigten verwendet werden? Haltet Argumente, Gegenargumente und offene Fragen fest, ohne echte personenbezogene Datensätze zu veröffentlichen.
 
 Betriebliche Vorschläge werden in der [NextData-Analyse](https://github.com/human-centered-computing/nextroadmap/blob/main/NextData/ANALYSIS.md) gesondert geprüft. [Diskussionsübersicht](../README.md).
+
+### Offene Frage: Kann eine Blockchain personenbezogene Freigaben unterstützen?
+
+Wie lässt sich die Zustimmung einer berechtigten Person zu einer konkreten Fassung nachweisen, ohne personenbezogene Daten oder eine geheime Stimme offenzulegen? Vergleichen wir sichere elektronische Signaturen und signierte Prüfprotokolle mit optionalen Nachweisen in einer zugangsbeschränkten Blockchain. Diskutiert Identität, Willenserklärung, Befugnis, Widerruf, Widerspruch und Ausfälle anhand fiktiver Beispiele. Es ist keine Technologieentscheidung. [NextApproval-Analyseentwurf](https://github.com/human-centered-computing/nextroadmap/pull/59).
