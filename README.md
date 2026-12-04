@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[Explore Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
+
 > Research, articles, discussions, templates and proposals copied from the Framework with source history preserved there. Research drafts are not validated findings.
 >
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
@@ -36,6 +38,25 @@ In ancient Greek cities, the **agora** was a public gathering place for meetings
 [**Explore the live Human-Centered Universe**](https://human-centered-computing.github.io/human-centered-universe/) · [Read the HCU project README](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
 
 A story can reveal overlooked assumptions, conflicts, unintended consequences, or new questions. **A fictional outcome is not empirical proof that an idea will work or fail.** Research, prototyping, appropriate safeguards, and real-world evaluation are still required.
+
+## Human-centered feedback, decisions, and verified outcomes
+
+NextAgora is the **reasoning and research layer**, not the system of record for personal feedback, ballots, or operational impact data. In the wider NextLife design, the following modules have distinct responsibilities:
+
+1. **[NextVoice](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice)** gathers problems, suggestions, appreciation, and appropriately collected human-impact information. Feedback may lead to **information and closure**, **assignment for action**, or **a recurring deficiency consolidated into a project**. These are workflow options, not claims that a problem has been solved.
+2. **[NextVote](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVote)** supports structured consultation and decisions by a defined group. A vote does not by itself override rights, evidence, professional judgment, or required authorization.
+3. **NextAgora** critically examines the underlying question: evidence and counterevidence, affected people, alternative solutions, ethical paradoxes, legal constraints, assumptions, and unresolved disagreement.
+4. **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** can turn an appropriate question into linked narrative thought experiments. Reader choices and HUMAN / LIGHT / DARK weights explore perspectives; **they do not measure real-world impact**.
+5. **[NextRoadmap](https://github.com/human-centered-computing/nextroadmap)** receives a scoped, traceable analysis for planning and review. If applicable, human-centered AI review (proposed **NextHuman**) and accountable human governance (proposed **NextCouncil**) support scrutiny; neither is implied to be deployed here.
+6. **Implementation and evaluation** remain separate: approved work may move to operational modules such as NextTask / NextDeveloper; **[NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult)** is intended to explain *whether, how, for whom, and with what evidence* a change improved people's lives, using responsibly anonymized results and stated limitations.
+
+**Close the loop:** a surprising, harmful, disputed, or inconclusive result returns to NextAgora as a new question. Do not mistake an activity count, completed task, fictional scenario, or AI-generated score for demonstrated human benefit.
+
+### Minimum traceability for a topic
+
+Record the **question/idea ID**, originating discussion and feedback references (without exposing personal data), affected stakeholders, baseline and proposed outcome, competing hypotheses, evidence sources, uncertainty, ethical and rights risks, related HCU story IDs, review/decision status, NextRoadmap item, and evaluation links when they exist. Label each item **proposal, narrative hypothesis, research finding, or measured outcome**; do not conflate them.
+
+**Integration status:** This is a conceptual cross-module workflow and documentation convention. It does not assert that NextVoice, NextVote, NextResult, NextHuman, NextCouncil, or automated transfers are connected or operational.
 
 ## The learning loop
 
