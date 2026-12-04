@@ -46,6 +46,10 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 5. **Develop outputs** — work on scientific manuscripts under [article](article/README.md) and/or technical or organizational implementations under [projects](projects/README.md). Keep links to the source discussion and idea.
 6. **Revisit findings** — refine claims and proposals with evidence, criticism and real-world evaluation; GitHub Discussions may be used for wider participation after a topic has matured and access is reviewed.
 
+### From an open question to NextRoadmap analysis
+
+Bring unresolved questions and conflicting assumptions to NextAgora. Keep evidence, arguments, objections and uncertainty visible through the discussion. Once a proposal is sufficiently clear for review or a decision has been recorded, transfer the scoped conclusion, rationale, status and discussion link to the relevant [NextRoadmap analysis](https://github.com/human-centered-computing/nextroadmap). Unresolved points remain in NextAgora; record important dissent instead of implying consensus. A documented proposal is not implementation authorization.
+
 **The process is iterative, not a one-way pipeline.** Ideas may be revised, rejected, deferred, turned into multiple stories, or developed into multiple independent outputs.
 
 ## Workspace map
