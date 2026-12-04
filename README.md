@@ -14,6 +14,12 @@
 
 NextAgora is the collaborative thinking and research workspace of NextLife. It brings together ideas, structured discussions, scholarly inquiry, paper drafts, scenarios, and proposals for real-world projects. Its purpose is not just to store suggestions, but to improve them through reasoned dialogue, criticism, documentation, and iterative learning.
 
+## Architecture and planning sources
+
+**Source-of-truth boundaries:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) defines shared module responsibilities and integration conventions; its [NextAgora specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) defines this module architecturally. **This independent NextAgora repository** owns discussion and research content. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) is the canonical **analysis and planning** workspace, with [NextAgora plan NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) and [Human-Centered Universe plan HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). A linked idea is neither a decision nor implementation authorization.
+
+The Framework distinguishes [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) individual input, [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) group information and authorized decisions, and [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) evidence-based impact evaluation. **Human-Centered Universe is a related independent narrative project, not a Framework application module.** Its observer choices help explore possibilities but never replace verified results, independent review, or authorized implementation. Preserve links between a discussion, story, approved plan, and evidence without combining their separate records. All cross-repository connections here are documentation/design references, **not verified automatic integrations**.
+
 ## Repository and module dependencies
 
 - **Independent product repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
