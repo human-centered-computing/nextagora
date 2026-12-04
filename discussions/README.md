@@ -18,6 +18,8 @@ Each topic and subtopic must have a descriptive README explaining its purpose, r
 - [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md) · [AR](participatory-governance/README.ar.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md) — evaluate actual benefits, rights, fairness, harms and long-term outcomes of feedback, tasks, projects and votes. [TR](human-centered-impact-assessment/README.tr.md) · [DE](human-centered-impact-assessment/README.de.md) · [AR](human-centered-impact-assessment/README.ar.md)
 
+- [NextEthics](next-ethics/README.md) — open ethics discussions across NextLife, starting with Data Ethics. [TR](next-ethics/README.tr.md) · [DE](next-ethics/README.de.md) · [AR](next-ethics/README.ar.md)
+
 [Back to NextAgora](../README.md)
 
 **Status:** Workspace documentation; no research or implementation files have been migrated automatically.
