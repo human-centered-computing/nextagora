@@ -14,6 +14,12 @@
 
 NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb von NextLife. Ideen, wissenschaftliche Fragen, Artikelentwürfe und Projektvorschläge werden hier gesammelt, kritisch geprüft und gemeinsam weiterentwickelt.
 
+## Architektur und Roadmap als Referenzen
+
+**Zuständigkeiten:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) definiert die gemeinsame Architektur; die [NextAgora-Spezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md) beschreibt die Modulgrenzen. **Dieses eigenständige NextAgora-Repository** verwaltet Diskussion und Forschung. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ist die maßgebliche **Analyse- und Planungsquelle**; siehe [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) und [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Ein Analyse-Link genehmigt keine Entwicklung.
+
+Im Framework sind [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) für individuelles Feedback, [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) für Gruppeninformation und autorisierte Abstimmungen sowie [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) für belegte menschliche Auswirkungen vorgesehen. **Human-Centered Universe ist ein verbundenes unabhängiges Erzählprojekt und kein Framework-Anwendungsmodul.** Diskussion, Geschichte, Plan und Belege müssen getrennt und nachvollziehbar bleiben. **Keine dokumentierte Verbindung beweist eine laufende automatische Integration.**
+
 ## Repository und Modulabhängigkeiten
 
 - **Eigenständiges Produkt-Repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
