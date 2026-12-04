@@ -20,6 +20,10 @@ NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb vo
 
 Im Framework sind [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) für individuelles Feedback, [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) für Gruppeninformation und autorisierte Abstimmungen sowie [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) für belegte menschliche Auswirkungen vorgesehen. **Human-Centered Universe ist ein verbundenes unabhängiges Erzählprojekt und kein Framework-Anwendungsmodul.** Diskussion, Geschichte, Plan und Belege müssen getrennt und nachvollziehbar bleiben. **Keine dokumentierte Verbindung beweist eine laufende automatische Integration.**
 
+## Architekturverantwortung und maßgebliche Analysen
+
+Das [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) enthält die gemeinsame Architektur und [NextAgora-Modulspezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md); dieses eigenständige Repository verwaltet Diskussionen, Ideen, Artikel und Projektunterlagen. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ist die **maßgebliche Analyse- und Planungsquelle**: [NextAgora NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) und [Human-Centered Universe HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). HCU ist ein **verbundenes unabhängiges Kreativ- und Forschungsprojekt, kein Framework-Anwendungsmodul**. NextVoice erfasst individuelles Feedback, NextVote Gruppenbeteiligung, NextResult bewertet reale menschliche Auswirkungen. Diskussion, Geschichte, Plan und Evidenz bleiben getrennte Datensätze. **Die Verweise beweisen keine laufende Integration oder Implementierungsfreigabe.**
+
 ## Repository und Modulabhängigkeiten
 
 - **Eigenständiges Produkt-Repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
