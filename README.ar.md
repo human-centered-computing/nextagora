@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[استكشف Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
+
 > نُقلت الأبحاث والمقالات والمناقشات والقوالب والمقترحات من إطار العمل مع حفظ سجل المصدر فيه. ولا تُعد مسودات البحث نتائج مثبتة.
 >
 > [المواصفات المصدرية](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ar.md) · [التخطيط والتحليل](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
@@ -36,6 +38,25 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 [**استكشف Human-Centered Universe المباشر**](https://human-centered-computing.github.io/human-centered-universe/) · [اقرأ README مشروع HCU](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
 
 قد تكشف القصة افتراضات مغفلة أو تعارضات أو عواقب غير مقصودة أو أسئلة جديدة. **النتيجة الخيالية ليست دليلًا تجريبيًا على نجاح الفكرة أو فشلها.** لا يزال البحث والنماذج الأولية والضمانات الملائمة والتقييم الواقعي ضروريًا.
+
+## التغذية الراجعة والقرارات والأثر الإنساني القابل للتحقق
+
+تؤدي NextAgora دور **النقاش والبحث**، وليست قاعدة البيانات الأساسية للتغذية الراجعة الشخصية أو التصويت أو بيانات الأثر. تتوزع الأدوار في تصميم NextLife على النحو الآتي:
+
+1. **[NextVoice](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVoice)** يجمع المشكلات والاقتراحات والشكر وبيانات الأثر التي تُجمع بصورة مسؤولة. قد تؤدي الملاحظة إلى **التوضيح والإغلاق** أو **إسناد مهمة** أو **تحويل نقص متكرر إلى مشروع**؛ ولا تعني هذه المسارات تحقق الحل.
+2. **[NextVote](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextVote)** يدعم جمع آراء مجموعة محددة واتخاذ قرارات منظمة. لا يحل التصويت محل الحقوق أو الموافقات اللازمة.
+3. **NextAgora** يناقش الأدلة والأدلة المضادة والفئات المتأثرة والبدائل والمفارقات الأخلاقية والقيود القانونية وأوجه عدم اليقين.
+4. **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)** يحوّل الأسئلة المناسبة إلى قصص مترابطة وتجارب فكرية. أوزان HUMAN / LIGHT / DARK واختيارات القارئ **ليست قياساً للأثر البشري الحقيقي**.
+5. **[NextRoadmap](https://github.com/human-centered-computing/nextroadmap)** يسجل التحليلات المعللة للتخطيط والمراجعة. **NextHuman** المقترح لمراجعة الذكاء الاصطناعي من منظور إنساني و**NextCouncil** المقترح للإشراف البشري لا يُقدمان هنا بوصفهما تكاملاً منفذاً.
+6. يمكن أن تنتقل الأعمال المعتمدة إلى NextTask / NextDeveloper. ويهدف **[NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult)** إلى توضيح **من استفاد وإلى أي مدى وبأي دليل**، مع بيان المنهج والقيود والنتائج المجهولة الهوية.
+
+**حلقة مراجعة مستمرة:** النتائج الضارة أو المتنازع عليها أو غير الحاسمة تعود إلى NextAgora كسؤال جديد. إنجاز المهام والقصص الخيالية ودرجات الذكاء الاصطناعي لا تثبت وحدها المنفعة الإنسانية.
+
+### الحد الأدنى لتتبع كل موضوع
+
+سجّل **معرّف الفكرة/السؤال** والمناقشة الأصلية ومرجع الملاحظات دون كشف البيانات الشخصية، والفئات المتأثرة، وخط الأساس، والنتيجة المرجوة، والفرضيات المضادة، والمصادر، والشكوك، ومخاطر الحقوق والأخلاق، ومعرّفات قصص HCU، وحالة القرار، ورابط NextRoadmap، وتقييم الأثر إن وجد. ميّز صراحة بين **المقترح والفرضية السردية ونتيجة البحث والأثر المقاس**.
+
+**حالة التكامل:** يشرح هذا القسم سير عمل مقترحاً بين الوحدات، ولا يثبت تنفيذ الربط الآلي بينها.
 
 ## حلقة التعلم
 
