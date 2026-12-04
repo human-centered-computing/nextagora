@@ -20,6 +20,10 @@ NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çal�
 
 Framework'te [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) bireysel geri bildirim; [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) toplu bilgi ve yetkili karar; [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) gerçek insan etkisinin kanıta dayalı değerlendirilmesi için tanımlanmıştır. **Human-Centered Universe ilişkili bağımsız bir hikâye projesidir; Framework uygulama modülü değildir.** Hikâye, tartışma, analiz ve kanıtları ayrı kimlikleriyle ilişkilendir. Bağlantılar **çalışan otomatik entegrasyonun kanıtı değildir**.
 
+## Mimari sorumluluklar ve esas analizler
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) ortak mimariyi ve [NextAgora modül tanımını](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) barındırır; bu bağımsız depo ise fikir, tartışma, makale ve proje belgelerini yönetir. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) **analiz ve planlamanın esas kayıt yeridir**. İlgili analizler: [NextAgora NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [Human-Centered Universe HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). HCU, Framework'ün uygulama modülü değil, **ilişkili bağımsız yaratıcı araştırma projesidir**. NextVoice bireysel girdi, NextVote toplu katılım, NextResult gerçek insan etkisi değerlendirmesi için tanımlanmıştır. Tartışma, hikâye, plan ve kanıt ayrı kayıtlardır. **Bağlantılar çalışan entegrasyon veya geliştirme yetkisi anlamına gelmez.**
+
 ## Depo ve modül bağımlılıkları
 
 - **Bağımsız ürün deposu:** [NextAgora](https://github.com/human-centered-computing/nextagora)
