@@ -15,3 +15,5 @@ Beğeni ve gönderi sayısını kamuoyu saymayın. Özel paylaşımları almayı
 Agora’da yol `Next Agora / Konu`; sosyal medyada tekil etiket `#NextAgoraKonu` biçimindedir. Dört dil aynı etikete bağlanır. Raporda katılımın neleri değiştirdiğini gerekçesiyle açıklayın. Otomatik takip veya yayın henüz yok.
 
 [Tartışma etiketleri](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[Konuya ve tarihe göre raporlar](reports/README.tr.md)

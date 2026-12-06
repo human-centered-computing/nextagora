@@ -15,3 +15,5 @@ Beliebtheit nicht als öffentliche Meinung behandeln. Keine privaten Beiträge, 
 Agora nutzt den Pfad `Next Agora / Thema`, soziale Medien den eindeutigen Hashtag `#NextAgoraThema`. Alle Übersetzungen teilen ihn. Im Bericht Änderungen und Gründe dokumentieren. Keine automatische Sammlung oder Veröffentlichung.
 
 [Diskussionshashtags](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[Berichte nach Thema und Datum](reports/README.de.md)

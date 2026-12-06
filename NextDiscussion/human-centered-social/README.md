@@ -15,3 +15,5 @@ Do not treat popularity as public opinion. Do not import private posts, profile 
 Registered tags and the report template: no collection is running.
 
 [Discussion tags](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[Reports by topic and date](reports/README.md)

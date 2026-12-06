@@ -15,3 +15,5 @@
 يظهر المسار داخل Agora على شكل `Next Agora / الموضوع` ويُستخدم على المنصات وسم واحد لكل موضوع تشترك فيه الترجمات. يوضّح التقرير ما تغيّر ولماذا. لا يوجد جمع أو نشر آلي.
 
 [وسوم النقاش](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[التقارير بحسب الموضوع والتاريخ](reports/README.ar.md)
