@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Next Ideas](NextIdeas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md)
+**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Next Ideas](NextIdeas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md) · [Next Archive](NextArchive/README.md)
 
 **[Explore Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -90,6 +90,8 @@ Bring unresolved questions and conflicting assumptions to NextAgora. Keep eviden
 Start with the discussion in NextAgora. Prepare early drafts, preliminary analyses and project candidates here; move only reviewed material to the separate modules later when needed. No automatic transfers today.
 
 ## Workspace map
+
+- [Next Archive](NextArchive/README.md) — retains inactive material with a recovery trail; no automatic deletion.
 
 - [NextArticle](NextArticle/README.md) — canonical Agora source for article research, sources, discussion links and drafts.
 - [NextRoadmap](NextRoadmap/README.md) — preliminary analysis in Agora; formal analyses remain in the separate Roadmap repository.
