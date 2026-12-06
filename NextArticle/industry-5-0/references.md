@@ -1,0 +1,37 @@
+# Industry 5.0 — Annotated References and Reading Links
+
+[Türkçe kaynakça](references.tr.md) · [Article README](README.md)
+
+**Collection date:** 27 October 2026. Curated starter bibliography, **not** a systematic review. Official policy/report sources and scholarly publications are marked separately. DOI links point to publisher records; full-text access may require institutional rights unless an open source is linked.
+
+## A. European Commission — primary policy and concept sources
+
+1. **Breque, M., De Nul, L., & Petridis, A. (2021).** *Industry 5.0: Towards a sustainable, human-centric and resilient European industry.* European Commission, Directorate-General for Research and Innovation. DOI: [10.2777/308407](https://doi.org/10.2777/308407). [Commission report page (download)](https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/industry-50-towards-sustainable-human-centric-and-resilient-european-industry_en). **Focus:** Foundational definition and the three core priorities. **Type:** official report, not peer-reviewed empirical evidence. **Access:** Commission download.
+2. **Renda, A., Schwaag Serger, S., Tataj, D., et al. (2022).** *Industry 5.0: A transformative vision for Europe.* European Commission, Directorate-General for Research and Innovation. DOI: [10.2777/17322](https://doi.org/10.2777/17322). [Commission study page](https://research-and-innovation.ec.europa.eu/knowledge-publications-tools-and-data/publications/all-publications/industry-50-transformative-vision-europe_en). **Focus:** Broad systemic and policy transformation, stakeholder value and sustainability. **Type:** official policy study. **Access:** Commission download.
+3. **European Commission.** *Industry 5.0 — Research and Innovation* (official thematic portal, ongoing). [Official portal](https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/industry-50_en). **Focus:** Current official explanation, human-centricity, sustainability, resilience, and policy implementation. **Type:** institutional information, not a journal article.
+
+## B. Peer-reviewed research and surveys
+
+4. **Nahavandi, S. (2019).** *Industry 5.0—A Human-Centric Solution.* *Sustainability, 11*(16), 4371. DOI: [10.3390/su11164371](https://doi.org/10.3390/su11164371). [Full open text](https://www.mdpi.com/2071-1050/11/16/4371). **Focus:** Human–robot collaboration and the human-centred manufacturing concept. **Access:** open.
+5. **Demir, K. A., Döven, G., & Sezen, B. (2019).** *Industry 5.0 and Human-Robot Co-working.* *Procedia Computer Science, 158*, 688–695. DOI: [10.1016/j.procs.2019.09.104](https://doi.org/10.1016/j.procs.2019.09.104). [University open repository](https://acikerisim.gtu.edu.tr/items/026825d9-16f1-49f0-bd2e-cd78c3e0e75f). **Focus:** Organizational and human consequences of working with robots. **Access:** open.
+6. **Grabowska, S., Saniuk, S., & Gajdzik, B. (2022).** *Industry 5.0: Improving humanization and sustainability of Industry 4.0.* *Scientometrics, 127*(6), 3117–3144. DOI: [10.1007/s11192-022-04370-1](https://doi.org/10.1007/s11192-022-04370-1). [Full open text (PubMed Central)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9045685/). **Focus:** Industrial humanization, sustainability, and bibliometric foundations. **Access:** open.
+7. **Maddikunta, P. K. R., Pham, Q.-V., Prabadevi, B., et al. (2022).** *Industry 5.0: A survey on enabling technologies and potential applications.* *Journal of Industrial Information Integration, 26*, 100257. DOI: [10.1016/j.jii.2021.100257](https://doi.org/10.1016/j.jii.2021.100257). [University-hosted PDF](https://oulurepo.oulu.fi/bitstream/10024/43795/1/nbnfi-fe202301112375.pdf). **Focus:** Enabling technologies, intelligent production and applications. **Access:** repository full text; publisher may be restricted.
+8. **Leng, J., Sha, W., Wang, B., et al. (2022).** *Industry 5.0: Prospect and retrospect.* *Journal of Manufacturing Systems, 65*, 279–295. DOI: [10.1016/j.jmsy.2022.09.017](https://doi.org/10.1016/j.jmsy.2022.09.017). **Focus:** Conceptual development, architectures, opportunities and implementation challenges. **Access:** publisher may be restricted.
+9. **Alves, J., Lima, T. M., & Gaspar, P. D. (2023).** *Is Industry 5.0 a Human-Centred Approach? A Systematic Review.* *Processes, 11*(1), 193. DOI: [10.3390/pr11010193](https://doi.org/10.3390/pr11010193). [Full open text](https://www.mdpi.com/2227-9717/11/1/193). **Focus:** Critical test of whether Industry 5.0 actually places people at the centre. **Access:** open.
+10. **Enanga, E., Bashiri, M., & Jarvis, D. (2023).** *Exploring the transition from techno centric Industry 4.0 towards value centric Industry 5.0: A systematic literature review.* *International Journal of Production Research, 61*(22), 7866–7902. DOI: [10.1080/00207543.2023.2221344](https://doi.org/10.1080/00207543.2023.2221344). [Full article](https://www.tandfonline.com/doi/full/10.1080/00207543.2023.2221344). **Focus:** Value transition, trust, autonomy and socio-technical change. **Access:** open article.
+11. **Zhang, C., Wang, Z., Zhou, G., et al. (2023).** *Towards new-generation human-centric smart manufacturing in Industry 5.0: A systematic review.* *Advanced Engineering Informatics, 57*, 102121. DOI: [10.1016/j.aei.2023.102121](https://doi.org/10.1016/j.aei.2023.102121). **Focus:** Human-centric smart manufacturing, architectures, enabling methods and future research. **Access:** publisher may be restricted.
+12. **Ali, I., Nguyen, K., & Oh, I. (2025).** *Systematic literature review on Industry 5.0: Current status and future research directions with insights for the Asia Pacific countries.* *Asia Pacific Business Review.* DOI: [10.1080/13602381.2025.2452877](https://doi.org/10.1080/13602381.2025.2452877). **Focus:** Definitional fragmentation and limited rigorous empirical study; regional implications. **Access:** check publisher permissions.
+13. **Farivar, F., Klarin, A., & Kanani-moghadam, V. (2026).** *Industry 5.0: A socio-technical system perspective on human agency and institutional legitimacy.* *Journal of Management & Organization* (published online 30 March 2026). [Cambridge article](https://www.cambridge.org/core/journals/journal-of-management-and-organization/article/industry-50-a-sociotechnical-system-perspective-on-human-agency-and-institutional-legitimacy/FBDA0918314F41C5A4556F291637CC5C). **Focus:** Human agency, governance legitimacy and socio-technical feedback. **Access:** see publisher.
+
+## Suggested reading order
+
+**Start here:** 1 → 2 → 9 → 6. Then **technology**: 7 → 8 → 11; **human agency/governance and critique**: 5 → 10 → 12 → 13.
+
+## Cautions for scholarly reuse
+
+- *Industry 5.0* is not universally synonymous with *Society 5.0*, public-sector transformation, or NextLife's broader human-centered transformation program.
+- Official visions and review papers establish concepts or synthesize others' evidence; do not treat them as proof of causality or improved human wellbeing.
+- For article submission, review each source directly, verify author lists, issue/year and publisher metadata, and distinguish conceptual claims from original empirical findings.
+- This is a **selected starter bibliography**; no reproducible database search, inclusion/exclusion screening or quality appraisal has yet been conducted.
+
+[Back to workspace](README.md)
