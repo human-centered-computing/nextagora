@@ -10,3 +10,9 @@
 - [Promotion](doctoral-studies/README.de.md): Wissenschaftliche Methoden und Forschung zur menschenzentrierten Transformation.
 
 [Übergeordnetes Thema](../README.de.md)
+
+## Gemeinsame Prinzipien und Forschung
+
+Der Entwurf von 2026 betont fachübergreifendes algorithmisches Denken, Spiel, wechselnde Rollen, greifbare Ergebnisse und Rückmeldung. Themenblöcke mit verteilten Wiederholungen zuerst prüfen; Transfer, Inklusion und Aufwand messen. Portfolios ohne starre Gewichtung. KI unterstützt, Menschen setzen Ziele und prüfen Ergebnisse.
+
+[Gemeinsame Prinzipien und Forschung](RESEARCH-AND-ALIGNMENT.md)
