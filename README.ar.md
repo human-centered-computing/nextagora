@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**القائمة الرئيسية:** [Next Discussion](NextDiscussion/README.ar.md) · [Next Research](NextResearch/README.ar.md) · [الأفكار](ideas/README.ar.md) · [Next Article](NextArticle/README.ar.md) · [Next Roadmap](NextRoadmap/README.ar.md) · [Next Project](NextProject/README.ar.md)
+**القائمة الرئيسية:** [Next Discussion](NextDiscussion/README.ar.md) · [Next Research](NextResearch/README.ar.md) · [Next Ideas](ideas/README.ar.md) · [Next Article](NextArticle/README.ar.md) · [Next Roadmap](NextRoadmap/README.ar.md) · [Next Project](NextProject/README.ar.md)
 
 **[استكشف Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -67,7 +67,7 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 ## حلقة التعلم
 
 1. **ناقش** — ابدأ بحاجة إنسانية أو سؤال في [النقاشات](discussions/README.md). سجّل الحجج والحجج المضادة والأدلة وعدم اليقين والمساهمات في دليل الموضوع المناسب.
-2. **استخلص فكرة** — عندما ينتج النقاش مقترحًا معللًا بما يكفي، سجّل المشكلة والمنهج المقصود والافتراضات والمسائل غير المحسومة في [الأفكار](ideas/README.md)، واربطها بالنقاش الأصلي.
+2. **استخلص فكرة** — عندما ينتج النقاش مقترحًا معللًا بما يكفي، سجّل المشكلة والمنهج المقصود والافتراضات والمسائل غير المحسومة في [Next Ideas](ideas/README.md)، واربطها بالنقاش الأصلي.
 3. **تخيل واستكشف** — عند الفائدة، استخدم قصة أو سيناريو من HCU كتجربة فكرية، لا دليلًا تجريبيًا.
 4. **تأمل ونقّح** — سجّل روابط قصص HCU والافتراضات والرؤى في README الموضوع الأصلي أو ملاحظة نقاش ذات صلة ثم أعد النظر في الفكرة.
 5. **طوّر المخرجات** — اعمل على المخطوطات العلمية في [المقالات](article/README.md) و/أو التنفيذ التقني أو التنظيمي في [المشاريع](projects/README.md). احتفظ بروابط النقاش والفكرة الأصليين.
@@ -77,7 +77,7 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 
 ## خريطة مساحة العمل
 
-- [الأفكار](ideas/README.md) — المقترحات والفرضيات المتطورة.
+- [Next Ideas](ideas/README.md) — المقترحات والفرضيات المتطورة.
 - [النقاشات](discussions/README.md) — الحوار المعلل والأدلة وتاريخ القرارات.
 - [الجهد والمساهمة](discussions/effort-and-contribution/README.md) — موضوع النقاش الأول: الظهور والتحقق والموافقة وسلامة السجلات والحوكمة.
 - [الحوكمة التشاركية](discussions/participatory-governance/README.md) — الموضوع الثاني: المشاركة عبر NextVoice وNextVote المخططين، بما فيها مسارات قابلة للمساءلة من التغذية الراجعة إلى العمل.

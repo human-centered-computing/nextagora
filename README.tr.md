@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Ana menü:** [Next Discussion](NextDiscussion/README.tr.md) · [Next Research](NextResearch/README.tr.md) · [Fikirler](ideas/README.tr.md) · [Next Article](NextArticle/README.tr.md) · [Next Roadmap](NextRoadmap/README.tr.md) · [Next Project](NextProject/README.tr.md)
+**Ana menü:** [Next Discussion](NextDiscussion/README.tr.md) · [Next Research](NextResearch/README.tr.md) · [Next Ideas](ideas/README.tr.md) · [Next Article](NextArticle/README.tr.md) · [Next Roadmap](NextRoadmap/README.tr.md) · [Next Project](NextProject/README.tr.md)
 
 **[Human-Centered Universe'ü keşfet](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -83,7 +83,7 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 
 ## Çalışma alanları
 
-- [Fikirler](ideas/README.md)
+- [Next Ideas](ideas/README.md)
 - [Tartışmalar](discussions/README.md)
 - [Emek ve Katkı](discussions/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
 - [Katılımcı Yönetişim](discussions/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.

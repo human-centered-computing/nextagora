@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Ideas](ideas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md)
+**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Next Ideas](ideas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md)
 
 **[Explore Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -95,7 +95,7 @@ Start with the discussion in NextAgora. Prepare early drafts, preliminary analys
 - [NextRoadmap](NextRoadmap/README.md) — preliminary analysis in Agora; formal analyses remain in the separate Roadmap repository.
 - [NextProject](NextProject/README.md) — open and develop project candidates from discussions in Agora.
 
-- [Ideas](ideas/README.md) — proposals and evolving hypotheses.
+- [Next Ideas](ideas/README.md) — proposals and evolving hypotheses.
 - [NextDiscussion](NextDiscussion/README.md) — start and continue all Agora discussions here.
 - [Previous discussion paths](discussions/README.md) — maintained for historical links.
 - [Effort and Contribution](NextDiscussion/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
