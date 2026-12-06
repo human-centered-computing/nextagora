@@ -10,3 +10,9 @@
 - [Doctoral Studies](doctoral-studies/README.md): Scientific methods and research on human-centered transformation.
 
 [Parent topic](../README.md)
+
+## Shared principles and research
+
+The 2026 working draft proposed cross-cutting algorithmic thinking, play, rotating leadership, work products and feedback. The common domains are mathematics, science, art, technology and human/social learning. Try thematic blocks with short spaced review and test retention, transfer, inclusion and workload before scaling. Use individual portfolios, not fixed scoring weights. Lifelong learning runs through the model. AI assists; people set goals, verify outputs and remain responsible.
+
+[Shared principles and research](RESEARCH-AND-ALIGNMENT.md)
