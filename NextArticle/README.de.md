@@ -6,7 +6,7 @@ Hier sammeln wir Manuskripte, Quellen, Forschungsnotizen und Links zu Debatten. 
 
 - [Participatory Governance](participatory-governance-to-institutional-transformation/README.md)
 - [Industry 5.0](industry-5-0/README.md)
-- [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md)
+- [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-PILOT.md)
 
 ## So wird dieser Ordner verwendet
 
@@ -16,7 +16,7 @@ Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben i
 
 ### Dateien und Unterordner
 
-- [`HARRAN-ADVISING-PILOT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md): Älteres Beispiel; kein Beleg eines laufenden Piloten
+- [`HARRAN-ADVISING-PILOT.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-PILOT.md): Älteres Beispiel; kein Beleg eines laufenden Piloten
 
 Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
 

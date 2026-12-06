@@ -4,7 +4,7 @@
 
 تُدار المناقشات الجديدة والمستمرة هنا. ترتبط مسودات المقالات والتحليلات الأولية ومقترحات المشاريع بالنقاش دون نسخه.
 
-- [Harran](human-centered-transformation-architecture/education/harran-advising-pilot/README.ar.md)
+- [Harran](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.ar.md)
 - [Effort and Contribution](effort-and-contribution/README.ar.md)
 - [Participatory Governance](participatory-governance/README.ar.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.ar.md)
@@ -23,7 +23,7 @@
 ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
 
 - [`effort-and-contribution/`](effort-and-contribution/README.ar.md)
-- [`harran-advising-pilot/`](human-centered-transformation-architecture/education/harran-advising-pilot/README.ar.md)
+- [`harran-advising-pilot/`](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.ar.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.ar.md)
 - [`industry-5-0/`](industry-5-0/README.ar.md)
 - [`next-ethics/`](next-ethics/README.ar.md)

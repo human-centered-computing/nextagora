@@ -5,7 +5,7 @@
 تُنشأ مقترحات المشاريع من النقاشات وتُطوّر أولًا داخل Agora. يُسجل الاحتياج والفئة المستفيدة والنطاق والمسؤول والخطوة التالية وقياس الأثر. ولا تُنقل إلى وحدة Next Project المستقلة إلا لاحقًا بقرار من شخص مخوّل، دون نقل تلقائي.
 
 
-[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
 
 [قالب مشروع مقترح](PROJECT-TEMPLATE.ar.md)
 
@@ -17,7 +17,7 @@
 
 ### الملفات والمجلدات الفرعية
 
-- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): مرشح توضيحي سابق وليس مشروعاً جارياً
+- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): مرشح توضيحي سابق وليس مشروعاً جارياً
 - [`PROJECT-TEMPLATE.ar.md`](PROJECT-TEMPLATE.ar.md): قالب مشروع مقترح
 
 ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.

@@ -5,7 +5,7 @@
 Projektvorschläge entstehen aus Diskussionen und werden zuerst in Agora ausgearbeitet: Bedarf, Zielgruppe, Umfang, Verantwortung, nächster Schritt und Wirkungsmessung. Eine Übergabe an das separate Next Project erfolgt erst nach menschlicher Freigabe, nicht automatisch.
 
 
-[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
 
 [Vorlage für Projektkandidaten](PROJECT-TEMPLATE.de.md)
 
@@ -17,7 +17,7 @@ Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben i
 
 ### Dateien und Unterordner
 
-- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): Früherer Beispielkandidat, kein laufendes Projekt
+- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): Früherer Beispielkandidat, kein laufendes Projekt
 - [`PROJECT-TEMPLATE.de.md`](PROJECT-TEMPLATE.de.md): Vorlage für Projektkandidaten
 
 Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.

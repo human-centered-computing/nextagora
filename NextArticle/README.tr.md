@@ -6,7 +6,7 @@ Makale taslakları, kaynaklar, araştırma notları ve ilgili tartışma bağlan
 
 - [Participatory Governance](participatory-governance-to-institutional-transformation/README.md)
 - [Industry 5.0](industry-5-0/README.md)
-- [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md)
+- [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-PILOT.md)
 
 ## Bu klasör nasıl kullanılır?
 
@@ -16,7 +16,7 @@ Makalenin sorusunu ve durumunu okuyun. Ana metin için taslağı, yöntem ve kay
 
 ### Dosyalar ve alt klasörler
 
-- [`HARRAN-ADVISING-PILOT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md): Önceki örnek notu; güncel pilot kanıtı değil
+- [`HARRAN-ADVISING-PILOT.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-PILOT.md): Önceki örnek notu; güncel pilot kanıtı değil
 
 Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
 
