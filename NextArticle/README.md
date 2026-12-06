@@ -43,3 +43,5 @@ The existing [Participatory Governance → Institutional Transformation article]
 [Return to NextAgora](../README.md)
 
 **Status:** Two separately documented workspaces; no publication, migration or automated workflow is implied.
+
+Related Agora workspaces: [preliminary analysis](../NextRoadmap/README.md) and [project candidates](../NextProject/README.md).

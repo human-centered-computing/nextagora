@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+> For new discussion-led project candidates, start in [NextProject](../NextProject/README.md). Existing project files here retain their original links.
+
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 Turn reviewed ideas into requirements, prototypes, software or institutional project proposals, safeguards, milestones, and evaluation plans. Coordinate implementation through NextTask where appropriate.

@@ -83,10 +83,15 @@ Bring unresolved questions and conflicting assumptions to NextAgora. Keep eviden
 
 **The process is iterative, not a one-way pipeline.** Ideas may be revised, rejected, deferred, turned into multiple stories, or developed into multiple independent outputs.
 
+## Agora-first workspaces
+
+Start with the discussion in NextAgora. Prepare early drafts, preliminary analyses and project candidates here; move only reviewed material to the separate modules later when needed. No automatic transfers today.
+
 ## Workspace map
 
 - [NextArticle](NextArticle/README.md) — canonical Agora source for article research, sources, discussion links and drafts.
-- [NextRoadmap](NextRoadmap/README.md) — Agora inputs for analyses; approved analyses remain in the separate Roadmap repository.
+- [NextRoadmap](NextRoadmap/README.md) — preliminary analysis in Agora; formal analyses remain in the separate Roadmap repository.
+- [NextProject](NextProject/README.md) — open and develop project candidates from discussions in Agora.
 
 - [Ideas](ideas/README.md) — proposals and evolving hypotheses.
 - [Discussions](discussions/README.md) — reasoned dialogue, evidence, and decision history.
@@ -100,7 +105,7 @@ Bring unresolved questions and conflicting assumptions to NextAgora. Keep eviden
 
 Every new directory under **NextAgora** must contain its own `README.md` explaining **what the directory is for**, what belongs there, how it is used, and who maintains it. Link each new directory from the README of its parent folder so it can be discovered without searching GitHub. English is canonical; add `README.de.md`, `README.tr.md` and `README.ar.md` translations. Do not leave undocumented or empty directories.
 
-Create **one dedicated directory per project** under [projects](projects/README.md), using a short, unique, lowercase `kebab-case` name (e.g. `projects/citizen-feedback/`). Each project directory starts with a `README.md` based on the [project template](projects/PROJECT_TEMPLATE.md), including its aim, scope, participants, status, related idea/discussion/research/scenario links, and contribution history. Register the project in the [projects index](projects/README.md). Keep idea, discussion, scenario, and paper records in their existing workspaces and cross-link rather than duplicating histories.
+Create **one dedicated directory per project** under [NextProject](NextProject/README.md), using a short, unique, lowercase `kebab-case` name (e.g. `NextProject/citizen-feedback/`). Each project directory starts with a `README.md` based on the [project template](projects/PROJECT_TEMPLATE.md), including its aim, scope, participants, status, related idea/discussion/research/scenario links, and contribution history. Register new project candidates in the [NextProject index](NextProject/README.md). Keep idea, discussion, scenario, and paper records in their existing workspaces and cross-link rather than duplicating histories.
 
 **Article standard:** Develop each scientific manuscript under `NextArticle/<article-slug>/` with its own descriptive README, a manuscript, supporting references, identified contributors and links to originating topic discussions. Each manuscript is listed in the [article index](NextArticle/README.md); findings link back to the topic README. Topic discussion and research precede any optional wider GitHub Discussions phase.
 
