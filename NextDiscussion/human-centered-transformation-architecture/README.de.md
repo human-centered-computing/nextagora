@@ -12,8 +12,8 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 
 ## Arbeitsfelder
 
-- Menschenzentrierte Landwirtschaft: landwirtschaftliche Arbeit, ländliche Lebensgrundlagen und Zugang zu Dienstleistungen.
-- Menschenzentrierte Stadt: Stadtgestaltung mit der Bevölkerung, öffentlicher Raum, Mobilität und Zugang zu Dienstleistungen.
-- Menschenzentrierte Industrie: Arbeitsgestaltung, Wohlbefinden, Sicherheit und Mitsprache der Beschäftigten.
+- [Menschenzentrierte Landwirtschaft](human-centered-agriculture/README.de.md): landwirtschaftliche Arbeit, ländliche Lebensgrundlagen und Zugang zu Dienstleistungen.
+- [Menschenzentrierte Stadt](human-centered-city/README.de.md): Stadtgestaltung mit der Bevölkerung, öffentlicher Raum, Mobilität und Zugang zu Dienstleistungen.
+- [Menschenzentrierte Industrie](human-centered-industry/README.de.md): Arbeitsgestaltung, Wohlbefinden, Sicherheit und Mitsprache der Beschäftigten.
 
-[Pilotvorschlag](../../NextProject/human-centered-transformation-architects/README.de.md)
+[Pilotvorschlag](../../NextProject/human-centered-transformation-architecture/README.de.md)

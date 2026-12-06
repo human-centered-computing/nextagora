@@ -8,4 +8,4 @@
 
 Sorunu çiftçilerle seçin ve başlangıç durumunu ve değişimi nasıl ölçeceğinizi birlikte belirleyin. Kimin fayda gördüğünü, kimin dışarıda kalmış olabileceğini, öğrencilerin ne öğrendiğini ve yerel katılımcıların kararları etkileyip etkilemediğini değerlendirin. Danışmanlığı ve güvenlik ilkelerini belirleyin; kimlik belirleyici veri toplamadan önce rıza alın. Bu bir öneridir; kurum onayı, finansman veya başlamış bir saha çalışması anlamına gelmez.
 
-[Tartışma](../../NextDiscussion/human-centered-transformation-architects/README.tr.md)
+[Tartışma](../../NextDiscussion/human-centered-transformation-architecture/README.tr.md)

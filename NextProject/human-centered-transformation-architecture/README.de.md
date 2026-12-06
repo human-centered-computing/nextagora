@@ -8,4 +8,4 @@ Der erste vorgeschlagene Feldpilot findet an der Harran-Universität mit landwir
 
 Das Problem gemeinsam wählen und Ausgangslage und Erfolgskriterien mit den Betrieben festlegen. Prüfen, wer profitiert oder ausgeschlossen wurde, was Studierende gelernt haben und wie die Bevölkerung Entscheidungen mitbestimmt hat. Betreuung und Schutzregeln vereinbaren. Vor Erhebung identifizierbarer Daten Einwilligung einholen. Dies ist ein Vorschlag, keine institutionelle Zusage, Finanzierung oder laufende Studie.
 
-[Diskussion](../../NextDiscussion/human-centered-transformation-architects/README.de.md)
+[Diskussion](../../NextDiscussion/human-centered-transformation-architecture/README.de.md)

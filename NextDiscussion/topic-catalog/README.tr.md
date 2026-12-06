@@ -21,7 +21,7 @@ Her konu bir kez listelenir; dosyalar ve çeviriler ayrı konu değildir. Koordi
 | 13 | Güvenilir Bireysel Onaylar | [Tartışma](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Sanayi 5.0 | [Tartışma](../industry-5-0/README.md) |
 | 15 | İnsan Merkezli Çiftçilik | [Tartışma](../human-centered-farming/README.tr.md) |
-| 16 | İnsan Merkezli Dönüşüm Mimarlığı | [Tartışma](../human-centered-transformation-architects/README.tr.md) · [Pilot önerisi](../../NextProject/human-centered-transformation-architects/README.tr.md) |
+| 16 | İnsan Merkezli Dönüşüm Mimarlığı | [Tartışma](../human-centered-transformation-architecture/README.tr.md) · [Pilot önerisi](../../NextProject/human-centered-transformation-architecture/README.tr.md) |
 
 Kanıtı olmayan fikirler de tartışılabilir; açık soru veya hipotezi doğrulanmış sonuçla karıştırmayın.
 
