@@ -27,3 +27,4 @@ Bu alanda yetişen meslek insanları **İnsan Merkezli Dönüşüm Mimarları**.
 
 - [İnsan Merkezli Çevre ve İklim](human-centered-environment-and-climate/README.tr.md)
 - [İnsan Merkezli Sosyal Hizmetler](human-centered-social-services/README.tr.md)
+- [İnsan Merkezli Siyaset](human-centered-politics/README.tr.md)
