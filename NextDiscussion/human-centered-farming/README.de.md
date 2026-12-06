@@ -10,4 +10,8 @@ Erfasst werden Wasser pro Kilogramm vermarktbarer Ware, vermarktbarer Ertrag und
 
 Zuerst die Quellenübersicht lesen. Belegte Ergebnisse von offenen Fragen trennen. Einwände gehören in die Diskussion, neue Quellenprüfungen in NextResearch. Es handelt sich nicht um einen genehmigten Feldversuch.
 
+## Gemeinsame Maschinen als Genossenschaftsdienst
+
+Vor dem Kauf einen nachgefragten Dienst für nahe gelegene Mitglieder über einen Anbieter oder Mietvertrag testen. Geschultes Bedienpersonal bereitstellen. Die Preisbasis offenlegen und Arbeit, Kraftstoff, Transport, Wartung, Ausfälle und Ersatzrücklagen einrechnen. Kleinen Betrieben in Spitzenzeiten Plätze sichern und Ausnahmen überprüfbar machen. KI schlägt Routen vor, schätzt Nachfrage und meldet Wartungsbedarf; die Disposition bestätigt Termine und das Bedienpersonal steuert die Maschine. Telefonbuchung ermöglichen. Gesamtkosten pro Auftrag und Pünktlichkeit nach Betriebsgröße mit lokalen Alternativen vergleichen; Absagen und Ausfallzeiten erfassen.
+
 [Forschung](../../NextResearch/human-centered-farming/README.de.md) · [Zurück zum übergeordneten Ordner](../README.de.md)

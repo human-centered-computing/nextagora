@@ -10,4 +10,8 @@ Measure litres of water per kg of marketable crop, marketable yield and quality,
 
 Read the source review first; distinguish documented findings from what we still need to test. Add objections to the discussion and new source reviews to NextResearch. This is not an approved field trial.
 
+## Shared machinery as a cooperative service
+
+Start with one high-demand service and nearby members, using an existing supplier or lease before purchasing. Offer trained operators with the equipment. Publish the price basis and include labour, fuel, transport, maintenance, downtime and a replacement reserve. Reserve access for small farms during peak windows, and make exceptions reviewable. AI can suggest routes, estimate demand and flag maintenance; the dispatcher confirms bookings and the operator controls the machine. Permit phone bookings. Compare the total price per job and on-time completion with local alternatives, broken down by farm size; also measure cancellations and downtime.
+
 [Research](../../NextResearch/human-centered-farming/README.md) · [Back to the parent folder](../README.md)
