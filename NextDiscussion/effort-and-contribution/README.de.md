@@ -12,6 +12,9 @@ Untersuchen, wie menschliche und KI-unterstützte Arbeit und Beiträge **sichtba
 
 Dieser Ordner dient der Diskussion, nicht als separate NextLife-Anwendung. Ergebnisse können [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) informieren.
 
+
+[Offene Diskussion: Menschliche Beiträge messen](measuring-human-contribution/README.de.md)
+
 ## Themenbereiche
 
 - [Sichtbarkeit](visibility/README.de.md) — Arbeit und Beiträge unter Wahrung von Datenschutz sichtbar und nachvollziehbar machen.

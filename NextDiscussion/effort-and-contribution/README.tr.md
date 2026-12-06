@@ -14,6 +14,8 @@ Bu klasör uygulama deposu değil, tartışma alanıdır. Çıktılar [NextContr
 
 ## Alt konular
 
+- [İnsan Katkısının Ölçülmesi](measuring-human-contribution/README.tr.md) · [EN](measuring-human-contribution/README.md) · [DE](measuring-human-contribution/README.de.md).
+
 - [Görünürlük](visibility/README.tr.md) — Emek ve katkıları kişisel verileri gereksiz yere açıklamadan görünür ve izlenebilir kılmak.
 - [Doğrulama](verification/README.tr.md) — Katkının gerçekten gerçekleştiğini, kaynağını ve katkı sahibine ilişkin iddiaları kanıta dayalı olarak değerlendirmek.
 - [Onay](approval/README.tr.md) — Katkıların değerlendirilmesi, kabulü, itirazı ve karar gerekçelerinin kayıt altına alınması için adil süreçler tasarlamak.

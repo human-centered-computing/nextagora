@@ -1,0 +1,20 @@
+# Menschliche Beiträge messen
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Status:** offene Diskussion. Es wurde kein Bewertungssystem beschlossen. Englisch ist die maßgebliche Fassung; Türkisch und Deutsch sind begleitende Übersetzungen.
+
+## Leitfrage
+
+Wie lassen sich Beiträge einer Person anerkennen und überprüfen, ohne sie auf erledigte Aufgaben, erfasste Stunden oder die Anzahl der Commits zu reduzieren?
+
+## Ausgangspunkte
+
+- Leicht übersehene Beiträge erfassen: einen schwerwiegenden Fehler erkennen, andere anleiten, koordinieren, Barrierefreiheit prüfen oder unnötige Arbeit verhindern.
+- Aufwand, Beitrag zu einem gemeinsamen Ergebnis und Nutzen für Menschen getrennt betrachten. Eine erledigte Aufgabe oder angenommene Änderung belegt für sich noch keinen Nutzen.
+- Qualitative Aufzeichnungen mit überprüfbaren Beispielen und eine numerische Bewertung vergleichen. Welche Entscheidung erleichtert eine Zahl, was verzerrt sie, und wie lassen sich Fehler anfechten?
+- Diskutieren, wie wir gemeinsame Beiträge ausweisen, menschliches Urteilsvermögen von KI-Unterstützung unterscheiden und Wünsche zur Namensnennung und Sichtbarkeit respektieren, ohne vertrauliche Aufzeichnungen offenzulegen.
+
+**Einstiegsbeispiel:** Eine Person setzt eine Änderung um; eine andere entdeckt vor der Freigabe einen Fehler. Welche Nachweise würdigen beide Beiträge fair, und wer überprüft sie?
+
+[Zurück zu Aufwand und Beitrag](../README.de.md)
