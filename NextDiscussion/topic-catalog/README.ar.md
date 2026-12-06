@@ -21,4 +21,21 @@
 | 13 | الموافقات الفردية الموثوقة | [النقاش](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | الصناعة 5.0 | [النقاش](../industry-5-0/README.md) |
 
-Speculative ideas are welcome; distinguish an open question or hypothesis from an established result.
+الأفكار التخمنية مرحب بها؛ ميّز بين الفرضية والنتيجة المثبتة.
+
+## تحليل أولي
+
+- [الجهد والمساهمة](../../NextRoadmap/effort-and-contribution/README.ar.md)
+- [قياس المساهمة البشرية](../../NextRoadmap/measuring-human-contribution/README.ar.md) · [NextIdeas](../../NextIdeas/measuring-human-contribution/README.ar.md) · [NextResearch](../../NextResearch/measuring-human-contribution/README.ar.md) · [NextProject](../../NextProject/measuring-human-contribution/README.ar.md)
+- [الموافقة على المساهمات](../../NextRoadmap/contribution-approval/README.ar.md)
+- [التحقق من المساهمات](../../NextRoadmap/contribution-verification/README.ar.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.ar.md)
+- [ظهور المساهمات](../../NextRoadmap/contribution-visibility/README.ar.md)
+- [البلوك تشين وسلامة السجلات](../../NextRoadmap/blockchain-and-record-integrity/README.ar.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.ar.md)
+- [الحوكمة والتصميم المؤسسي](../../NextRoadmap/institutional-governance/README.ar.md)
+- [حوكمة التقنية والذكاء الاصطناعي](../../NextRoadmap/digital-and-ai-governance/README.ar.md)
+- [الحوكمة التشاركية](../../NextRoadmap/participatory-governance/README.ar.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.ar.md)
+- [الشفافية والسرية](../../NextRoadmap/transparency-confidentiality-paradox/README.ar.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.ar.md)
+- [تقييم الأثر المتمحور حول الإنسان](../../NextRoadmap/human-centered-impact-assessment/README.ar.md)
+- [أخلاقيات البيانات](../../NextRoadmap/data-ethics/README.ar.md)
+- [الموافقات الفردية الموثوقة](../../NextRoadmap/individual-approvals/README.ar.md)
+- [الصناعة 5.0](../../NextRoadmap/industry-5-0/README.ar.md) · [NextResearch](../../NextResearch/industry-5-0/README.ar.md) · [NextArticle](../../NextArticle/industry-5-0/README.ar.md)

@@ -21,4 +21,21 @@ Jedes Thema erscheint einmal, nicht jede Datei oder Übersetzung. Koordinationss
 | 13 | Vertrauenswürdige individuelle Freigaben | [Diskussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Industrie 5.0 | [Diskussion](../industry-5-0/README.md) |
 
-Speculative ideas are welcome; distinguish an open question or hypothesis from an established result.
+Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesicherten Ergebnissen unterscheiden.
+
+## Voranalyse
+
+- [Aufwand und Beitrag](../../NextRoadmap/effort-and-contribution/README.de.md)
+- [Menschliche Beiträge messen](../../NextRoadmap/measuring-human-contribution/README.de.md) · [NextIdeas](../../NextIdeas/measuring-human-contribution/README.de.md) · [NextResearch](../../NextResearch/measuring-human-contribution/README.de.md) · [NextProject](../../NextProject/measuring-human-contribution/README.de.md)
+- [Freigabe von Beiträgen](../../NextRoadmap/contribution-approval/README.de.md)
+- [Prüfung von Beiträgen](../../NextRoadmap/contribution-verification/README.de.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.de.md)
+- [Sichtbarkeit von Beiträgen](../../NextRoadmap/contribution-visibility/README.de.md)
+- [Blockchain und Integrität](../../NextRoadmap/blockchain-and-record-integrity/README.de.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.de.md)
+- [Institutionelle Governance und Gestaltung](../../NextRoadmap/institutional-governance/README.de.md)
+- [Digital- und KI-Governance](../../NextRoadmap/digital-and-ai-governance/README.de.md)
+- [Partizipative Governance](../../NextRoadmap/participatory-governance/README.de.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.de.md)
+- [Transparenz und Vertraulichkeit](../../NextRoadmap/transparency-confidentiality-paradox/README.de.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.de.md)
+- [Menschenzentrierte Wirkungsbewertung](../../NextRoadmap/human-centered-impact-assessment/README.de.md)
+- [Datenethik](../../NextRoadmap/data-ethics/README.de.md)
+- [Vertrauenswürdige individuelle Freigaben](../../NextRoadmap/individual-approvals/README.de.md)
+- [Industrie 5.0](../../NextRoadmap/industry-5-0/README.de.md) · [NextResearch](../../NextResearch/industry-5-0/README.de.md) · [NextArticle](../../NextArticle/industry-5-0/README.de.md)

@@ -77,3 +77,5 @@ Record assumptions, affected groups, evidence sources, dissent, real contributor
 **Status:** Discussion framework and evaluation template only. No evaluation data have been collected, no impact has been verified and no new software integration was deployed through this folder. Reviewers and institutional authority remain to be determined.
 
 [Back to Discussions](../README.md) · [NextAgora](../../README.md)
+
+- [Human-Centered Impact Assessment: Agora preliminary analysis](../../NextRoadmap/human-centered-impact-assessment/README.md)

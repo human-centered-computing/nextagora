@@ -85,3 +85,5 @@ Every future subfolder must include a descriptive `README.md` and a link from th
 **Status:** Initial discussion framework only. No new NextVoice, NextVote or participatory-governance service, election function, data transfer, or automated three-impact workflow was implemented by creating this folder.
 
 [Back to discussions](../README.md) · [NextAgora](../../README.md)
+
+- [Participatory Governance: Agora preliminary analysis](../../NextRoadmap/participatory-governance/README.md)

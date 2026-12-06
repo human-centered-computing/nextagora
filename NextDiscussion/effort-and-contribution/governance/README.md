@@ -29,3 +29,5 @@ Participants and maintainers have not yet been appointed. Record actual contribu
 [Back to Effort and Contribution](../README.md)
 
 **Status:** Discussion scope defined; no approved solution or implementation yet.
+
+- [Institutional Governance and Design: Agora preliminary analysis](../../../NextRoadmap/institutional-governance/README.md)

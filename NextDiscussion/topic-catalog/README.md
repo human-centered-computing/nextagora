@@ -22,3 +22,20 @@ One entry per topic, not one per file or translation. Nested materials on instit
 | 14 | Industry 5.0 | [Discussion](../industry-5-0/README.md) |
 
 Speculative ideas are welcome; distinguish an open question or hypothesis from an established result.
+
+## Preliminary analysis
+
+- [Effort and Contribution](../../NextRoadmap/effort-and-contribution/README.md)
+- [Measuring Human Contribution](../../NextRoadmap/measuring-human-contribution/README.md) · [NextIdeas](../../NextIdeas/measuring-human-contribution/README.md) · [NextResearch](../../NextResearch/measuring-human-contribution/README.md) · [NextProject](../../NextProject/measuring-human-contribution/README.md)
+- [Contribution Approval](../../NextRoadmap/contribution-approval/README.md)
+- [Contribution Verification](../../NextRoadmap/contribution-verification/README.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.md)
+- [Contribution Visibility](../../NextRoadmap/contribution-visibility/README.md)
+- [Blockchain and Record Integrity](../../NextRoadmap/blockchain-and-record-integrity/README.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.md)
+- [Institutional Governance and Design](../../NextRoadmap/institutional-governance/README.md)
+- [Digital and AI Governance](../../NextRoadmap/digital-and-ai-governance/README.md)
+- [Participatory Governance](../../NextRoadmap/participatory-governance/README.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.md)
+- [Transparency and Confidentiality](../../NextRoadmap/transparency-confidentiality-paradox/README.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.md)
+- [Human-Centered Impact Assessment](../../NextRoadmap/human-centered-impact-assessment/README.md)
+- [Data Ethics](../../NextRoadmap/data-ethics/README.md)
+- [Trustworthy Individual Approvals](../../NextRoadmap/individual-approvals/README.md)
+- [Industry 5.0](../../NextRoadmap/industry-5-0/README.md) · [NextResearch](../../NextResearch/industry-5-0/README.md) · [NextArticle](../../NextArticle/industry-5-0/README.md)

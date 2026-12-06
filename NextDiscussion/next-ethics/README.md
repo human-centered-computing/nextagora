@@ -21,3 +21,7 @@ Record proposals, counterarguments, evidence and unresolved points. Agreed opera
 ### Open question: Can blockchain support person-by-person approvals?
 
 How could a person use a verifiable approval system to confirm an exact decision or declaration, without exposing personal data or a secret ballot? Compare secure e-signatures and a restricted signed audit trail with optional permissioned blockchain evidence. Ask what proves identity and intent, who can authorize, what a ledger independently adds, what must stay off-chain, and how disputes, revocation and outages should be handled. Start with fictional examples and preserve objections. This is an open question, not a decision to use blockchain. [NextApproval analysis and decisions](https://github.com/human-centered-computing/nextroadmap/blob/main/NextApproval/ANALYSIS.md#2026-12-04--trustworthy-individual-approvals-e-signature-and-optional-ledger-evidence).
+
+- [Data Ethics: Agora preliminary analysis](../../NextRoadmap/data-ethics/README.md)
+
+- [Trustworthy Individual Approvals: Agora preliminary analysis](../../NextRoadmap/individual-approvals/README.md)

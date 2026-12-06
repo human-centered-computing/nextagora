@@ -25,3 +25,5 @@ Participants and maintainers have not yet been appointed. Record actual contribu
 [Back to Effort and Contribution](../README.md)
 
 **Status:** Discussion scope defined; no approved solution or implementation yet.
+
+- [Blockchain and Record Integrity: Agora preliminary analysis](../../../NextRoadmap/blockchain-and-record-integrity/README.md)

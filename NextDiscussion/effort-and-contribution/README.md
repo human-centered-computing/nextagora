@@ -88,3 +88,5 @@ These related stories serve as **thought experiments** about the visibility, mea
 Every subfolder requires its own README in English, German, Turkish and Arabic. Each README explains purpose, open questions, expected documents, responsible maintainers and how records relate to other folders. English filenames use lowercase ASCII and hyphens; discussion documents record sources, contributors, counterarguments, decisions and dates. Roles and maintainers will be named only after confirmation. Respect privacy and consent; acknowledge real human contributions and AI assistance without treating them as equivalent to academic authorship.
 
 [Back to Discussions](../README.md) · [NextAgora](../../README.md)
+
+- [Effort and Contribution: Agora preliminary analysis](../../NextRoadmap/effort-and-contribution/README.md)

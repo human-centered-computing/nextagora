@@ -88,3 +88,5 @@ A person reports a possible serious failure in a public service using NextVoice 
 **Reference note:** The sources provide theoretical, legal or design foundations. They do not verify that the proposed NextAgora/NextResult model works. Scholarly and legal citations must be checked and brought into the target journal's citation style before submission.
 
 [Back to Participatory Governance](README.md) · [Turkish version](transparency-confidentiality-paradox.tr.md) · [Manuscript Discussion](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md#7-discussion)
+
+- [Transparency and Confidentiality: Agora preliminary analysis](../../NextRoadmap/transparency-confidentiality-paradox/README.md)

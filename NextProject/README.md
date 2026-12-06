@@ -16,3 +16,5 @@ For substantial new drafts use `NextProject/<project-slug>/README.md`; start fro
 ## Project intake boundary
 
 Earlier governance models and directives remain design material in Next Discussion. Link them if a scoped candidate later arises; do not turn a discussion, a placeholder, or a draft directive into an active project. No new project candidate resulted from this inventory.
+
+[Measuring Human Contribution](measuring-human-contribution/README.md) is a synthetic comparison candidate only.

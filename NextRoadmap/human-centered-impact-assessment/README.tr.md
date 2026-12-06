@@ -1,0 +1,9 @@
+# İnsan Merkezli Etki Değerlendirmesi: Ön analiz
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+**Onaylanmış karar değil, yalnızca Agora.** [Arşiv dayanağı](../../NextArchive/discussions/human-centered-impact-assessment/README.md) · [Tartışma](../../NextDiscussion/human-centered-impact-assessment/README.md)
+
+## Önerilen yaklaşım
+
+Tamamlanma ve faydayı ayır; taban ölçümü, sonraki ölçüm, dışarıda kalanlar ve olası zararları belirle.
