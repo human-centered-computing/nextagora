@@ -15,3 +15,22 @@ Next Discussion owns debate; Next Article, Next Roadmap and Next Project draw on
 
 - [Industry 5.0 literature](industry-5-0/README.md)
 - [Transparency–confidentiality reading list](transparency-confidentiality-paradox/README.md)
+
+## Topic reviews
+
+[Source catalog and search scope](SOURCE-CATALOG.md)
+
+- [Effort and Contribution](effort-and-contribution/README.md)
+- [Measuring Human Contribution](measuring-human-contribution/README.md)
+- [Contribution Approval](contribution-approval/README.md)
+- [Contribution Verification](contribution-verification/README.md)
+- [Contribution Visibility](contribution-visibility/README.md)
+- [Blockchain and Record Integrity](blockchain-and-record-integrity/README.md)
+- [Institutional Governance and Design](institutional-governance/README.md)
+- [Digital and AI Governance](digital-and-ai-governance/README.md)
+- [Participatory Governance](participatory-governance/README.md)
+- [Transparency and Confidentiality](transparency-confidentiality-paradox/README.md)
+- [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md)
+- [Data Ethics](data-ethics/README.md)
+- [Trustworthy Individual Approvals](individual-approvals/README.md)
+- [Industry 5.0](industry-5-0/README.md)

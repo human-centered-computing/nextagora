@@ -39,3 +39,20 @@ Kanıtı olmayan fikirler de tartışılabilir; açık soru veya hipotezi doğru
 - [Veri Etiği](../../NextRoadmap/data-ethics/README.tr.md)
 - [Güvenilir Bireysel Onaylar](../../NextRoadmap/individual-approvals/README.tr.md)
 - [Sanayi 5.0](../../NextRoadmap/industry-5-0/README.tr.md) · [NextResearch](../../NextResearch/industry-5-0/README.tr.md) · [NextArticle](../../NextArticle/industry-5-0/README.tr.md)
+
+## Konulara göre araştırma
+
+- [Emek ve Katkı](../../NextResearch/effort-and-contribution/README.tr.md)
+- [İnsan Katkısının Ölçülmesi](../../NextResearch/measuring-human-contribution/README.tr.md)
+- [Katkı Onayı](../../NextResearch/contribution-approval/README.tr.md)
+- [Katkı Doğrulama](../../NextResearch/contribution-verification/README.tr.md)
+- [Katkı Görünürlüğü](../../NextResearch/contribution-visibility/README.tr.md)
+- [Blokzincir ve Kayıt Bütünlüğü](../../NextResearch/blockchain-and-record-integrity/README.tr.md)
+- [Kurumsal Yönetişim ve Tasarım](../../NextResearch/institutional-governance/README.tr.md)
+- [Dijital ve Yapay Zekâ Yönetişimi](../../NextResearch/digital-and-ai-governance/README.tr.md)
+- [Katılımcı Yönetişim](../../NextResearch/participatory-governance/README.tr.md)
+- [Şeffaflık ve Gizlilik](../../NextResearch/transparency-confidentiality-paradox/README.tr.md)
+- [İnsan Merkezli Etki Değerlendirmesi](../../NextResearch/human-centered-impact-assessment/README.tr.md)
+- [Veri Etiği](../../NextResearch/data-ethics/README.tr.md)
+- [Güvenilir Bireysel Onaylar](../../NextResearch/individual-approvals/README.tr.md)
+- [Sanayi 5.0](../../NextResearch/industry-5-0/README.tr.md)

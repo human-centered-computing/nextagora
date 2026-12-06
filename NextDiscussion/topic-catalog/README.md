@@ -39,3 +39,20 @@ Speculative ideas are welcome; distinguish an open question or hypothesis from a
 - [Data Ethics](../../NextRoadmap/data-ethics/README.md)
 - [Trustworthy Individual Approvals](../../NextRoadmap/individual-approvals/README.md)
 - [Industry 5.0](../../NextRoadmap/industry-5-0/README.md) · [NextResearch](../../NextResearch/industry-5-0/README.md) · [NextArticle](../../NextArticle/industry-5-0/README.md)
+
+## Research by topic
+
+- [Effort and Contribution](../../NextResearch/effort-and-contribution/README.md)
+- [Measuring Human Contribution](../../NextResearch/measuring-human-contribution/README.md)
+- [Contribution Approval](../../NextResearch/contribution-approval/README.md)
+- [Contribution Verification](../../NextResearch/contribution-verification/README.md)
+- [Contribution Visibility](../../NextResearch/contribution-visibility/README.md)
+- [Blockchain and Record Integrity](../../NextResearch/blockchain-and-record-integrity/README.md)
+- [Institutional Governance and Design](../../NextResearch/institutional-governance/README.md)
+- [Digital and AI Governance](../../NextResearch/digital-and-ai-governance/README.md)
+- [Participatory Governance](../../NextResearch/participatory-governance/README.md)
+- [Transparency and Confidentiality](../../NextResearch/transparency-confidentiality-paradox/README.md)
+- [Human-Centered Impact Assessment](../../NextResearch/human-centered-impact-assessment/README.md)
+- [Data Ethics](../../NextResearch/data-ethics/README.md)
+- [Trustworthy Individual Approvals](../../NextResearch/individual-approvals/README.md)
+- [Industry 5.0](../../NextResearch/industry-5-0/README.md)
