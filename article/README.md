@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+> **Historical location:** Existing copies are preserved below; make future edits in [NextArticle](../NextArticle/README.md), the canonical research workspace. This page records the earlier structure.
+
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 This is **NextAgora's primary workspace for developing research articles** from the questions, contributions and evidence gathered in its topic folders. Research discussions remain in their topic folders; manuscripts are developed here and link back to those discussions.
