@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Ideas](ideas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md)
+
 **[Explore Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
 > Research, articles, discussions, templates and proposals copied from the Framework with source history preserved there. Research drafts are not validated findings.
