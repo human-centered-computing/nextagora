@@ -1,0 +1,11 @@
+# İnsan Merkezli Sosyal İletişim
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+Açık soru: Next Agora’da doğan fikirler sosyal medyada tartışılıp, gelen geri bildirim insan merkezli dönüşüme katkı sağlayabilir mi? Bu görüşler ihtiyaçları, itirazları ve engelleri keşfetmek için kullanılsın; kararın veya kamusal katılım sürecinin yerine geçmesin.
+
+Agora’dan tek bir somut soru seçin ve onaylı bir gönderiyle görüş isteyin. Agora’dan veya çevrim dışı katılım seçeneği de sunun. Belirli bir süre boyunca proje etiketindeki ve ilk gönderinin altındaki izinli açık yanıtları inceleyin. Tekrarları ve spam’i ayıklayın. Yapay zekâ tema önersin, itirazlar kaybolmasın; özet Agora’ya eklenmeden önce insan incelemesi olsun. Hangi görüşün öneriyi nasıl değiştirdiğini gerekçesiyle açıklayın.
+
+Beğeni ve gönderi sayısını kamuoyu saymayın. Özel paylaşımları almayın, kişileri profillemeyin, gereksiz kimlik bilgilerini tutmayın; kişiyi tanımlayan alıntılar için platform koşullarını ve izni kontrol edin. Düzeltme ve silme taleplerini geçerli koşullara göre işleyin. Gözlem, yorum ve açık soruları ayırın.
+
+[Sosyal iletişim araştırma tasarımı](RESEARCH-AND-PILOT.md) · [Next Discussion](../README.tr.md)
