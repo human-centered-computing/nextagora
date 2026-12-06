@@ -1,4 +1,4 @@
-# Idea proposals
+# Next Ideas: Idea proposals
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 

@@ -1,0 +1,27 @@
+# Doğrulama
+
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Amaç
+
+Katkının gerçekten gerçekleştiğini, kaynağını ve katkı sahibine ilişkin iddiaları kanıta dayalı olarak değerlendirmek.
+
+## İlk araştırma soruları
+
+- Bir katkı iddiası için hangi kanıtlar yeterlidir?
+- Kimlik ve kayıtlar gizliliği koruyarak nasıl doğrulanabilir?
+- Zaman damgaları, dijital imzalar ve sürüm geçmişinin sınırları nelerdir?
+
+## Burada nasıl çalışacağız?
+
+Burada soruları ve çözüm seçeneklerini, kaynakları, katkı sahiplerini, karşı görüşleri ve açık kararları ele alacağız. README sabit rehber olacak; kapsamlı bir soru olgunlaşınca gerekirse İngilizce isimli ayrı bir `*.md` dosyasında tarihler ve gerekçelerle tutulacak. Doğrulama sonucu kendiliğinden onay veya hukuki hak doğurmaz. Olgun fikirler [ideas](../../../ideas/README.tr.md), makaleler [article](../../../article/README.tr.md), projeler [projects](../../../projects/README.tr.md) altında geliştirilecek. Geniş katılımlı GitHub Discussions daha sonra açılabilir; şu anda açık değildir.
+
+## Sorumluluk ve bağlantılar
+
+Katılımcılar ve klasör sorumluları henüz atanmadı. Gerçek katkı sahipleri ve bakım sorumluları doğrulandığında kaydedilir. Açılacak her alt klasöre ayrıca README konur ve üst klasörden bağlantı verilir.
+
+[Emek ve Katkı ana klasörü](../README.tr.md)
+
+**Status:** Tartışma çerçevesi tanımlandı; henüz onaylanmış çözüm veya uygulama yok.

@@ -1,0 +1,35 @@
+# NextDiscussion
+
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+NextDiscussion is NextAgora’s single active entry point for all new and ongoing discussion threads. The old `discussions/` paths are preserved for earlier links. NextAgora topic maintainers keep one active record per discussion and cross-link related threads.
+
+Review papers, reports and prior projects in [Next Research](../NextResearch/README.md) and link the result back to the topic.
+
+Record arguments, counterarguments, evidence, stakeholder positions, unresolved questions, and decisions. Link each discussion to a proposal; maintain dissent rather than rewriting history.
+
+## Discussion workflow and topic index
+
+**The agreed starting point is discussion, not immediate project creation.** Participants examine questions, evidence, arguments, alternatives and disagreements in topic folders. When a reasoned proposal emerges, register and link it under [Ideas](../ideas/README.md). From there, develop an academic manuscript under [NextArticle](../NextArticle/README.md), a preliminary analysis under [NextRoadmap](../NextRoadmap/README.md), or a project candidate under [NextProject](../NextProject/README.md). None is mandatory. Link outputs back to their originating discussions.
+
+Each topic and subtopic must have a descriptive README explaining its purpose, research questions, contributors/maintenance responsibility (if assigned), source records and next steps. Use a separate named Markdown note for an extensive individual question when needed. The README is an index and current summary, not a raw conversation transcript. GitHub Discussions may be enabled later for broader debate after appropriate access and privacy review; no such feature is assumed active.
+
+### Handoff to NextRoadmap
+
+Use NextAgora for uncertainties, conflicting assumptions and topics still under discussion. When a point becomes clear enough to act on or review, record what was resolved, why, what remains disputed and the source discussion link. Record the bounded conclusion in [Agora’s preliminary analysis workspace](../NextRoadmap/README.md), clearly labeled as proposed or approved. No external transfer is automatic. Leave unresolved questions here; do not transfer them as settled facts.
+
+### Topic directory
+
+- [Harran advising pilot](harran-advising-pilot/README.md) — fictional discussion anchored to a public departmental example.
+
+- [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md) · [AR](effort-and-contribution/README.ar.md)
+- [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md) · [AR](participatory-governance/README.ar.md)
+- [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md) — evaluate actual benefits, rights, fairness, harms and long-term outcomes of feedback, tasks, projects and votes. [TR](human-centered-impact-assessment/README.tr.md) · [DE](human-centered-impact-assessment/README.de.md) · [AR](human-centered-impact-assessment/README.ar.md)
+
+- [NextEthics](next-ethics/README.md) — open ethics discussions across NextLife, starting with Data Ethics. [TR](next-ethics/README.tr.md) · [DE](next-ethics/README.de.md) · [AR](next-ethics/README.ar.md)
+
+[Back to NextAgora](../README.md)
+
+**Status:** Workspace documentation; legacy links stay intact; no external module or application changes.

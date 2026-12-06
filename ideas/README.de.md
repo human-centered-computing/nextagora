@@ -1,4 +1,4 @@
-# Ideenvorschläge
+# Next Ideas: Ideenvorschläge
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
