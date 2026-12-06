@@ -12,3 +12,7 @@ For substantial new drafts use `NextProject/<project-slug>/README.md`; start fro
 
 
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+
+## Project intake boundary
+
+Earlier governance models and directives remain design material in Next Discussion. Link them if a scoped candidate later arises; do not turn a discussion, a placeholder, or a draft directive into an active project. No new project candidate resulted from this inventory.

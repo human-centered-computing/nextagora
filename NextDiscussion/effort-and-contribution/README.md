@@ -14,6 +14,8 @@ This folder is a discussion workspace, not a separate NextLife project. Outcomes
 
 ## Topic folders
 
+- [Measuring Human Contribution](measuring-human-contribution/README.md) · [TR](measuring-human-contribution/README.tr.md) · [DE](measuring-human-contribution/README.de.md).
+
 - [Visibility](visibility/README.md) — Make work and contributions discoverable and traceable without exposing private details.
 - [Verification](verification/README.md) — Evaluate evidence that a contribution happened, its provenance and claims of authorship or participation.
 - [Approval](approval/README.md) — Design fair review and acceptance processes, with recorded decisions and routes for objections or appeals.

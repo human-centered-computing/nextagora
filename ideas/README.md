@@ -9,3 +9,11 @@ Capture a problem, affected people, assumptions, alternative approaches, evidenc
 [Back to NextAgora](../README.md)
 
 **Status:** Workspace documentation; no research or implementation files have been migrated automatically.
+
+
+- [Measuring Human Contribution](measuring-human-contribution/README.md)
+
+## Existing proposals, linked rather than copied
+
+- [Institutional coordination and scale alternatives](../NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md) are design proposals only. Their documents remain attached to the discussion; no institution has approved them here.
+- [Human-centered assessment cycle](../NextDiscussion/human-centered-impact-assessment/README.md#proposed-assessment-cycle) is a method proposal, not evidence of effects.
