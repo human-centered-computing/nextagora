@@ -11,7 +11,7 @@ Turn a discussion into a project candidate when it identifies a recurring or str
 For substantial new drafts use `NextProject/<project-slug>/README.md`; start from the [project brief template](PROJECT-TEMPLATE.md). Keep earlier projects at their [existing links](README.md).
 
 
-[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
 
 ## Project intake boundary
 
@@ -27,7 +27,7 @@ English is canonical. Keep Turkish, German and Arabic translations in this folde
 
 ### Files and subfolders
 
-- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): Historical illustrative candidate, not an active project
+- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): Historical illustrative candidate, not an active project
 - [`PROJECT-TEMPLATE.md`](PROJECT-TEMPLATE.md): Template for a project candidate
 
 Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.

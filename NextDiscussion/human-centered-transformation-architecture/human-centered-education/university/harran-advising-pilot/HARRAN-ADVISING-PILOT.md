@@ -33,7 +33,7 @@ Example export payload, conceptual only: topic URL and reviewed revision, questi
 
 ## Roadmap decision
 
-No implementation decision in this case. If a human decision is made, link both ways to [Agora analysis inputs](../../../../NextRoadmap/README.md) and the [canonical NextRoadmap analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora) and capture the options considered, rationale, decision owner, cited evidence and unresolved questions. NextAgora owns deliberation and source review; NextArticle owns the manuscript; NextRoadmap owns implementation decisions and plans.
+No implementation decision in this case. If a human decision is made, link both ways to [Agora analysis inputs](../../../../../NextRoadmap/README.md) and the [canonical NextRoadmap analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora) and capture the options considered, rationale, decision owner, cited evidence and unresolved questions. NextAgora owns deliberation and source review; NextArticle owns the manuscript; NextRoadmap owns implementation decisions and plans.
 
 ## Acceptance for a future UI pilot
 

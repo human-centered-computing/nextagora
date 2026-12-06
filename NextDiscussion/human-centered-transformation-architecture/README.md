@@ -19,4 +19,4 @@ The professionals trained in this field are **Human-Centered Transformation Arch
 
 [Siverek Education Pilot](siverek-education-pilot/README.md)
 
-[Education](education/README.md)
+[Human-Centered Education](human-centered-education/README.md)

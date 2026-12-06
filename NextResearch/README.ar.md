@@ -4,7 +4,7 @@
 
 نجمع هنا الأوراق والتقارير والمشاريع السابقة ومصادر البيانات ونراجعها. يوضح كل سجل النتيجة والصلة والحدود. يبقى النقاش في Next Discussion ولا يحدث نقل تلقائي.
 
-[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md)
+[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md)
 
 ## أبحاث الموضوعات
 
@@ -33,7 +33,7 @@
 
 ### الملفات والمجلدات الفرعية
 
-- [`HARRAN-ADVISING-SOURCES.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md): ملاحظات مصادر المثال السابق
+- [`HARRAN-ADVISING-SOURCES.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md): ملاحظات مصادر المثال السابق
 - [`SOURCE-CATALOG.md`](SOURCE-CATALOG.md): فهرس المصادر ونطاق البحث
 - [`SOURCE-REVIEW-TEMPLATE.md`](SOURCE-REVIEW-TEMPLATE.md): قالب مراجعة مصدر
 

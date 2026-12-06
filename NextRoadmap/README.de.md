@@ -4,7 +4,7 @@
 
 Hier sammeln wir Diskussionen, Quellen, Gegenargumente und offene Fragen. Verbindliche Analysen bleiben in Next Roadmap.
 
-- [Harran](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md)
+- [Harran](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-INPUT.md)
 - [NextArticle](../NextArticle/README.md)
 
 ## So wird dieser Ordner verwendet
@@ -15,7 +15,7 @@ Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben i
 
 ### Dateien und Unterordner
 
-- [`HARRAN-ADVISING-INPUT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md): Früheres Beispiel für eine Analysegrundlage
+- [`HARRAN-ADVISING-INPUT.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-INPUT.md): Früheres Beispiel für eine Analysegrundlage
 
 Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
 

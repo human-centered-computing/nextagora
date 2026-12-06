@@ -4,7 +4,7 @@
 
 Yeni ve devam eden tüm tartışmaları bu klasörde yürütün. Makale çalışması, ön analiz ve proje önerisi ayrı Agora klasörlerine bağlantıyla bağlanır; tartışma kopyalanmaz.
 
-- [Harran](human-centered-transformation-architecture/education/harran-advising-pilot/README.tr.md)
+- [Harran](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.tr.md)
 - [Effort and Contribution](effort-and-contribution/README.tr.md)
 - [Participatory Governance](participatory-governance/README.tr.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.tr.md)
@@ -23,7 +23,7 @@ Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
 Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
 
 - [`effort-and-contribution/`](effort-and-contribution/README.tr.md)
-- [`harran-advising-pilot/`](human-centered-transformation-architecture/education/harran-advising-pilot/README.tr.md)
+- [`harran-advising-pilot/`](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.tr.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.tr.md)
 - [`industry-5-0/`](industry-5-0/README.tr.md)
 - [`next-ethics/`](next-ethics/README.tr.md)

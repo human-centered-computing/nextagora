@@ -19,4 +19,4 @@
 
 [تجربة التعليم في سيفَرَك](siverek-education-pilot/README.ar.md)
 
-[التعليم](education/README.ar.md)
+[التعليم المتمحور حول الإنسان](human-centered-education/README.ar.md)

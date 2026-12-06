@@ -19,4 +19,4 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 
 [Bildungspilot Siverek](siverek-education-pilot/README.de.md)
 
-[Bildung](education/README.de.md)
+[Menschenzentrierte Bildung](human-centered-education/README.de.md)

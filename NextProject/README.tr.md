@@ -5,7 +5,7 @@
 Tartışmadan çıkan proje adaylarını önce burada oluşturup geliştiririz. Tartışma bağlantısı, ihtiyaç, kimlere fayda sağlanacağı, kapsam, sorumlu, sonraki adım ve ölçüm planı aynı yerde tutulur. Durumlar: aday, hazırlanıyor, incelemeye hazır. Erteleme veya vazgeçme gerekçesi de kaydedilir. Ayrı Next Project’e aktarım yalnızca yetkili insan kararıyla ve daha sonra yapılır. Şimdilik otomatik aktarım yoktur.
 
 
-[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+[Harran advising project candidate](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
 
 [Proje Adayı Şablonu](PROJECT-TEMPLATE.tr.md)
 
@@ -17,7 +17,7 @@ Kapsamı olan öneriyi proje adayı şablonuna yazın. İhtiyacı, kanıtı, etk
 
 ### Dosyalar ve alt klasörler
 
-- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): Yalnızca önceki örnek aday; aktif proje değil
+- [`HARRAN-ADVISING-CANDIDATE.md`](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-CANDIDATE.md): Yalnızca önceki örnek aday; aktif proje değil
 - [`PROJECT-TEMPLATE.tr.md`](PROJECT-TEMPLATE.tr.md): Proje adayı şablonu
 
 Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
