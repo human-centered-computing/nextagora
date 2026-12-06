@@ -15,5 +15,8 @@
 - [الزراعة المتمحورة حول الإنسان](human-centered-agriculture/README.ar.md): العمل الزراعي وسبل العيش الريفية والوصول إلى الخدمات.
 - [المدينة المتمحورة حول الإنسان](human-centered-city/README.ar.md): تصميم المدينة مع السكان والفضاء العام والتنقل والوصول إلى الخدمات.
 - [الصناعة المتمحورة حول الإنسان](human-centered-industry/README.ar.md): تصميم العمل ورفاه العاملين وسلامتهم ومشاركتهم.
+- [الصحة المتمحورة حول الإنسان](human-centered-health/README.ar.md)
 
 [تجربة التعليم في سيفَرَك](siverek-education-pilot/README.ar.md)
+
+[التعليم](education/README.ar.md)

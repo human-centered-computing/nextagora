@@ -20,7 +20,7 @@ Jedes Thema erscheint einmal, nicht jede Datei oder Übersetzung. Koordinationss
 | 12 | Datenethik | [Diskussion](../next-ethics/README.md) |
 | 13 | Vertrauenswürdige individuelle Freigaben | [Diskussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Industrie 5.0 | [Diskussion](../industry-5-0/README.md) |
-| 15 | Menschenzentrierte Landwirtschaft | [Diskussion](../human-centered-farming/README.de.md) |
+| 15 | Menschenzentrierte Landwirtschaft | [Diskussion](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.de.md) |
 | 16 | Menschenzentrierte Transformationsarchitektur | [Diskussion](../human-centered-transformation-architecture/README.de.md) · [Pilotvorschlag](../../NextProject/human-centered-transformation-architecture/README.de.md) |
 
 Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesicherten Ergebnissen unterscheiden.
@@ -58,7 +58,7 @@ Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesiche
 - [Datenethik](../../NextResearch/data-ethics/README.de.md)
 - [Vertrauenswürdige individuelle Freigaben](../../NextResearch/individual-approvals/README.de.md)
 - [Industrie 5.0](../../NextResearch/industry-5-0/README.de.md)
-- [Menschenzentrierte Landwirtschaft](../../NextResearch/human-centered-farming/README.de.md)
+- [Menschenzentrierte Landwirtschaft](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.de.md)
 
 ## So wird dieser Ordner verwendet
 

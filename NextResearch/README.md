@@ -6,7 +6,7 @@ Next Research is NextAgora's shared evidence workspace for papers, reports, earl
 
 Next Discussion owns debate; Next Article, Next Roadmap and Next Project draw on reviewed evidence for their own preliminary work. No automatic transfer or publication. NextAgora contributors maintain the source reviews; record who reviewed what and when. Keep restricted raw data out.
 
-[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](HARRAN-ADVISING-SOURCES.md)
+[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md)
 
 
 - [Measuring Human Contribution](measuring-human-contribution/README.md)
@@ -43,7 +43,7 @@ English is canonical. Keep Turkish, German and Arabic translations in this folde
 
 ### Files and subfolders
 
-- [`HARRAN-ADVISING-SOURCES.md`](HARRAN-ADVISING-SOURCES.md): Source notes for the earlier example
+- [`HARRAN-ADVISING-SOURCES.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md): Source notes for the earlier example
 - [`SOURCE-CATALOG.md`](SOURCE-CATALOG.md): Reference index and search scope
 - [`SOURCE-REVIEW-TEMPLATE.md`](SOURCE-REVIEW-TEMPLATE.md): Template for a new source review
 

@@ -4,7 +4,7 @@
 
 يجمع هذا المجلد النقاشات والمصادر والآراء المعارضة والأسئلة المفتوحة. تبقى سجلات التحليل المعتمدة في Next Roadmap.
 
-- [Harran](HARRAN-ADVISING-INPUT.md)
+- [Harran](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md)
 - [NextArticle](../NextArticle/README.md)
 
 ## كيفية استخدام هذا المجلد
@@ -15,7 +15,7 @@
 
 ### الملفات والمجلدات الفرعية
 
-- [`HARRAN-ADVISING-INPUT.md`](HARRAN-ADVISING-INPUT.md): مثال سابق على مدخلات التحليل
+- [`HARRAN-ADVISING-INPUT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md): مثال سابق على مدخلات التحليل
 
 ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
 

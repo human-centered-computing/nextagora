@@ -32,7 +32,7 @@ The existing [Participatory Governance → Institutional Transformation article]
 
 ## Article index
 
-- [Harran advising research pilot](HARRAN-ADVISING-PILOT.md) · [Analysis input example](../NextRoadmap/HARRAN-ADVISING-INPUT.md).
+- [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md) · [Analysis input example](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md).
 
 - [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim research on NextVoice individual feedback and impact measurement, NextVote group surveys/decisions, three institutional impacts and human–AI-assisted NextResult evidence validation. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md) · [AR](participatory-governance-to-institutional-transformation/README.ar.md)
 
@@ -56,7 +56,7 @@ English is canonical. Keep Turkish, German and Arabic translations in this folde
 
 ### Files and subfolders
 
-- [`HARRAN-ADVISING-PILOT.md`](HARRAN-ADVISING-PILOT.md): Earlier illustrative note; not current pilot evidence
+- [`HARRAN-ADVISING-PILOT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md): Earlier illustrative note; not current pilot evidence
 
 Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
 

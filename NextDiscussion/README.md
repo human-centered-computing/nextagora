@@ -24,7 +24,7 @@ Use NextAgora for uncertainties, conflicting assumptions and topics still under 
 
 ### Topic directory
 
-- [Harran advising pilot](harran-advising-pilot/README.md) — fictional discussion anchored to a public departmental example.
+- [Harran advising pilot](human-centered-transformation-architecture/education/harran-advising-pilot/README.md) — fictional discussion anchored to a public departmental example.
 
 - [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md) · [AR](effort-and-contribution/README.ar.md)
 - [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md) · [AR](participatory-governance/README.ar.md)
@@ -51,7 +51,7 @@ This README is the topic record; no separate document is needed to start.
 Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
 
 - [`effort-and-contribution/`](effort-and-contribution/README.md)
-- [`harran-advising-pilot/`](harran-advising-pilot/README.md)
+- [`harran-advising-pilot/`](human-centered-transformation-architecture/education/harran-advising-pilot/README.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
 - [`industry-5-0/`](industry-5-0/README.md)
 - [`next-ethics/`](next-ethics/README.md)

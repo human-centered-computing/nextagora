@@ -4,7 +4,7 @@
 
 Analizlere girdi olan tartışmalar, kaynaklar, karşı görüşler ve açık sorular burada toplanır. Onaylı analiz kayıtları Next Roadmap’te kalır.
 
-- [Harran](HARRAN-ADVISING-INPUT.md)
+- [Harran](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md)
 - [NextArticle](../NextArticle/README.md)
 
 ## Bu klasör nasıl kullanılır?
@@ -15,7 +15,7 @@ Analizlere girdi olan tartışmalar, kaynaklar, karşı görüşler ve açık so
 
 ### Dosyalar ve alt klasörler
 
-- [`HARRAN-ADVISING-INPUT.md`](HARRAN-ADVISING-INPUT.md): Önceki örnek analiz girdisi
+- [`HARRAN-ADVISING-INPUT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md): Önceki örnek analiz girdisi
 
 Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
 
