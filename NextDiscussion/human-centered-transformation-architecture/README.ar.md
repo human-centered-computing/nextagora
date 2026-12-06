@@ -28,3 +28,4 @@
 - [البيئة والمناخ المتمحوران حول الإنسان](human-centered-environment-and-climate/README.ar.md)
 - [الخدمات الاجتماعية المتمحورة حول الإنسان](human-centered-social-services/README.ar.md)
 - [السياسة المتمحورة حول الإنسان](human-centered-politics/README.ar.md)
+- [القانون المتمحور حول الإنسان](human-centered-law/README.ar.md)
