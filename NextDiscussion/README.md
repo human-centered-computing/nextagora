@@ -6,6 +6,8 @@
 
 NextDiscussion is NextAgora’s single active entry point for all new and ongoing discussion threads. The old `discussions/` paths are preserved for earlier links. NextAgora topic maintainers keep one active record per discussion and cross-link related threads.
 
+Review papers, reports and prior projects in [Next Research](../NextResearch/README.md) and link the result back to the topic.
+
 Record arguments, counterarguments, evidence, stakeholder positions, unresolved questions, and decisions. Link each discussion to a proposal; maintain dissent rather than rewriting history.
 
 ## Discussion workflow and topic index
