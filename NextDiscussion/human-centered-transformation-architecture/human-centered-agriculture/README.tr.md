@@ -7,4 +7,6 @@ Tarımsal dönüşümü çiftçilerle birlikte tasarlayın. Erişimi, geçim ko�
 - [Kooperatif ve Biçerdöver](cooperative-combine-harvesting/README.tr.md)
 - [Human-Centered Farming](../../human-centered-farming/README.tr.md)
 
+- [Sera, Balık Havuzu ve Güneş Enerjisi](greenhouse-fish-pond-solar-energy/README.tr.md)
+
 [Üst konu](../README.tr.md)

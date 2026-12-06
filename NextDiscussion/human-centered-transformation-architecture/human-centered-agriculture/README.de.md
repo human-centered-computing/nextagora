@@ -7,4 +7,6 @@ Landwirtschaftlichen Wandel gemeinsam mit Betrieben gestalten. Zugang, Lebensgru
 - [Genossenschaftlicher Mähdrusch](cooperative-combine-harvesting/README.de.md)
 - [Human-Centered Farming](../../human-centered-farming/README.de.md)
 
+- [Gewächshaus, Fischteich und Solarenergie](greenhouse-fish-pond-solar-energy/README.de.md)
+
 [Übergeordnetes Thema](../README.de.md)

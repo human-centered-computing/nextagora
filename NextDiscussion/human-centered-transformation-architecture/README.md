@@ -16,4 +16,4 @@ The professionals trained in this field are **Human-Centered Transformation Arch
 - [Human-Centered City](human-centered-city/README.md): city design with residents, public space, mobility and access to services.
 - [Human-Centered Industry](human-centered-industry/README.md): work design, worker well-being, safety and participation.
 
-[Pilot proposal](../../NextProject/human-centered-transformation-architecture/README.md)
+[Siverek Education Pilot](siverek-education-pilot/README.md)

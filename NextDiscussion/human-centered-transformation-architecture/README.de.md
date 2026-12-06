@@ -16,4 +16,4 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 - [Menschenzentrierte Stadt](human-centered-city/README.de.md): Stadtgestaltung mit der Bevölkerung, öffentlicher Raum, Mobilität und Zugang zu Dienstleistungen.
 - [Menschenzentrierte Industrie](human-centered-industry/README.de.md): Arbeitsgestaltung, Wohlbefinden, Sicherheit und Mitsprache der Beschäftigten.
 
-[Pilotvorschlag](../../NextProject/human-centered-transformation-architecture/README.de.md)
+[Bildungspilot Siverek](siverek-education-pilot/README.de.md)
