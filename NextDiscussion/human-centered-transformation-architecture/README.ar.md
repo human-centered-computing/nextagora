@@ -29,3 +29,5 @@
 - [الخدمات الاجتماعية المتمحورة حول الإنسان](human-centered-social-services/README.ar.md)
 - [السياسة المتمحورة حول الإنسان](human-centered-politics/README.ar.md)
 - [القانون المتمحور حول الإنسان](human-centered-law/README.ar.md)
+
+[الأعمال اللاحقة](FUTURE-WORK.ar.md)

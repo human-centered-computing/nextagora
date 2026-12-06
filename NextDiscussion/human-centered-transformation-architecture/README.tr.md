@@ -29,3 +29,5 @@ Bu alanda yetişen meslek insanları **İnsan Merkezli Dönüşüm Mimarları**.
 - [İnsan Merkezli Sosyal Hizmetler](human-centered-social-services/README.tr.md)
 - [İnsan Merkezli Siyaset](human-centered-politics/README.tr.md)
 - [İnsan Merkezli Hukuk](human-centered-law/README.tr.md)
+
+[Gelecek çalışmalar](FUTURE-WORK.tr.md)
