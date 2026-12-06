@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[HUMAN-CENTERED TRANSFORMATION ARCHITECTURE](human-centered-transformation-architecture/README.ar.md)**
+
 تُدار المناقشات الجديدة والمستمرة هنا. ترتبط مسودات المقالات والتحليلات الأولية ومقترحات المشاريع بالنقاش دون نسخه.
 
 - [Harran](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.ar.md)

@@ -1,4 +1,6 @@
-# هندسة التحوّل المتمحور حول الإنسان
+# HUMAN-CENTERED TRANSFORMATION ARCHITECTURE
+
+**هندسة التحوّل المتمحور حول الإنسان**
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 

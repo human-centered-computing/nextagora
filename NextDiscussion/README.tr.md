@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[HUMAN-CENTERED TRANSFORMATION ARCHITECTURE](human-centered-transformation-architecture/README.tr.md)**
+
 Yeni ve devam eden tüm tartışmaları bu klasörde yürütün. Makale çalışması, ön analiz ve proje önerisi ayrı Agora klasörlerine bağlantıyla bağlanır; tartışma kopyalanmaz.
 
 - [Harran](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.tr.md)

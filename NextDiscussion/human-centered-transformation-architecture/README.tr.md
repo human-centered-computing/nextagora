@@ -1,4 +1,6 @@
-# İnsan Merkezli Dönüşüm Mimarlığı
+# HUMAN-CENTERED TRANSFORMATION ARCHITECTURE
+
+**İnsan Merkezli Dönüşüm Mimarlığı**
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
