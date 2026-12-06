@@ -24,3 +24,6 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 [Menschenzentrierte Bildung](human-centered-education/README.de.md)
 
 [Governance](governance/README.de.md) · [Datenethik](data-ethics/README.de.md)
+
+- [Menschenzentrierte Umwelt und Klima](human-centered-environment-and-climate/README.de.md)
+- [Menschenzentrierte Sozialdienste](human-centered-social-services/README.de.md)

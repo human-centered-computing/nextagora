@@ -22,3 +22,6 @@ The professionals trained in this field are **Human-Centered Transformation Arch
 [Human-Centered Education](human-centered-education/README.md)
 
 [Governance](governance/README.md) · [Data Ethics](data-ethics/README.md)
+
+- [Human-Centered Environment and Climate](human-centered-environment-and-climate/README.md)
+- [Human-Centered Social Services](human-centered-social-services/README.md)

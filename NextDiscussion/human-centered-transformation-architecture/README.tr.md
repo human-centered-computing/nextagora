@@ -24,3 +24,6 @@ Bu alanda yetişen meslek insanları **İnsan Merkezli Dönüşüm Mimarları**.
 [İnsan Merkezli Eğitim](human-centered-education/README.tr.md)
 
 [Yönetişim](governance/README.tr.md) · [Veri Etiği](data-ethics/README.tr.md)
+
+- [İnsan Merkezli Çevre ve İklim](human-centered-environment-and-climate/README.tr.md)
+- [İnsan Merkezli Sosyal Hizmetler](human-centered-social-services/README.tr.md)
