@@ -20,3 +20,5 @@
 [تجربة التعليم في سيفَرَك](siverek-education-pilot/README.ar.md)
 
 [التعليم المتمحور حول الإنسان](human-centered-education/README.ar.md)
+
+[الحوكمة](governance/README.ar.md) · [أخلاقيات البيانات](data-ethics/README.ar.md)

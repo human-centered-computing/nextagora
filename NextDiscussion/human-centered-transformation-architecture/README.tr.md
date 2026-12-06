@@ -20,3 +20,5 @@ Bu alanda yetişen meslek insanları **İnsan Merkezli Dönüşüm Mimarları**.
 [Siverek Eğitim Pilotu](siverek-education-pilot/README.tr.md)
 
 [İnsan Merkezli Eğitim](human-centered-education/README.tr.md)
+
+[Yönetişim](governance/README.tr.md) · [Veri Etiği](data-ethics/README.tr.md)

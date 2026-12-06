@@ -14,7 +14,7 @@ Next Discussion owns debate; Next Article, Next Roadmap and Next Project draw on
 ## Existing research paths
 
 - [Industry 5.0 literature](industry-5-0/README.md)
-- [Transparency–confidentiality reading list](transparency-confidentiality-paradox/README.md)
+- [Transparency–confidentiality reading list](../NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.md)
 
 ## Topic reviews
 
@@ -26,12 +26,12 @@ Next Discussion owns debate; Next Article, Next Roadmap and Next Project draw on
 - [Contribution Verification](contribution-verification/README.md)
 - [Contribution Visibility](contribution-visibility/README.md)
 - [Blockchain and Record Integrity](blockchain-and-record-integrity/README.md)
-- [Institutional Governance and Design](institutional-governance/README.md)
-- [Digital and AI Governance](digital-and-ai-governance/README.md)
-- [Participatory Governance](participatory-governance/README.md)
-- [Transparency and Confidentiality](transparency-confidentiality-paradox/README.md)
+- [Institutional Governance and Design](../NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/research/README.md)
+- [Digital and AI Governance](../NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.md)
+- [Participatory Governance](../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/research/README.md)
+- [Transparency and Confidentiality](../NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md)
-- [Data Ethics](data-ethics/README.md)
+- [Data Ethics](../NextDiscussion/human-centered-transformation-architecture/data-ethics/research/README.md)
 - [Trustworthy Individual Approvals](individual-approvals/README.md)
 - [Industry 5.0](industry-5-0/README.md)
 
@@ -53,15 +53,15 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`contribution-approval/`](contribution-approval/README.md)
 - [`contribution-verification/`](contribution-verification/README.md)
 - [`contribution-visibility/`](contribution-visibility/README.md)
-- [`data-ethics/`](data-ethics/README.md)
-- [`digital-and-ai-governance/`](digital-and-ai-governance/README.md)
+- [`data-ethics/`](../NextDiscussion/human-centered-transformation-architecture/data-ethics/research/README.md)
+- [`digital-and-ai-governance/`](../NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.md)
 - [`effort-and-contribution/`](effort-and-contribution/README.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
 - [`individual-approvals/`](individual-approvals/README.md)
 - [`industry-5-0/`](industry-5-0/README.md)
-- [`institutional-governance/`](institutional-governance/README.md)
+- [`institutional-governance/`](../NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/research/README.md)
 - [`measuring-human-contribution/`](measuring-human-contribution/README.md)
-- [`participatory-governance/`](participatory-governance/README.md)
-- [`transparency-confidentiality-paradox/`](transparency-confidentiality-paradox/README.md)
+- [`participatory-governance/`](../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/research/README.md)
+- [`transparency-confidentiality-paradox/`](../NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.md)
 
 [Back to the parent folder](../README.md)

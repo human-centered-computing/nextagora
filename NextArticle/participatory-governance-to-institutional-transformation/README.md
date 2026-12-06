@@ -50,12 +50,12 @@ The names indicate an **intended joint article**, not confirmed submission-ready
 2. **Conceptual / design-science modeling:** Define roles, decision rights, information flows and data records for NextVoice, NextVote, NextTask and NextProject; document alternative designs and assumptions.
 3. **Legal and ethical assessment:** Examine institutional authority, consultation versus binding votes, equality, accessibility, personal data protection, security, explainability, human oversight and avenues for appeal.
 4. **Evaluation design:** Define representative use cases and a possible authorized pilot, comparison criteria and human-outcome measures; **no pilot results or empirical validation are claimed**.
-5. **Revision:** Use evidence and critical feedback from the [originating discussion](../../NextDiscussion/participatory-governance/README.md), retaining disagreements and limitations.
+5. **Revision:** Use evidence and critical feedback from the [originating discussion](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md), retaining disagreements and limitations.
 
 ## Files and records
 
 - [manuscript.md](manuscript.md) — English working outline and preliminary manuscript structure. Not a completed paper.
-- [Source discussion / Participatory Governance](../../NextDiscussion/participatory-governance/README.md) — research questions, debate, rationale, and links to possible HCU narratives.
+- [Source discussion / Participatory Governance](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md) — research questions, debate, rationale, and links to possible HCU narratives.
 - [NextAgora article index](../README.md) — canonical listing of manuscripts.
 - [NextAgora ideas](../../NextIdeas/README.md) — an explicit idea proposal and stable identifier may be registered as the conceptual model matures.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) — evidence-based contributor recognition and authorship distinction.
@@ -82,7 +82,7 @@ Agree on the final title, one primary research question, research type (conceptu
 
 **Documentation standard:** Each new subfolder must contain a descriptive README and be linked here. Do not publish confidential feedback, identifiable personal data or ballots without appropriate authorization. Record material AI assistance according to the target journal's policies.
 
-[Back to article index](../README.md) · [Back to topic discussion](../../NextDiscussion/participatory-governance/README.md)
+[Back to article index](../README.md) · [Back to topic discussion](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md)
 
 ## How to use this folder
 

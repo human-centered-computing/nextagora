@@ -86,7 +86,7 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 - [Next Ideas](NextIdeas/README.md)
 - [Tartışmalar](NextDiscussion/README.md)
 - [Emek ve Katkı](NextDiscussion/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
-- [Katılımcı Yönetişim](NextDiscussion/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.
+- [Katılımcı Yönetişim](NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.
 - [İnsan Merkezli Etki Değerlendirmesi](NextDiscussion/human-centered-impact-assessment/README.tr.md) — üçüncü tartışma konusu; çalışmaların insan üzerindeki gerçek sonuçlarını, hakları, zararları ve iyileştirme kararlarını değerlendirme.
 - [Makale geliştirme](NextArticle/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
 - [Projelendirme](NextProject/README.md)

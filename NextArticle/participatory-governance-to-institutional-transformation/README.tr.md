@@ -50,12 +50,12 @@ Bu kayıt ortak makale niyetini gösterir. Kesin yazar sırası, akademik kurum 
 2. **Kavramsal / tasarım bilimi modeli:** NextVoice, NextVote, NextTask ve NextProject arasındaki rol, veri, karar ve etki ilişkilerinin tanımlanması; alternatif modellerin eleştirel karşılaştırılması.
 3. **Hukuki ve etik inceleme:** Yetki, temsil, danışma ile bağlayıcı oylama ayrımı, KVKK, insan denetimi, ayrımcılık, denetlenebilirlik ve itiraz süreçlerinin analizi.
 4. **Değerlendirme tasarımı:** Örnek olayların, olası yetkilendirilmiş bir pilotun, ölçütlerin ve sınırlılıkların belirlenmesi. **Henüz saha verisi veya etki bulgusu yoktur.**
-5. **Geri besleme:** [Katılımcı Yönetişim tartışmasına](../../NextDiscussion/participatory-governance/README.tr.md) geri dönülerek karşı görüş ve yeni kanıtlarla modelin iyileştirilmesi.
+5. **Geri besleme:** [Katılımcı Yönetişim tartışmasına](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.tr.md) geri dönülerek karşı görüş ve yeni kanıtlarla modelin iyileştirilmesi.
 
 ## Dosyalar ve ilişkiler
 
 - [manuscript.md](manuscript.md) — İngilizce ilk makale iskeleti; tamamlanmış makale değildir.
-- [Kaynak tartışma: Katılımcı Yönetişim](../../NextDiscussion/participatory-governance/README.tr.md) — araştırma soruları ve tartışmalar.
+- [Kaynak tartışma: Katılımcı Yönetişim](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.tr.md) — araştırma soruları ve tartışmalar.
 - [Makale dizini](../README.tr.md) — tüm makalelerin ortak listesi.
 - [Fikirler](../../NextIdeas/README.tr.md) — model olgunlaştığında ayrıca tanımlanabilecek fikir kaydı.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.tr.md) — gerçek katkılar ve bilimsel yazarlık ayrımı.
@@ -82,7 +82,7 @@ Kesin makale başlığını, temel araştırma sorusunu, yöntemi, hangi hukuk d
 
 **Belgelendirme ilkesi:** Oluşturulacak her alt klasörde ayrı açıklayıcı README bulunur. Özel başvurular, kişisel bilgiler veya gizli oy verileri yetkisiz biçimde yayımlanmaz. Yapay zekâ desteği hedef yayın yerinin ilkelerine uygun şekilde açıklanır.
 
-[Makale ana dizini](../README.tr.md) · [Kaynak tartışma](../../NextDiscussion/participatory-governance/README.tr.md)
+[Makale ana dizini](../README.tr.md) · [Kaynak tartışma](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.tr.md)
 
 ## Bu klasör nasıl kullanılır?
 

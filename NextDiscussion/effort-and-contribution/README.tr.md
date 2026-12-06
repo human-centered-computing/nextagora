@@ -20,7 +20,7 @@ Bu klasör uygulama deposu değil, tartışma alanıdır. Çıktılar [NextContr
 - [Doğrulama](verification/README.tr.md) — Katkının gerçekten gerçekleştiğini, kaynağını ve katkı sahibine ilişkin iddiaları kanıta dayalı olarak değerlendirmek.
 - [Onay](approval/README.tr.md) — Katkıların değerlendirilmesi, kabulü, itirazı ve karar gerekçelerinin kayıt altına alınması için adil süreçler tasarlamak.
 - [Blockchain ve Kayıt Bütünlüğü](blockchain/README.tr.md) — Dijital imza, zaman damgası, değişiklik geçmişi ve dağıtık kayıt seçeneklerini karşılaştırmak; blockchain'i ihtiyaç ve maliyetleri doğrulandığında değerlendirmek.
-- [Yönetişim](governance/README.tr.md) — Katkıların tanınmasında katılımcı rolleri, haklar, sorumluluklar, adil karar alma ve denetim mekanizmalarını belirlemek.
+- [Yönetişim](../human-centered-transformation-architecture/governance/institutional-governance/README.tr.md) — Katkıların tanınmasında katılımcı rolleri, haklar, sorumluluklar, adil karar alma ve denetim mekanizmalarını belirlemek.
 
 ## Human-Centered Universe hikâyeleri
 
@@ -103,7 +103,7 @@ Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çe
 
 - [`approval/`](approval/README.tr.md)
 - [`blockchain/`](blockchain/README.tr.md)
-- [`governance/`](governance/README.tr.md)
+- [`governance/`](../human-centered-transformation-architecture/governance/institutional-governance/README.tr.md)
 - [`measuring-human-contribution/`](measuring-human-contribution/README.tr.md)
 - [`verification/`](verification/README.tr.md)
 - [`visibility/`](visibility/README.tr.md)

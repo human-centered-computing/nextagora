@@ -103,7 +103,7 @@ Start with the discussion in NextAgora. Prepare early drafts, preliminary analys
 - [NextDiscussion](NextDiscussion/README.md) — start and continue all Agora discussions here.
 - [Previous discussion paths](NextDiscussion/README.md) — maintained for historical links.
 - [Effort and Contribution](NextDiscussion/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
-- [Participatory Governance](NextDiscussion/participatory-governance/README.md) — second discussion topic; participation via planned NextVoice and NextVote, including accountable feedback-to-action pathways.
+- [Participatory Governance](NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md) — second discussion topic; participation via planned NextVoice and NextVote, including accountable feedback-to-action pathways.
 - [Human-Centered Impact Assessment](NextDiscussion/human-centered-impact-assessment/README.md) — cross-cutting discussion topic for verifying human benefits, rights, harms and corrective action, rather than counting completed activities.
 - [Previous article workspace](NextArticle/README.md) — retained copies and historical links; edit in NextArticle.
 - [Projects](NextProject/README.md) — project briefs, prototypes, implementation planning, and evaluation.

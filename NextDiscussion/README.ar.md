@@ -6,9 +6,9 @@
 
 - [Harran](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.ar.md)
 - [Effort and Contribution](effort-and-contribution/README.ar.md)
-- [Participatory Governance](participatory-governance/README.ar.md)
+- [Participatory Governance](human-centered-transformation-architecture/governance/participatory-governance/README.ar.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.ar.md)
-- [NextEthics](next-ethics/README.ar.md)
+- [NextEthics](human-centered-transformation-architecture/data-ethics/README.ar.md)
 
 ## كيفية استخدام هذا المجلد
 
@@ -26,8 +26,8 @@
 - [`harran-advising-pilot/`](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.ar.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.ar.md)
 - [`industry-5-0/`](industry-5-0/README.ar.md)
-- [`next-ethics/`](next-ethics/README.ar.md)
-- [`participatory-governance/`](participatory-governance/README.ar.md)
+- [`next-ethics/`](human-centered-transformation-architecture/data-ethics/README.ar.md)
+- [`participatory-governance/`](human-centered-transformation-architecture/governance/participatory-governance/README.ar.md)
 - [`topic-catalog/`](topic-catalog/README.ar.md)
 
 [العودة إلى المجلد الأعلى](../README.ar.md)

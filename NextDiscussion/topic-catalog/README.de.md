@@ -12,13 +12,13 @@ Jedes Thema erscheint einmal, nicht jede Datei oder Übersetzung. Koordinationss
 | 4 | Prüfung von Beiträgen | [Diskussion](../effort-and-contribution/verification/README.md) |
 | 5 | Sichtbarkeit von Beiträgen | [Diskussion](../effort-and-contribution/visibility/README.md) |
 | 6 | Blockchain und Integrität | [Diskussion](../effort-and-contribution/blockchain/README.md) |
-| 7 | Institutionelle Governance und Gestaltung | [Diskussion](../effort-and-contribution/governance/README.md) |
-| 8 | Digital- und KI-Governance | [Diskussion](../effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md) |
-| 9 | Partizipative Governance | [Diskussion](../participatory-governance/README.md) |
-| 10 | Transparenz und Vertraulichkeit | [Diskussion](../participatory-governance/transparency-confidentiality-paradox.md) |
+| 7 | Institutionelle Governance und Gestaltung | [Diskussion](../human-centered-transformation-architecture/governance/institutional-governance/README.md) |
+| 8 | Digital- und KI-Governance | [Diskussion](../human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md) |
+| 9 | Partizipative Governance | [Diskussion](../human-centered-transformation-architecture/governance/participatory-governance/README.md) |
+| 10 | Transparenz und Vertraulichkeit | [Diskussion](../human-centered-transformation-architecture/governance/participatory-governance/transparency-confidentiality-paradox.md) |
 | 11 | Menschenzentrierte Wirkungsbewertung | [Diskussion](../human-centered-impact-assessment/README.md) |
-| 12 | Datenethik | [Diskussion](../next-ethics/README.md) |
-| 13 | Vertrauenswürdige individuelle Freigaben | [Diskussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
+| 12 | Datenethik | [Diskussion](../human-centered-transformation-architecture/data-ethics/README.md) |
+| 13 | Vertrauenswürdige individuelle Freigaben | [Diskussion](../human-centered-transformation-architecture/data-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Industrie 5.0 | [Diskussion](../industry-5-0/README.md) |
 | 15 | Menschenzentrierte Landwirtschaft | [Diskussion](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.de.md) |
 | 16 | Menschenzentrierte Transformationsarchitektur | [Diskussion](../human-centered-transformation-architecture/README.de.md) · [Pilotvorschlag](../../NextProject/human-centered-transformation-architecture/README.de.md) |
@@ -33,12 +33,12 @@ Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesiche
 - [Prüfung von Beiträgen](../../NextRoadmap/contribution-verification/README.de.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.de.md)
 - [Sichtbarkeit von Beiträgen](../../NextRoadmap/contribution-visibility/README.de.md)
 - [Blockchain und Integrität](../../NextRoadmap/blockchain-and-record-integrity/README.de.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.de.md)
-- [Institutionelle Governance und Gestaltung](../../NextRoadmap/institutional-governance/README.de.md)
-- [Digital- und KI-Governance](../../NextRoadmap/digital-and-ai-governance/README.de.md)
-- [Partizipative Governance](../../NextRoadmap/participatory-governance/README.de.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.de.md)
-- [Transparenz und Vertraulichkeit](../../NextRoadmap/transparency-confidentiality-paradox/README.de.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.de.md)
+- [Institutionelle Governance und Gestaltung](../human-centered-transformation-architecture/governance/institutional-governance/preliminary-analysis/README.de.md)
+- [Digital- und KI-Governance](../human-centered-transformation-architecture/governance/digital-and-ai-governance/preliminary-analysis/README.de.md)
+- [Partizipative Governance](../human-centered-transformation-architecture/governance/participatory-governance/preliminary-analysis/README.de.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.de.md)
+- [Transparenz und Vertraulichkeit](../human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/preliminary-analysis/README.de.md) · [NextResearch](../human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.de.md)
 - [Menschenzentrierte Wirkungsbewertung](../../NextRoadmap/human-centered-impact-assessment/README.de.md)
-- [Datenethik](../../NextRoadmap/data-ethics/README.de.md)
+- [Datenethik](../human-centered-transformation-architecture/data-ethics/preliminary-analysis/README.de.md)
 - [Vertrauenswürdige individuelle Freigaben](../../NextRoadmap/individual-approvals/README.de.md)
 - [Industrie 5.0](../../NextRoadmap/industry-5-0/README.de.md) · [NextResearch](../../NextResearch/industry-5-0/README.de.md) · [NextArticle](../../NextArticle/industry-5-0/README.de.md)
 
@@ -50,12 +50,12 @@ Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesiche
 - [Prüfung von Beiträgen](../../NextResearch/contribution-verification/README.de.md)
 - [Sichtbarkeit von Beiträgen](../../NextResearch/contribution-visibility/README.de.md)
 - [Blockchain und Integrität](../../NextResearch/blockchain-and-record-integrity/README.de.md)
-- [Institutionelle Governance und Gestaltung](../../NextResearch/institutional-governance/README.de.md)
-- [Digital- und KI-Governance](../../NextResearch/digital-and-ai-governance/README.de.md)
-- [Partizipative Governance](../../NextResearch/participatory-governance/README.de.md)
-- [Transparenz und Vertraulichkeit](../../NextResearch/transparency-confidentiality-paradox/README.de.md)
+- [Institutionelle Governance und Gestaltung](../human-centered-transformation-architecture/governance/institutional-governance/research/README.de.md)
+- [Digital- und KI-Governance](../human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.de.md)
+- [Partizipative Governance](../human-centered-transformation-architecture/governance/participatory-governance/research/README.de.md)
+- [Transparenz und Vertraulichkeit](../human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.de.md)
 - [Menschenzentrierte Wirkungsbewertung](../../NextResearch/human-centered-impact-assessment/README.de.md)
-- [Datenethik](../../NextResearch/data-ethics/README.de.md)
+- [Datenethik](../human-centered-transformation-architecture/data-ethics/research/README.de.md)
 - [Vertrauenswürdige individuelle Freigaben](../../NextResearch/individual-approvals/README.de.md)
 - [Industrie 5.0](../../NextResearch/industry-5-0/README.de.md)
 - [Menschenzentrierte Landwirtschaft](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.de.md)

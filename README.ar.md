@@ -80,7 +80,7 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 - [Next Ideas](NextIdeas/README.md) — المقترحات والفرضيات المتطورة.
 - [النقاشات](NextDiscussion/README.md) — الحوار المعلل والأدلة وتاريخ القرارات.
 - [الجهد والمساهمة](NextDiscussion/effort-and-contribution/README.md) — موضوع النقاش الأول: الظهور والتحقق والموافقة وسلامة السجلات والحوكمة.
-- [الحوكمة التشاركية](NextDiscussion/participatory-governance/README.md) — الموضوع الثاني: المشاركة عبر NextVoice وNextVote المخططين، بما فيها مسارات قابلة للمساءلة من التغذية الراجعة إلى العمل.
+- [الحوكمة التشاركية](NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md) — الموضوع الثاني: المشاركة عبر NextVoice وNextVote المخططين، بما فيها مسارات قابلة للمساءلة من التغذية الراجعة إلى العمل.
 - [تقييم الأثر المتمحور حول الإنسان](NextDiscussion/human-centered-impact-assessment/README.md) — موضوع شامل للتحقق من الفوائد والحقوق والأضرار والإجراءات التصحيحية بدل عد الأنشطة المنجزة.
 - [المقالات](NextArticle/README.md) — مساحة العمل المرجعية لكتابة المقالات العلمية ومراجعتها، بمجلد لكل مخطوطة.
 - [المشاريع](NextProject/README.md) — موجزات المشاريع والنماذج الأولية وتخطيط التنفيذ والتقييم.
