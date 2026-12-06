@@ -1,5 +1,7 @@
 # Next Discussion
 
+[Menschenzentrierte soziale Kommunikation](human-centered-social/README.de.md)
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 **[HUMAN-CENTERED TRANSFORMATION ARCHITECTURE](human-centered-transformation-architecture/README.de.md)**

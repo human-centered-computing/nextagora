@@ -1,5 +1,7 @@
 # Next Discussion
 
+[التواصل الاجتماعي المتمحور حول الإنسان](human-centered-social/README.ar.md)
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 **[HUMAN-CENTERED TRANSFORMATION ARCHITECTURE](human-centered-transformation-architecture/README.ar.md)**
