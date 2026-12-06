@@ -35,3 +35,5 @@
 - [`topic-catalog/`](topic-catalog/README.ar.md)
 
 [العودة إلى المجلد الأعلى](../README.ar.md)
+
+- [نقاشات جديدة مستمدة من القصص](story-based-inquiry/README.ar.md)

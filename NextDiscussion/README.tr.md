@@ -35,3 +35,5 @@ Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çe
 - [`topic-catalog/`](topic-catalog/README.tr.md)
 
 [Üst klasöre dön](../README.tr.md)
+
+- [Hikâyelerden doğan yeni tartışmalar](story-based-inquiry/README.tr.md)

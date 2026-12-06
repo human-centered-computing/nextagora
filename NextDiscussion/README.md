@@ -63,3 +63,5 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`topic-catalog/`](topic-catalog/README.md)
 
 [Back to the parent folder](../README.md)
+
+- [New story-derived discussions](story-based-inquiry/README.md)

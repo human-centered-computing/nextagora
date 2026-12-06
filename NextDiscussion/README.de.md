@@ -35,3 +35,5 @@ Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung
 - [`topic-catalog/`](topic-catalog/README.de.md)
 
 [Zum übergeordneten Ordner](../README.de.md)
+
+- [Neue aus Geschichten abgeleitete Diskussionen](story-based-inquiry/README.de.md)
