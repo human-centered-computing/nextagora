@@ -2,13 +2,15 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[HUMAN-CENTERED TRANSFORMATION ARCHITECTURE](human-centered-transformation-architecture/README.de.md)**
+
 Neue und laufende Diskussionen finden hier statt. Artikelentwürfe, Voranalysen und Projektvorschläge werden verlinkt, nicht dupliziert.
 
 - [Harran](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.de.md)
 - [Effort and Contribution](effort-and-contribution/README.de.md)
-- [Participatory Governance](participatory-governance/README.de.md)
+- [Participatory Governance](human-centered-transformation-architecture/governance/participatory-governance/README.de.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.de.md)
-- [NextEthics](next-ethics/README.de.md)
+- [NextEthics](human-centered-transformation-architecture/data-ethics/README.de.md)
 
 ## So wird dieser Ordner verwendet
 
@@ -26,8 +28,8 @@ Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung
 - [`harran-advising-pilot/`](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.de.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.de.md)
 - [`industry-5-0/`](industry-5-0/README.de.md)
-- [`next-ethics/`](next-ethics/README.de.md)
-- [`participatory-governance/`](participatory-governance/README.de.md)
+- [`next-ethics/`](human-centered-transformation-architecture/data-ethics/README.de.md)
+- [`participatory-governance/`](human-centered-transformation-architecture/governance/participatory-governance/README.de.md)
 - [`topic-catalog/`](topic-catalog/README.de.md)
 
 [Zum übergeordneten Ordner](../README.de.md)

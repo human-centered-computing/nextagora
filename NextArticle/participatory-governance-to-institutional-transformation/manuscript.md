@@ -123,7 +123,7 @@ For the NextLife architecture, **NextVoice** must protect contributors and third
 
 The paradox is intentionally **not resolved** by a universal transparency score or a fixed hierarchy among rights. Further questions include: Who carries the burden of justifying secrecy? Who reviews an ethics board when it is conflicted? How is an accused person's procedural fairness preserved alongside source protection? Can independent verification of restricted evidence be sufficient to support public NextResult claims? When does privacy language become a pretext for institutional concealment? These questions must be studied within a defined jurisdiction using applicable law, case-based ethical review, design alternatives, and—only with authorization—empirical testing.
 
-The originating NextAgora [English discussion with an annotated 11-source reading list](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md) and [Turkish discussion and links](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.tr.md) preserve the dilemma, dissent, hypothetical case, legal sources and unresolved issues. The underlying framework remains conceptual: no observed outcomes, permissions, or implementation are claimed.
+The originating NextAgora [English discussion with an annotated 11-source reading list](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/transparency-confidentiality-paradox.md) and [Turkish discussion and links](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/transparency-confidentiality-paradox.tr.md) preserve the dilemma, dissent, hypothetical case, legal sources and unresolved issues. The underlying framework remains conceptual: no observed outcomes, permissions, or implementation are claimed.
 
 **Other discussion topics pending review or evidence:** transferability, costs and institutional capacity, performative participation, AI-induced bias, exclusion, resistance to change, and the visibility of minority dissent.
 
@@ -146,7 +146,7 @@ The originating NextAgora [English discussion with an annotated 11-source readin
 9. NIST. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0).* [Official report](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10).
 10. Council of Europe. (2024). *Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS 225).* [Treaty overview](https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence).
 
-See the [annotated discussion bibliography](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md#reading-list-and-verified-links) for reading purposes and limitations.
+See the [annotated discussion bibliography](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/transparency-confidentiality-paradox.md#reading-list-and-verified-links) for reading purposes and limitations.
 
 ## Author Contributions, Ethics and AI Assistance
 
@@ -154,4 +154,4 @@ To be jointly completed by Murat and İbrahim. Record actual research and writin
 
 ---
 
-[Manuscript workspace](README.md) · [Originating discussion](../../NextDiscussion/participatory-governance/README.md)
+[Manuscript workspace](README.md) · [Originating discussion](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md)

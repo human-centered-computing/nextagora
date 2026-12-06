@@ -1,4 +1,4 @@
-# Human-Centered Transformation Architecture
+# HUMAN-CENTERED TRANSFORMATION ARCHITECTURE
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
@@ -20,3 +20,5 @@ The professionals trained in this field are **Human-Centered Transformation Arch
 [Siverek Education Pilot](siverek-education-pilot/README.md)
 
 [Human-Centered Education](human-centered-education/README.md)
+
+[Governance](governance/README.md) · [Data Ethics](data-ethics/README.md)

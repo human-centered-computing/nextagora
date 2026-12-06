@@ -88,7 +88,7 @@ Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerec
 - [Next Ideas](NextIdeas/README.md)
 - [Diskussionen](NextDiscussion/README.md)
 - [Arbeit und Beiträge](NextDiscussion/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
-- [Partizipative Governance](NextDiscussion/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
+- [Partizipative Governance](NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
 - [Menschenzentrierte Wirkungsbewertung](NextDiscussion/human-centered-impact-assessment/README.de.md) — drittes Thema zur tatsächlichen menschlichen Wirkung, zu Rechten, Schäden und erforderlichen Korrekturen.
 - [Artikelentwicklung](NextArticle/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
 - [Projekte](NextProject/README.md)

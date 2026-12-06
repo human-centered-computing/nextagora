@@ -20,7 +20,7 @@ This folder is a discussion workspace, not a separate NextLife project. Outcomes
 - [Verification](verification/README.md) — Evaluate evidence that a contribution happened, its provenance and claims of authorship or participation.
 - [Approval](approval/README.md) — Design fair review and acceptance processes, with recorded decisions and routes for objections or appeals.
 - [Blockchain and record integrity](blockchain/README.md) — Compare cryptographic logs, signatures, trusted timestamps and distributed ledgers; use blockchain only if its benefits justify the costs.
-- [Governance](governance/README.md) — Define participant roles, fair decision-making, rights, accountability and oversight for contribution recognition.
+- [Governance](../human-centered-transformation-architecture/governance/institutional-governance/README.md) — Define participant roles, fair decision-making, rights, accountability and oversight for contribution recognition.
 
 ## Human-Centered Universe stories
 
@@ -105,7 +105,7 @@ Start with the linked README for a subtopic. If a document has no translation in
 
 - [`approval/`](approval/README.md)
 - [`blockchain/`](blockchain/README.md)
-- [`governance/`](governance/README.md)
+- [`governance/`](../human-centered-transformation-architecture/governance/institutional-governance/README.md)
 - [`measuring-human-contribution/`](measuring-human-contribution/README.md)
 - [`verification/`](verification/README.md)
 - [`visibility/`](visibility/README.md)

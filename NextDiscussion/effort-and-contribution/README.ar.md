@@ -16,7 +16,7 @@
 - [التحقق](verification/README.md) — تقييم الأدلة على حدوث المساهمة ومصدرها وادعاءات التأليف أو المشاركة.
 - [الموافقة](approval/README.md) — تصميم عمليات مراجعة وقبول عادلة وتسجيل القرارات وطرق الاعتراض أو الاستئناف.
 - [سلسلة الكتل وسلامة السجلات](blockchain/README.md) — مقارنة السجلات المشفرة والتوقيعات والطوابع الزمنية الموثوقة ودفاتر الأستاذ الموزعة؛ لا تستخدم سلسلة الكتل إلا إذا بررت الفوائد تكاليفها.
-- [الحوكمة](governance/README.md) — تحديد الأدوار واتخاذ القرار العادل والحقوق والمساءلة والإشراف للاعتراف بالمساهمات.
+- [الحوكمة](../human-centered-transformation-architecture/governance/institutional-governance/README.md) — تحديد الأدوار واتخاذ القرار العادل والحقوق والمساءلة والإشراف للاعتراف بالمساهمات.
 
 ## قصص Human-Centered Universe
 
@@ -102,7 +102,7 @@
 
 - [`approval/`](approval/README.ar.md)
 - [`blockchain/`](blockchain/README.ar.md)
-- [`governance/`](governance/README.ar.md)
+- [`governance/`](../human-centered-transformation-architecture/governance/institutional-governance/README.ar.md)
 - [`measuring-human-contribution/`](measuring-human-contribution/README.ar.md)
 - [`verification/`](verification/README.ar.md)
 - [`visibility/`](visibility/README.ar.md)

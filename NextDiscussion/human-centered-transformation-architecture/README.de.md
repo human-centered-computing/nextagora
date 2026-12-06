@@ -1,4 +1,6 @@
-# Menschenzentrierte Transformationsarchitektur
+# HUMAN-CENTERED TRANSFORMATION ARCHITECTURE
+
+**Menschenzentrierte Transformationsarchitektur**
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
@@ -20,3 +22,5 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 [Bildungspilot Siverek](siverek-education-pilot/README.de.md)
 
 [Menschenzentrierte Bildung](human-centered-education/README.de.md)
+
+[Governance](governance/README.de.md) · [Datenethik](data-ethics/README.de.md)

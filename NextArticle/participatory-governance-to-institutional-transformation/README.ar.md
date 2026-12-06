@@ -50,12 +50,12 @@
 2. **نمذجة مفاهيمية / علم التصميم:** تحديد الأدوار وحقوق القرار وتدفقات المعلومات وسجلات البيانات لـ NextVoice وNextVote وNextTask وNextProject؛ توثيق التصاميم البديلة والافتراضات.
 3. **تقييم قانوني وأخلاقي:** فحص الصلاحية المؤسسية والتشاور مقابل التصويت الملزم والمساواة والإتاحة وحماية البيانات الشخصية والأمن وقابلية التفسير والإشراف البشري وطرق الاستئناف.
 4. **تصميم التقييم:** تحديد حالات استخدام ممثلة وتجربة محتملة مخولة ومعايير المقارنة ومقاييس النتائج الإنسانية؛ **لا ندعي نتائج تجربة أو تحققًا تجريبيًا**.
-5. **المراجعة:** استخدام الأدلة والنقد من [النقاش الأصلي](../../NextDiscussion/participatory-governance/README.md)، مع حفظ الخلافات والقيود.
+5. **المراجعة:** استخدام الأدلة والنقد من [النقاش الأصلي](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md)، مع حفظ الخلافات والقيود.
 
 ## الملفات والسجلات
 
 - [manuscript.md](manuscript.md) — مخطط عمل إنجليزي وبنية مخطوطة أولية، لا ورقة مكتملة.
-- [النقاش المصدري / الحوكمة التشاركية](../../NextDiscussion/participatory-governance/README.md) — أسئلة البحث والنقاش والتعليل وروابط روايات HCU المحتملة.
+- [النقاش المصدري / الحوكمة التشاركية](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md) — أسئلة البحث والنقاش والتعليل وروابط روايات HCU المحتملة.
 - [فهرس مقالات NextAgora](../README.md) — القائمة المرجعية للمخطوطات.
 - [أفكار NextAgora](../../NextIdeas/README.md) — يمكن تسجيل مقترح فكرة صريح ومعرّف ثابت مع نضج النموذج المفاهيمي.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) — الاعتراف بالمساهمين القائم على الأدلة والتمييز عن التأليف.
@@ -82,7 +82,7 @@
 
 **معيار التوثيق:** يجب أن يحتوي كل مجلد فرعي جديد على README وصفي وأن يرتبط هنا. لا تنشر تغذية راجعة سرية أو بيانات شخصية قابلة للتعرف أو أصواتًا دون إذن مناسب. سجّل مساعدة الذكاء الاصطناعي الجوهرية وفق سياسات المجلة المستهدفة.
 
-[العودة إلى فهرس المقالات](../README.md) · [العودة إلى نقاش الموضوع](../../NextDiscussion/participatory-governance/README.md)
+[العودة إلى فهرس المقالات](../README.md) · [العودة إلى نقاش الموضوع](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md)
 
 ## كيفية استخدام هذا المجلد
 

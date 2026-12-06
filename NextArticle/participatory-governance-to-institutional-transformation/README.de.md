@@ -50,12 +50,12 @@ Dies bezeichnet eine beabsichtigte Zusammenarbeit; endgültige Reihenfolge der A
 2. **Konzeptionelles / Design-Science-Modell:** Rollen, Datenflüsse, Entscheidungskompetenzen und Wirkungsnachweise für NextVoice, NextVote, NextTask und NextProject modellieren.
 3. **Rechtlich-ethische Untersuchung:** Rechtliche Grenzen, konsultative und bindende Entscheidungen, Gleichheit, Datenschutz, Aufsicht und Rechtsbehelfe bewerten.
 4. **Evaluationskonzept:** Geeignete Fälle, gegebenenfalls einen befugten Piloten und menschenbezogene Erfolgskriterien festlegen. **Keine empirischen Ergebnisse werden behauptet.**
-5. **Rückkopplung:** Gegenargumente und Erkenntnisse in der [Ursprungsdiskussion](../../NextDiscussion/participatory-governance/README.de.md) dokumentieren.
+5. **Rückkopplung:** Gegenargumente und Erkenntnisse in der [Ursprungsdiskussion](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.de.md) dokumentieren.
 
 ## Dateien und Verweise
 
 - [manuscript.md](manuscript.md) — erste englische Manuskriptgliederung, noch kein abgeschlossener Artikel.
-- [Ursprungsdiskussion: Partizipative Governance](../../NextDiscussion/participatory-governance/README.de.md)
+- [Ursprungsdiskussion: Partizipative Governance](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.de.md)
 - [Artikelverzeichnis](../README.de.md)
 - [Ideenverzeichnis](../../NextIdeas/README.de.md)
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md)
@@ -82,7 +82,7 @@ Endgültigen Titel, präzise Forschungsfrage, Methode, untersuchten Rechtsrahmen
 
 **Dokumentation:** Jeder neue Unterordner benötigt eine beschreibende README und einen Link aus diesem Verzeichnis. Persönliche Daten, vertrauliche Rückmeldungen oder Wahlgeheimnisse dürfen nicht unbefugt veröffentlicht werden; KI-Hilfe ist nach den Publikationsregeln offenzulegen.
 
-[Zurück zum Artikelverzeichnis](../README.de.md) · [Zurück zur Diskussion](../../NextDiscussion/participatory-governance/README.de.md)
+[Zurück zum Artikelverzeichnis](../README.de.md) · [Zurück zur Diskussion](../../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.de.md)
 
 ## So wird dieser Ordner verwendet
 

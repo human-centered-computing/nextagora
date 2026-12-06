@@ -14,7 +14,7 @@ Related Agora workspaces: [NextProject candidates](../NextProject/README.md).
 ## Inputs to consult before opening an analysis
 
 - [Human-centered assessment template](../NextDiscussion/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) is a blank reusable input, not a completed analysis.
-- [Governance design](../NextDiscussion/effort-and-contribution/governance/README.md) and [data ethics](../NextDiscussion/next-ethics/README.md) retain questions and proposed options. Do not register a completed analysis until scope, evidence, and status are recorded.
+- [Governance design](../NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/README.md) and [data ethics](../NextDiscussion/human-centered-transformation-architecture/data-ethics/README.md) retain questions and proposed options. Do not register a completed analysis until scope, evidence, and status are recorded.
 
 Use the [topic catalog](../NextDiscussion/topic-catalog/README.md#preliminary-analysis) to open all 14 archive-grounded preliminary analyses.
 
@@ -34,15 +34,15 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`contribution-approval/`](contribution-approval/README.md)
 - [`contribution-verification/`](contribution-verification/README.md)
 - [`contribution-visibility/`](contribution-visibility/README.md)
-- [`data-ethics/`](data-ethics/README.md)
-- [`digital-and-ai-governance/`](digital-and-ai-governance/README.md)
+- [`data-ethics/`](../NextDiscussion/human-centered-transformation-architecture/data-ethics/preliminary-analysis/README.md)
+- [`digital-and-ai-governance/`](../NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/preliminary-analysis/README.md)
 - [`effort-and-contribution/`](effort-and-contribution/README.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
 - [`individual-approvals/`](individual-approvals/README.md)
 - [`industry-5-0/`](industry-5-0/README.md)
-- [`institutional-governance/`](institutional-governance/README.md)
+- [`institutional-governance/`](../NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/preliminary-analysis/README.md)
 - [`measuring-human-contribution/`](measuring-human-contribution/README.md)
-- [`participatory-governance/`](participatory-governance/README.md)
-- [`transparency-confidentiality-paradox/`](transparency-confidentiality-paradox/README.md)
+- [`participatory-governance/`](../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/preliminary-analysis/README.md)
+- [`transparency-confidentiality-paradox/`](../NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/preliminary-analysis/README.md)
 
 [Back to the parent folder](../README.md)

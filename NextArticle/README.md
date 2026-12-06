@@ -46,7 +46,7 @@ The existing [Participatory Governance → Institutional Transformation article]
 
 Related Agora workspaces: [preliminary analysis](../NextRoadmap/README.md) and [project candidates](../NextProject/README.md).
 
-[Industry 5.0 discussion](../NextDiscussion/industry-5-0/README.md) · [Industry 5.0 literature](../NextResearch/industry-5-0/README.md) · [Participatory governance discussion](../NextDiscussion/participatory-governance/README.md).
+[Industry 5.0 discussion](../NextDiscussion/industry-5-0/README.md) · [Industry 5.0 literature](../NextResearch/industry-5-0/README.md) · [Participatory governance discussion](../NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md).
 
 ## How to use this folder
 

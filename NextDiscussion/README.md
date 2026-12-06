@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**[HUMAN-CENTERED TRANSFORMATION ARCHITECTURE](human-centered-transformation-architecture/README.md)**
+
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 NextDiscussion is NextAgora’s single active entry point for all new and ongoing discussion threads. The old `discussions/` paths are preserved for earlier links. NextAgora topic maintainers keep one active record per discussion and cross-link related threads.
@@ -27,10 +29,10 @@ Use NextAgora for uncertainties, conflicting assumptions and topics still under 
 - [Harran advising pilot](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.md) — fictional discussion anchored to a public departmental example.
 
 - [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md) · [AR](effort-and-contribution/README.ar.md)
-- [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md) · [AR](participatory-governance/README.ar.md)
+- [Participatory Governance](human-centered-transformation-architecture/governance/participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](human-centered-transformation-architecture/governance/participatory-governance/README.tr.md) · [DE](human-centered-transformation-architecture/governance/participatory-governance/README.de.md) · [AR](human-centered-transformation-architecture/governance/participatory-governance/README.ar.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md) — evaluate actual benefits, rights, fairness, harms and long-term outcomes of feedback, tasks, projects and votes. [TR](human-centered-impact-assessment/README.tr.md) · [DE](human-centered-impact-assessment/README.de.md) · [AR](human-centered-impact-assessment/README.ar.md)
 
-- [NextEthics](next-ethics/README.md) — open ethics discussions across NextLife, starting with Data Ethics. [TR](next-ethics/README.tr.md) · [DE](next-ethics/README.de.md) · [AR](next-ethics/README.ar.md)
+- [NextEthics](human-centered-transformation-architecture/data-ethics/README.md) — open ethics discussions across NextLife, starting with Data Ethics. [TR](human-centered-transformation-architecture/data-ethics/README.tr.md) · [DE](human-centered-transformation-architecture/data-ethics/README.de.md) · [AR](human-centered-transformation-architecture/data-ethics/README.ar.md)
 
 [Back to NextAgora](../README.md)
 
@@ -54,8 +56,8 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`harran-advising-pilot/`](human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.md)
 - [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
 - [`industry-5-0/`](industry-5-0/README.md)
-- [`next-ethics/`](next-ethics/README.md)
-- [`participatory-governance/`](participatory-governance/README.md)
+- [`next-ethics/`](human-centered-transformation-architecture/data-ethics/README.md)
+- [`participatory-governance/`](human-centered-transformation-architecture/governance/participatory-governance/README.md)
 - [`topic-catalog/`](topic-catalog/README.md)
 
 [Back to the parent folder](../README.md)

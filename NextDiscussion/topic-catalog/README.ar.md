@@ -14,13 +14,13 @@
 | 4 | التحقق من المساهمات | [النقاش](../effort-and-contribution/verification/README.md) |
 | 5 | ظهور المساهمات | [النقاش](../effort-and-contribution/visibility/README.md) |
 | 6 | البلوك تشين وسلامة السجلات | [النقاش](../effort-and-contribution/blockchain/README.md) |
-| 7 | الحوكمة والتصميم المؤسسي | [النقاش](../effort-and-contribution/governance/README.md) |
-| 8 | حوكمة التقنية والذكاء الاصطناعي | [النقاش](../effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md) |
-| 9 | الحوكمة التشاركية | [النقاش](../participatory-governance/README.md) |
-| 10 | الشفافية والسرية | [النقاش](../participatory-governance/transparency-confidentiality-paradox.md) |
+| 7 | الحوكمة والتصميم المؤسسي | [النقاش](../human-centered-transformation-architecture/governance/institutional-governance/README.md) |
+| 8 | حوكمة التقنية والذكاء الاصطناعي | [النقاش](../human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md) |
+| 9 | الحوكمة التشاركية | [النقاش](../human-centered-transformation-architecture/governance/participatory-governance/README.md) |
+| 10 | الشفافية والسرية | [النقاش](../human-centered-transformation-architecture/governance/participatory-governance/transparency-confidentiality-paradox.md) |
 | 11 | تقييم الأثر المتمحور حول الإنسان | [النقاش](../human-centered-impact-assessment/README.md) |
-| 12 | أخلاقيات البيانات | [النقاش](../next-ethics/README.md) |
-| 13 | الموافقات الفردية الموثوقة | [النقاش](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
+| 12 | أخلاقيات البيانات | [النقاش](../human-centered-transformation-architecture/data-ethics/README.md) |
+| 13 | الموافقات الفردية الموثوقة | [النقاش](../human-centered-transformation-architecture/data-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | الصناعة 5.0 | [النقاش](../industry-5-0/README.md) |
 | 15 | الزراعة المتمحورة حول الإنسان | [النقاش](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.ar.md) |
 | 16 | هندسة التحوّل المتمحور حول الإنسان | [النقاش](../human-centered-transformation-architecture/README.ar.md) · [مقترح التجربة](../../NextProject/human-centered-transformation-architecture/README.ar.md) |
@@ -35,12 +35,12 @@
 - [التحقق من المساهمات](../../NextRoadmap/contribution-verification/README.ar.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.ar.md)
 - [ظهور المساهمات](../../NextRoadmap/contribution-visibility/README.ar.md)
 - [البلوك تشين وسلامة السجلات](../../NextRoadmap/blockchain-and-record-integrity/README.ar.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.ar.md)
-- [الحوكمة والتصميم المؤسسي](../../NextRoadmap/institutional-governance/README.ar.md)
-- [حوكمة التقنية والذكاء الاصطناعي](../../NextRoadmap/digital-and-ai-governance/README.ar.md)
-- [الحوكمة التشاركية](../../NextRoadmap/participatory-governance/README.ar.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.ar.md)
-- [الشفافية والسرية](../../NextRoadmap/transparency-confidentiality-paradox/README.ar.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.ar.md)
+- [الحوكمة والتصميم المؤسسي](../human-centered-transformation-architecture/governance/institutional-governance/preliminary-analysis/README.ar.md)
+- [حوكمة التقنية والذكاء الاصطناعي](../human-centered-transformation-architecture/governance/digital-and-ai-governance/preliminary-analysis/README.ar.md)
+- [الحوكمة التشاركية](../human-centered-transformation-architecture/governance/participatory-governance/preliminary-analysis/README.ar.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.ar.md)
+- [الشفافية والسرية](../human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/preliminary-analysis/README.ar.md) · [NextResearch](../human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.ar.md)
 - [تقييم الأثر المتمحور حول الإنسان](../../NextRoadmap/human-centered-impact-assessment/README.ar.md)
-- [أخلاقيات البيانات](../../NextRoadmap/data-ethics/README.ar.md)
+- [أخلاقيات البيانات](../human-centered-transformation-architecture/data-ethics/preliminary-analysis/README.ar.md)
 - [الموافقات الفردية الموثوقة](../../NextRoadmap/individual-approvals/README.ar.md)
 - [الصناعة 5.0](../../NextRoadmap/industry-5-0/README.ar.md) · [NextResearch](../../NextResearch/industry-5-0/README.ar.md) · [NextArticle](../../NextArticle/industry-5-0/README.ar.md)
 
@@ -52,12 +52,12 @@
 - [التحقق من المساهمات](../../NextResearch/contribution-verification/README.ar.md)
 - [ظهور المساهمات](../../NextResearch/contribution-visibility/README.ar.md)
 - [البلوك تشين وسلامة السجلات](../../NextResearch/blockchain-and-record-integrity/README.ar.md)
-- [الحوكمة والتصميم المؤسسي](../../NextResearch/institutional-governance/README.ar.md)
-- [حوكمة التقنية والذكاء الاصطناعي](../../NextResearch/digital-and-ai-governance/README.ar.md)
-- [الحوكمة التشاركية](../../NextResearch/participatory-governance/README.ar.md)
-- [الشفافية والسرية](../../NextResearch/transparency-confidentiality-paradox/README.ar.md)
+- [الحوكمة والتصميم المؤسسي](../human-centered-transformation-architecture/governance/institutional-governance/research/README.ar.md)
+- [حوكمة التقنية والذكاء الاصطناعي](../human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.ar.md)
+- [الحوكمة التشاركية](../human-centered-transformation-architecture/governance/participatory-governance/research/README.ar.md)
+- [الشفافية والسرية](../human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.ar.md)
 - [تقييم الأثر المتمحور حول الإنسان](../../NextResearch/human-centered-impact-assessment/README.ar.md)
-- [أخلاقيات البيانات](../../NextResearch/data-ethics/README.ar.md)
+- [أخلاقيات البيانات](../human-centered-transformation-architecture/data-ethics/research/README.ar.md)
 - [الموافقات الفردية الموثوقة](../../NextResearch/individual-approvals/README.ar.md)
 - [الصناعة 5.0](../../NextResearch/industry-5-0/README.ar.md)
 - [الزراعة المتمحورة حول الإنسان](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.ar.md)

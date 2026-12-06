@@ -21,7 +21,7 @@ Dieser Ordner dient der Diskussion, nicht als separate NextLife-Anwendung. Ergeb
 - [Verifizierung](verification/README.de.md) — Nachweise für tatsächliche Beiträge, ihre Herkunft und Angaben zur Mitwirkung prüfen.
 - [Anerkennung und Freigabe](approval/README.de.md) — Faire Prüf-, Anerkennungs- und Beschwerdeverfahren mit nachvollziehbaren Entscheidungen gestalten.
 - [Blockchain und Registerintegrität](blockchain/README.de.md) — Signaturen, Zeitstempel, Änderungsverläufe und verteilte Register vergleichen; Blockchain nur bei begründetem Bedarf einsetzen.
-- [Governance](governance/README.de.md) — Rollen, Rechte, Verantwortlichkeit, gerechte Entscheidungen und Aufsicht bei Beitragsanerkennung klären.
+- [Governance](../human-centered-transformation-architecture/governance/institutional-governance/README.de.md) — Rollen, Rechte, Verantwortlichkeit, gerechte Entscheidungen und Aufsicht bei Beitragsanerkennung klären.
 
 ## Geschichten aus dem Human-Centered Universe
 
@@ -104,7 +104,7 @@ Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung
 
 - [`approval/`](approval/README.de.md)
 - [`blockchain/`](blockchain/README.de.md)
-- [`governance/`](governance/README.de.md)
+- [`governance/`](../human-centered-transformation-architecture/governance/institutional-governance/README.de.md)
 - [`measuring-human-contribution/`](measuring-human-contribution/README.de.md)
 - [`verification/`](verification/README.de.md)
 - [`visibility/`](visibility/README.de.md)
