@@ -10,3 +10,8 @@ Next Discussion owns debate; Next Article, Next Roadmap and Next Project draw on
 
 
 - [Measuring Human Contribution](measuring-human-contribution/README.md)
+
+## Existing research paths
+
+- [Industry 5.0 literature](industry-5-0/README.md)
+- [Transparency–confidentiality reading list](transparency-confidentiality-paradox/README.md)

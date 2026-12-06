@@ -33,3 +33,5 @@ Use NextAgora for uncertainties, conflicting assumptions and topics still under 
 [Back to NextAgora](../README.md)
 
 **Status:** Workspace documentation; legacy links stay intact; no external module or application changes.
+
+[Browse the complete topic catalog and the speculative-discussion rules](topic-catalog/README.md).

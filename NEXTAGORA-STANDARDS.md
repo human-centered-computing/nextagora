@@ -9,3 +9,7 @@
 ## Worked example
 
 [Discussion](NextDiscussion/effort-and-contribution/measuring-human-contribution/README.md) · [Research](NextResearch/measuring-human-contribution/README.md) · [Idea](ideas/measuring-human-contribution/README.md)
+
+## Speculative discussions
+
+Welcome unconventional and unsupported ideas under Next Discussion. Label epistemic status; link a source review only if evidence exists, and use Next Ideas only for a concrete proposed action. No new category or proof requirement is needed to open a question. See the [topic catalog](NextDiscussion/topic-catalog/README.md).

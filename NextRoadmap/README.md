@@ -10,3 +10,8 @@ NextAgora maintainers use this folder to collect questions, discussions, evaluat
 - [NextArticle research workspace](../NextArticle/README.md)
 
 Related Agora workspaces: [NextProject candidates](../NextProject/README.md).
+
+## Inputs to consult before opening an analysis
+
+- [Human-centered assessment template](../NextDiscussion/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) is a blank reusable input, not a completed analysis.
+- [Governance design](../NextDiscussion/effort-and-contribution/governance/README.md) and [data ethics](../NextDiscussion/next-ethics/README.md) retain questions and proposed options. Do not register a completed analysis until scope, evidence, and status are recorded.
