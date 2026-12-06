@@ -20,6 +20,7 @@
 | 12 | أخلاقيات البيانات | [النقاش](../next-ethics/README.md) |
 | 13 | الموافقات الفردية الموثوقة | [النقاش](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | الصناعة 5.0 | [النقاش](../industry-5-0/README.md) |
+| 15 | الزراعة المتمحورة حول الإنسان | [النقاش](../human-centered-farming/README.ar.md) |
 
 الأفكار التخمنية مرحب بها؛ ميّز بين الفرضية والنتيجة المثبتة.
 
@@ -56,6 +57,7 @@
 - [أخلاقيات البيانات](../../NextResearch/data-ethics/README.ar.md)
 - [الموافقات الفردية الموثوقة](../../NextResearch/individual-approvals/README.ar.md)
 - [الصناعة 5.0](../../NextResearch/industry-5-0/README.ar.md)
+- [الزراعة المتمحورة حول الإنسان](../../NextResearch/human-centered-farming/README.ar.md)
 
 ## كيفية استخدام هذا المجلد
 

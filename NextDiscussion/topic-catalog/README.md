@@ -20,6 +20,7 @@ One entry per topic, not one per file or translation. Nested materials on instit
 | 12 | Data Ethics | [Discussion](../next-ethics/README.md) |
 | 13 | Trustworthy Individual Approvals | [Discussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Industry 5.0 | [Discussion](../industry-5-0/README.md) |
+| 15 | Human-Centered Farming | [Discussion](../human-centered-farming/README.md) |
 
 Speculative ideas are welcome; distinguish an open question or hypothesis from an established result.
 
@@ -56,6 +57,7 @@ Speculative ideas are welcome; distinguish an open question or hypothesis from a
 - [Data Ethics](../../NextResearch/data-ethics/README.md)
 - [Trustworthy Individual Approvals](../../NextResearch/individual-approvals/README.md)
 - [Industry 5.0](../../NextResearch/industry-5-0/README.md)
+- [Human-Centered Farming](../../NextResearch/human-centered-farming/README.md)
 
 ## How to use this folder
 
