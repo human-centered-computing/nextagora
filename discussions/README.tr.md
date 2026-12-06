@@ -21,3 +21,16 @@ Her konu ve alt konunun, amacını, sorularını, belgelerini, varsa sorumlular�
 [NextAgora ana sayfası](../README.tr.md)
 
 **Durum:** Çalışma alanı açıklamasıdır; araştırma veya uygulama dosyaları otomatik aktarılmadı.
+
+## 06.12.2026 — Akıllı kampüs ve tarım: önerilen altı modül
+
+Durum: planlama ve depo iskeleti. Uygulama, dağıtım, araştırma sonucu veya satın alma iddia edilmez. İlk pilot Harran Üniversitesi (kurumsal ve etik izinlere bağlı); sentetik veriyle başlanacak, çiftçiler daha sonra gönüllü katılacaktır.
+
+- [NextIoT](next-iot/README.tr.md) — Üniversite, çiftlik ve gelecekteki akıllı ortamlar için yeniden kullanılabilir cihaz, ağ geçidi ve sensör altyapısı.
+- [NextEnergy](next-energy/README.tr.md) — İlk olarak fotovoltaik izlemeye başlayan, kampüs binaları ve çiftlikler için ortak enerji yönetimi ve araştırma hizmeti.
+- [NextVision](next-vision/README.tr.md) — Tarım alt sistemi veya NextView kopyası değil; bağımsız, yeniden kullanılabilir görüntü/video işleme altyapısı.
+- [NextGeo](next-geo/README.tr.md) — Kampüs, çiftlik ve ileride şehir uygulamaları için ortak coğrafi bilgi ve mekânsal analiz altyapısı.
+- [NextWater](next-water/README.tr.md) — Üniversite ve çiftlik için kuyu, depo, sulama ve su tasarrufunu kapsayan ortak su yönetim altyapısı.
+- [NextAgro](next-agro/README.tr.md) — Üniversite–çiftçi arasında bilimsel bilgi ve izinli saha kanıtıyla pratik üretim ve ölçülebilir insan faydası sağlayan platform. İlk pilot Harran Üniversitesi (kurumsal izin koşuluyla); sonra dış çiftçi kullanıcıları.
+
+Uygulama öncesi sorumlu kişi ve bağımsız inceleyici kaydedilecektir. Yapay zekâ desteğiyle hazırlandı; araştırma soruları ve kabul hedefleri öneridir, sonuç değildir.

@@ -21,3 +21,16 @@ Jedes Thema und Unterthema benötigt eine eigene erklärende README mit Ziel, Fr
 [Zurück zu NextAgora](../README.de.md)
 
 **Status:** Arbeitsbereichsdokumentation; keine Forschungs- oder Implementierungsdateien wurden automatisch übernommen.
+
+## 2026-12-06 — Intelligenter Campus und Landwirtschaft: sechs vorgeschlagene Module
+
+Status: Planung und Repository-Gerüst; keine Implementierung, Bereitstellung, Forschungsresultate oder Beschaffung behauptet. Erster Pilot vorgesehen an der Harran University, vorbehaltlich institutioneller und ethischer Freigabe; zuerst synthetische Daten, später freiwillige Betriebe.
+
+- [NextIoT](next-iot/README.de.md) — Wiederverwendbare Geräte-, Gateway- und Sensorinfrastruktur für Hochschulen, Landwirtschaft und weitere intelligente Umgebungen.
+- [NextEnergy](next-energy/README.de.md) — Gemeinsames Energie- und Forschungsmodul für Hochschulgebäude und Landwirtschaft, zunächst für Photovoltaik.
+- [NextVision](next-vision/README.de.md) — Eigenständige, wiederverwendbare Bild- und Videoverarbeitung, weder ein reines Agrarsubsystem noch NextView.
+- [NextGeo](next-geo/README.de.md) — Gemeinsames GIS und räumliche Analyse für Campus, Betriebe und spätere Stadtanwendungen.
+- [NextWater](next-water/README.de.md) — Gemeinsames Wassermanagement für Hochschule und Landwirtschaft mit Brunnen, Speichern, Verteilung und Einsparung.
+- [NextAgro](next-agro/README.de.md) — Menschenzentrierte Plattform zwischen Hochschule und Landwirtschaft: wissenschaftliches Wissen und erlaubte Felddaten für praktische Produktion und messbaren Nutzen. Harran University ist als erster Pilot vorgesehen, vorbehaltlich Genehmigung; externe Betriebe folgen.
+
+Verantwortliche Person und unabhängige Prüfung vor Umsetzung benennen. KI-unterstützt erstellt; Fragen und Ziele sind Vorschläge, keine Ergebnisse.

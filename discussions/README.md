@@ -27,3 +27,16 @@ Use NextAgora for uncertainties, conflicting assumptions and topics still under 
 [Back to NextAgora](../README.md)
 
 **Status:** Workspace documentation; no research or implementation files have been migrated automatically.
+
+## 2026-12-06 — Smart campus and agriculture: six proposed modules
+
+Status: planning and repository scaffold only. No implementation, deployment, research finding or procurement is asserted. Harran University is the intended first pilot, subject to institutional and ethics approval; begin with synthetic data and later invite farmers on a voluntary basis.
+
+- [NextIoT](next-iot/README.md) — Reusable device, gateway and sensor infrastructure for universities, farms and future smart environments.
+- [NextEnergy](next-energy/README.md) — A shared energy management and research service for campus buildings and farms, beginning with photovoltaic monitoring.
+- [NextVision](next-vision/README.md) — Independent and reusable image/video processing infrastructure, not a farm-only subsystem or a duplicate of NextView.
+- [NextGeo](next-geo/README.md) — Shared geographic information and spatial analysis for campus, farms and later urban applications.
+- [NextWater](next-water/README.md) — Shared resource and water management for university sites and farms, including reservoirs, wells, irrigation and conservation.
+- [NextAgro](next-agro/README.md) — Human-centered university–farmer platform: academic knowledge and permitted field evidence support practical production and measurable benefit. Harran University is the intended first pilot, subject to institutional authorization; farmers are the subsequent external users.
+
+Accountable maintainer and independent reviewer are to be recorded before implementation. Prepared with AI assistance; research questions and acceptance targets are proposals, not findings.
