@@ -1,4 +1,4 @@
-# Human-Centered Transformation Architects
+# Human-Centered Transformation Architecture
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
@@ -7,5 +7,13 @@
 The university participates in civic life as an active partner. Residents, farmers and local organizations help choose problems, shape teaching and review outcomes; the city is not just a placement site.
 
 Bachelor’s: three years (two years of university study, one supervised year in the field with farmers, industry or another community). Teach ethics, human rights, research and impact measurement; jointly assess student work with field and university mentors. Master’s: take advanced courses in a chosen discipline, implement a transformation project, complete a thesis showing what changed and for whom, and prepare a manuscript from it; journal acceptance is not a graduation requirement in this proposal. Doctoral and postdoctoral work: develop and test scientific methods for human-centered transformation, rather than treating delivery of another implementation as the primary contribution.
+
+The professionals trained in this field are **Human-Centered Transformation Architects**.
+
+## Working areas
+
+- Human-Centered Farming: agricultural work, rural livelihoods and access to services.
+- Human-Centered City: city design with residents, public space, mobility and access to services.
+- Human-Centered Industry: work design, worker well-being, safety and participation.
 
 [Pilot proposal](../../NextProject/human-centered-transformation-architects/README.md)

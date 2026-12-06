@@ -21,7 +21,7 @@
 | 13 | الموافقات الفردية الموثوقة | [النقاش](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | الصناعة 5.0 | [النقاش](../industry-5-0/README.md) |
 | 15 | الزراعة المتمحورة حول الإنسان | [النقاش](../human-centered-farming/README.ar.md) |
-| 16 | معماريو التحوّل المتمحور حول الإنسان | [النقاش](../human-centered-transformation-architects/README.ar.md) · [مقترح التجربة](../../NextProject/human-centered-transformation-architects/README.ar.md) |
+| 16 | هندسة التحوّل المتمحور حول الإنسان | [النقاش](../human-centered-transformation-architects/README.ar.md) · [مقترح التجربة](../../NextProject/human-centered-transformation-architects/README.ar.md) |
 
 الأفكار التخمنية مرحب بها؛ ميّز بين الفرضية والنتيجة المثبتة.
 
