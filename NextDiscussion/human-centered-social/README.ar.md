@@ -17,3 +17,14 @@
 [وسوم النقاش](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
 
 [التقارير بحسب الموضوع والتاريخ](reports/README.ar.md)
+
+## روابط الأنظمة
+
+- [X API: Search Posts](https://docs.x.com/x-api/posts/search/introduction) · [X Developer Console](https://developer.x.com/)
+- [Instagram: Hashtag Search](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-facebook-login/hashtag-search) · [Meta App Dashboard](https://developers.facebook.com/apps/)
+- [Mastodon: Hashtag Timeline API](https://docs.joinmastodon.org/methods/timelines/#tag)
+- [وسوم النقاش](DISCUSSION-TAGS.md) · [تقارير الملاحظات](reports/README.ar.md)
+
+هذه روابط توثيقية؛ لا يوجد اتصال نشط لجمع البيانات.
+
+[البحث اليدوي والوصول إلى الواجهة البرمجية](SYSTEM-ACCESS.ar.md)

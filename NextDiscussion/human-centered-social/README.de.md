@@ -17,3 +17,14 @@ Agora nutzt den Pfad `Next Agora / Thema`, soziale Medien den eindeutigen Hashta
 [Diskussionshashtags](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
 
 [Berichte nach Thema und Datum](reports/README.de.md)
+
+## Systemlinks
+
+- [X API: Search Posts](https://docs.x.com/x-api/posts/search/introduction) · [X Developer Console](https://developer.x.com/)
+- [Instagram: Hashtag Search](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-facebook-login/hashtag-search) · [Meta App Dashboard](https://developers.facebook.com/apps/)
+- [Mastodon: Hashtag Timeline API](https://docs.joinmastodon.org/methods/timelines/#tag)
+- [Diskussionshashtags](DISCUSSION-TAGS.md) · [Rückmeldungsberichte](reports/README.de.md)
+
+Nur Dokumentation; kein aktiver Datenabruf.
+
+[Manuelle Suche und API-Zugang](SYSTEM-ACCESS.de.md)

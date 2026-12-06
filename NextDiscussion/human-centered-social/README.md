@@ -17,3 +17,14 @@ Registered tags and the report template: no collection is running.
 [Discussion tags](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
 
 [Reports by topic and date](reports/README.md)
+
+## System links
+
+- [X API: Search Posts](https://docs.x.com/x-api/posts/search/introduction) · [X Developer Console](https://developer.x.com/)
+- [Instagram: Hashtag Search](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-facebook-login/hashtag-search) · [Meta App Dashboard](https://developers.facebook.com/apps/)
+- [Mastodon: Hashtag Timeline API](https://docs.joinmastodon.org/methods/timelines/#tag)
+- [Discussion tags](DISCUSSION-TAGS.md) · [Feedback reports](reports/README.md)
+
+Access is documented only; no live connection is enabled.
+
+[Manual search and API access](SYSTEM-ACCESS.md)

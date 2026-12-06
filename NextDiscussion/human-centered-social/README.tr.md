@@ -17,3 +17,14 @@ Agora’da yol `Next Agora / Konu`; sosyal medyada tekil etiket `#NextAgoraKonu`
 [Tartışma etiketleri](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
 
 [Konuya ve tarihe göre raporlar](reports/README.tr.md)
+
+## Sistem bağlantıları
+
+- [X API: Search Posts](https://docs.x.com/x-api/posts/search/introduction) · [X Developer Console](https://developer.x.com/)
+- [Instagram: Hashtag Search](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-facebook-login/hashtag-search) · [Meta App Dashboard](https://developers.facebook.com/apps/)
+- [Mastodon: Hashtag Timeline API](https://docs.joinmastodon.org/methods/timelines/#tag)
+- [Tartışma etiketleri](DISCUSSION-TAGS.md) · [Geri bildirim raporları](reports/README.tr.md)
+
+Bağlantılar belge amaçlıdır; veri çeken bir bağlantı kurulmadı.
+
+[Ücretsiz elle arama ve API erişimi](SYSTEM-ACCESS.tr.md)
