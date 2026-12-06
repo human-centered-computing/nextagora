@@ -1,0 +1,27 @@
+# Sichtbarkeit
+
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Ziel
+
+Arbeit und Beiträge unter Wahrung von Datenschutz sichtbar und nachvollziehbar machen.
+
+## Erste Forschungsfragen
+
+- Welche Tätigkeiten zählen als Beitrag: Idee, Forschung, Code, Design, Umsetzung oder Prüfung?
+- Welche Belege und Kontexte sind für Transparenz nötig?
+- Wie bleibt die Beitragshistorie über Änderungen nachvollziehbar?
+
+## Arbeitsweise
+
+Hier Fragen, Quellen, Vorschläge, Einwände und offene Entscheidungen dokumentieren. Diese README bleibt die stabile Übersicht; für umfangreiche Fragen kann eine eigene beschreibend benannte Markdown-Datei mit Datum, Quellen und Beiträgen angelegt werden. Eine Verifizierung bewirkt nicht automatisch Anerkennung oder Rechtsansprüche. Reife Ideen nach [ideas](../../../ideas/README.de.md), Manuskripte nach [article](../../../article/README.de.md) und Projekte nach [projects](../../../projects/README.de.md) verlinken. GitHub Discussions wird gegebenenfalls erst später genutzt.
+
+## Verantwortung und Verweise
+
+Mitwirkende und zuständige Personen sind noch nicht benannt. Tatsächliche Beiträge und Verantwortung erst nach Bestätigung dokumentieren. Jeder neue Unterordner braucht eine eigene README und einen Link im Elternordner.
+
+[Zurück zu Arbeit und Beiträge](../README.de.md)
+
+**Status:** Diskussionsthema definiert; noch keine genehmigte Lösung oder Umsetzung.

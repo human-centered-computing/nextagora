@@ -99,12 +99,10 @@ Start with the discussion in NextAgora. Prepare early drafts, preliminary analys
 
 - [Next Ideas](NextIdeas/README.md) — proposals, philosophical positions and claims; evidence is welcome, not required to start.
 - [NextDiscussion](NextDiscussion/README.md) — start and continue all Agora discussions here.
-- [Previous discussion paths](discussions/README.md) — maintained for historical links.
 - [Effort and Contribution](NextDiscussion/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
 - [Participatory Governance](NextDiscussion/participatory-governance/README.md) — second discussion topic; participation via planned NextVoice and NextVote, including accountable feedback-to-action pathways.
 - [Human-Centered Impact Assessment](NextDiscussion/human-centered-impact-assessment/README.md) — cross-cutting discussion topic for verifying human benefits, rights, harms and corrective action, rather than counting completed activities.
-- [Previous article workspace](article/README.md) — retained copies and historical links; edit in NextArticle.
-- [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
+- [Legacy workspace index](NextArchive/legacy/README.md) — preserved copies of earlier workspaces; their original links remain available.
 
 ## Folder and project documentation standard
 

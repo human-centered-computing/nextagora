@@ -9,3 +9,5 @@ First review the item and its inbound links. Keep a recoverable copy at the same
 Permanent deletion is a separate, explicitly authorized action after retention and privacy obligations, affected links, and a verified recovery plan are checked. Do not automatically delete items or rewrite Git history. Removing a file from the current Git tree does not remove earlier commits or copies. Do not move restricted information to a broader audience.
 
 [NextAgora](../README.md)
+
+[Legacy workspace snapshots](legacy/README.md)
