@@ -1,0 +1,456 @@
+{
+  "namespace": "Next Agora",
+  "source_revision": "36639da82e846c720e3ffdd449fb25b485af8b43",
+  "version": 1,
+  "shared_hashtag": "#NextAgora",
+  "topics": [
+    {
+      "id": "access-to-justice",
+      "title": "Access to Justice and Understandable Notices",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-law/access-to-justice/README.md",
+      "display_path": "Next Agora / Access to Justice and Understandable Notices",
+      "hashtag": "#NextAgoraAccessToJusticeAndUnderstandableNotices",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "authority-and-accountability",
+      "title": "Authority and Accountability — Yetki ve Hesap Verebilirlik",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/authority-and-accountability.md",
+      "display_path": "Next Agora / Authority and Accountability — Yetki ve Hesap Verebilirlik",
+      "hashtag": "#NextAgoraAuthorityAndAccountabilityYetkiVeHesapVerebilirlik",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "blockchain",
+      "title": "Blockchain and Record Integrity",
+      "path": "NextDiscussion/effort-and-contribution/blockchain/README.md",
+      "display_path": "Next Agora / Blockchain and Record Integrity",
+      "hashtag": "#NextAgoraBlockchainAndRecordIntegrity",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "common-framework",
+      "title": "Common Institutional Framework",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/README.md",
+      "display_path": "Next Agora / Common Institutional Framework",
+      "hashtag": "#NextAgoraCommonInstitutionalFramework",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "contribution-and-human-impact",
+      "title": "Contribution and Human Impact — Katkı ve İnsan Etkisi",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/contribution-and-human-impact.md",
+      "display_path": "Next Agora / Contribution and Human Impact — Katkı ve İnsan Etkisi",
+      "hashtag": "#NextAgoraContributionAndHumanImpactKatkVeNsanEtkisi",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "approval",
+      "title": "Contribution Approval",
+      "path": "NextDiscussion/effort-and-contribution/approval/README.md",
+      "display_path": "Next Agora / Contribution Approval",
+      "hashtag": "#NextAgoraContributionApproval",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "verification",
+      "title": "Contribution Verification",
+      "path": "NextDiscussion/effort-and-contribution/verification/README.md",
+      "display_path": "Next Agora / Contribution Verification",
+      "hashtag": "#NextAgoraContributionVerification",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "visibility",
+      "title": "Contribution Visibility",
+      "path": "NextDiscussion/effort-and-contribution/visibility/README.md",
+      "display_path": "Next Agora / Contribution Visibility",
+      "hashtag": "#NextAgoraContributionVisibility",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "cooperative-combine-harvesting",
+      "title": "Cooperative Combine Harvesting",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/cooperative-combine-harvesting/README.md",
+      "display_path": "Next Agora / Cooperative Combine Harvesting",
+      "hashtag": "#NextAgoraCooperativeCombineHarvesting",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "coordination-office",
+      "title": "Coordination Office",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/README.md",
+      "display_path": "Next Agora / Coordination Office",
+      "hashtag": "#NextAgoraCoordinationOffice",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "core-principles",
+      "title": "Core Principles — Temel İlkeler",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/core-principles.md",
+      "display_path": "Next Agora / Core Principles — Temel İlkeler",
+      "hashtag": "#NextAgoraCorePrinciplesTemelLkeler",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "data-ethics",
+      "title": "Data Ethics",
+      "path": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.md",
+      "display_path": "Next Agora / Data Ethics",
+      "hashtag": "#NextAgoraDataEthics",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "digital-and-ai-governance",
+      "title": "Digital and AI Governance",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md",
+      "display_path": "Next Agora / Digital and AI Governance",
+      "hashtag": "#NextAgoraDigitalAndAIGovernance",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "doctoral-studies",
+      "title": "Doctoral Studies",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/doctoral-studies/README.md",
+      "display_path": "Next Agora / Doctoral Studies",
+      "hashtag": "#NextAgoraDoctoralStudies",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "effort-and-contribution",
+      "title": "Effort and Contribution",
+      "path": "NextDiscussion/effort-and-contribution/README.md",
+      "display_path": "Next Agora / Effort and Contribution",
+      "hashtag": "#NextAgoraEffortAndContribution",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "governance",
+      "title": "Governance",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/README.md",
+      "display_path": "Next Agora / Governance",
+      "hashtag": "#NextAgoraGovernance",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "governance-and-institutional-design",
+      "title": "Governance and Institutional Design",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/README.md",
+      "display_path": "Next Agora / Governance and Institutional Design",
+      "hashtag": "#NextAgoraGovernanceAndInstitutionalDesign",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "greenhouse-fish-pond-solar-energy",
+      "title": "Greenhouse, Fish Pond, and Solar Energy",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/greenhouse-fish-pond-solar-energy/README.md",
+      "display_path": "Next Agora / Greenhouse, Fish Pond, and Solar Energy",
+      "hashtag": "#NextAgoraGreenhouseFishPondAndSolarEnergy",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "harran-advising-pilot",
+      "title": "Harran advising pilot discussion",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/README.md",
+      "display_path": "Next Agora / Harran advising pilot discussion",
+      "hashtag": "#NextAgoraHarranAdvisingPilotDiscussion",
+      "status": "historical-or-unapproved"
+    },
+    {
+      "id": "harran-university",
+      "title": "Harran University",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.md",
+      "display_path": "Next Agora / Harran University",
+      "hashtag": "#NextAgoraHarranUniversity",
+      "status": "historical-or-unapproved"
+    },
+    {
+      "id": "high-school",
+      "title": "High School",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/high-school/README.md",
+      "display_path": "Next Agora / High School",
+      "hashtag": "#NextAgoraHighSchool",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-agriculture",
+      "title": "Human-Centered Agriculture",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/README.md",
+      "display_path": "Next Agora / Human-Centered Agriculture",
+      "hashtag": "#NextAgoraHumanCenteredAgriculture",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-city",
+      "title": "Human-Centered City",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-city/README.md",
+      "display_path": "Next Agora / Human-Centered City",
+      "hashtag": "#NextAgoraHumanCenteredCity",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-education",
+      "title": "Human-Centered Education",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/README.md",
+      "display_path": "Next Agora / Human-Centered Education",
+      "hashtag": "#NextAgoraHumanCenteredEducation",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-environment-and-climate",
+      "title": "Human-Centered Environment and Climate",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-environment-and-climate/README.md",
+      "display_path": "Next Agora / Human-Centered Environment and Climate",
+      "hashtag": "#NextAgoraHumanCenteredEnvironmentAndClimate",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-farming",
+      "title": "Human-Centered Farming",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.md",
+      "display_path": "Next Agora / Human-Centered Farming",
+      "hashtag": "#NextAgoraHumanCenteredFarming",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-health",
+      "title": "Human-Centered Health",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-health/README.md",
+      "display_path": "Next Agora / Human-Centered Health",
+      "hashtag": "#NextAgoraHumanCenteredHealth",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-impact-assessment",
+      "title": "Human-Centered Impact Assessment",
+      "path": "NextDiscussion/human-centered-impact-assessment/README.md",
+      "display_path": "Next Agora / Human-Centered Impact Assessment",
+      "hashtag": "#NextAgoraHumanCenteredImpactAssessment",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-industry",
+      "title": "Human-Centered Industry",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-industry/README.md",
+      "display_path": "Next Agora / Human-Centered Industry",
+      "hashtag": "#NextAgoraHumanCenteredIndustry",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-law",
+      "title": "Human-Centered Law",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-law/README.md",
+      "display_path": "Next Agora / Human-Centered Law",
+      "hashtag": "#NextAgoraHumanCenteredLaw",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-politics",
+      "title": "Human-Centered Politics",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-politics/README.md",
+      "display_path": "Next Agora / Human-Centered Politics",
+      "hashtag": "#NextAgoraHumanCenteredPolitics",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-social",
+      "title": "Human-Centered Social",
+      "path": "NextDiscussion/human-centered-social/README.md",
+      "display_path": "Next Agora / Human-Centered Social",
+      "hashtag": "#NextAgoraHumanCenteredSocial",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-social-services",
+      "title": "Human-Centered Social Services",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/README.md",
+      "display_path": "Next Agora / Human-Centered Social Services",
+      "hashtag": "#NextAgoraHumanCenteredSocialServices",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "human-centered-transformation-architecture",
+      "title": "Human-Centered Transformation Architecture",
+      "path": "NextDiscussion/human-centered-transformation-architecture/README.md",
+      "display_path": "Next Agora / Human-Centered Transformation Architecture",
+      "hashtag": "#NextAgoraHumanCenteredTransformationArchitecture",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "industry-5-0",
+      "title": "Industry 5.0",
+      "path": "NextDiscussion/industry-5-0/README.md",
+      "display_path": "Next Agora / Industry 5.0",
+      "hashtag": "#NextAgoraIndustry50",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "information-technology-and-human-centered-transformation",
+      "title": "Information Technology and Human-Centered Transformation",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md",
+      "display_path": "Next Agora / Information Technology and Human-Centered Transformation",
+      "hashtag": "#NextAgoraInformationTechnologyAndHumanCenteredTransformation",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "institutional-governance",
+      "title": "Institutional Governance and Design",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/README.md",
+      "display_path": "Next Agora / Institutional Governance and Design",
+      "hashtag": "#NextAgoraInstitutionalGovernanceAndDesign",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "institutional-scaling",
+      "title": "Institutional Scaling — Kurumsal Ölçekleme",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/institutional-scaling.md",
+      "display_path": "Next Agora / Institutional Scaling — Kurumsal Ölçekleme",
+      "hashtag": "#NextAgoraInstitutionalScalingKurumsalLEkleme",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "masters",
+      "title": "Master’s",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/masters/README.md",
+      "display_path": "Next Agora / Master’s",
+      "hashtag": "#NextAgoraMasterS",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "measuring-human-contribution",
+      "title": "Measuring Human Contribution",
+      "path": "NextDiscussion/effort-and-contribution/measuring-human-contribution/README.md",
+      "display_path": "Next Agora / Measuring Human Contribution",
+      "hashtag": "#NextAgoraMeasuringHumanContribution",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "ministry",
+      "title": "Ministry",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/ministry/README.md",
+      "display_path": "Next Agora / Ministry",
+      "hashtag": "#NextAgoraMinistry",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "next-agro",
+      "title": "NextAgro",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/next-agro/README.md",
+      "display_path": "Next Agora / NextAgro",
+      "hashtag": "#NextAgoraNextAgro",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "next-energy",
+      "title": "NextEnergy",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/next-energy/README.md",
+      "display_path": "Next Agora / NextEnergy",
+      "hashtag": "#NextAgoraNextEnergy",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "next-geo",
+      "title": "NextGeo",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/next-geo/README.md",
+      "display_path": "Next Agora / NextGeo",
+      "hashtag": "#NextAgoraNextGeo",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "next-iot",
+      "title": "NextIoT",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/next-iot/README.md",
+      "display_path": "Next Agora / NextIoT",
+      "hashtag": "#NextAgoraNextIoT",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "next-vision",
+      "title": "NextVision",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/next-vision/README.md",
+      "display_path": "Next Agora / NextVision",
+      "hashtag": "#NextAgoraNextVision",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "next-water",
+      "title": "NextWater",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/next-water/README.md",
+      "display_path": "Next Agora / NextWater",
+      "hashtag": "#NextAgoraNextWater",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "participatory-governance",
+      "title": "Participatory Governance",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md",
+      "display_path": "Next Agora / Participatory Governance",
+      "hashtag": "#NextAgoraParticipatoryGovernance",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "politics-5-0",
+      "title": "Politics 5.0: participatory local policy",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-politics/politics-5-0/README.md",
+      "display_path": "Next Agora / Politics 5.0: participatory local policy",
+      "hashtag": "#NextAgoraPolitics50ParticipatoryLocalPolicy",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "preschool",
+      "title": "Preschool",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/preschool/README.md",
+      "display_path": "Next Agora / Preschool",
+      "hashtag": "#NextAgoraPreschool",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "presidency",
+      "title": "Presidency",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/presidency/README.md",
+      "display_path": "Next Agora / Presidency",
+      "hashtag": "#NextAgoraPresidency",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "primary-school",
+      "title": "Primary School",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/primary-school/README.md",
+      "display_path": "Next Agora / Primary School",
+      "hashtag": "#NextAgoraPrimarySchool",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "siverek-education-pilot",
+      "title": "Siverek Education Pilot",
+      "path": "NextDiscussion/human-centered-transformation-architecture/siverek-education-pilot/README.md",
+      "display_path": "Next Agora / Siverek Education Pilot",
+      "hashtag": "#NextAgoraSiverekEducationPilot",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "transparency-confidentiality-paradox",
+      "title": "Transparency and Confidentiality",
+      "path": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/transparency-confidentiality-paradox.md",
+      "display_path": "Next Agora / Transparency and Confidentiality",
+      "hashtag": "#NextAgoraTransparencyAndConfidentiality",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "trustworthy-individual-approvals",
+      "title": "Trustworthy Individual Approvals",
+      "path": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals",
+      "display_path": "Next Agora / Trustworthy Individual Approvals",
+      "hashtag": "#NextAgoraTrustworthyIndividualApprovals",
+      "status": "registered-not-monitored"
+    },
+    {
+      "id": "university",
+      "title": "University (Undergraduate)",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/README.md",
+      "display_path": "Next Agora / University (Undergraduate)",
+      "hashtag": "#NextAgoraUniversityUndergraduate",
+      "status": "registered-not-monitored"
+    }
+  ]
+}

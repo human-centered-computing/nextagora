@@ -73,3 +73,5 @@ English is canonical. Keep Turkish, German and Arabic translations in this folde
 This README is the topic record; no separate document is needed to start.
 
 [Back to the parent folder](../README.md)
+
+[Discussion hashtag registry](../human-centered-social/DISCUSSION-TAGS.md)
