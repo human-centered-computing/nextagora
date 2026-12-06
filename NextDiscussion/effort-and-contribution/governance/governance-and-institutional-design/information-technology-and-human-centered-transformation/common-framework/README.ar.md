@@ -34,3 +34,19 @@
 نماذج مكتب التنسيق والرئاسة والوزارة ليست تسلسلًا هرميًا تلقائيًا. كل منها خيار تصميم مؤسسي منفصل يجب تبريره بالحاجة والصلاحية القانونية والأدلة والأثر الإنساني والتكلفة والمساءلة.
 
 [العودة](../README.md)
+
+## كيفية استخدام هذا المجلد
+
+اقرأ السؤال أولاً، وأضف حجة أو مثالاً مضاداً أو سؤالاً مفتوحاً واربط المصادر وميّز الافتراضات.
+
+الإنجليزية هي النص المرجعي. تُحفظ الترجمات التركية والألمانية والعربية في المجلد نفسه وتُحدّث أو يُشار لتقادمها عند التغيير.
+
+### الملفات والمجلدات الفرعية
+
+- [`authority-and-accountability.md`](authority-and-accountability.md): وثيقة داعمة تُقرأ مع ملف README هذا.
+- [`contribution-and-human-impact.md`](contribution-and-human-impact.md): وثيقة داعمة تُقرأ مع ملف README هذا.
+- [`core-principles.md`](core-principles.md): وثيقة داعمة تُقرأ مع ملف README هذا.
+- [`digital-and-ai-governance.md`](digital-and-ai-governance.md): وثيقة داعمة تُقرأ مع ملف README هذا.
+- [`institutional-scaling.md`](institutional-scaling.md): وثيقة داعمة تُقرأ مع ملف README هذا.
+
+[العودة إلى المجلد الأعلى](../README.ar.md)

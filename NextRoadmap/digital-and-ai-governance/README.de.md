@@ -7,3 +7,15 @@
 ## Vorschlag
 
 Authentifizierung verleiht keine Befugnis; KI kann vorschlagen. Bei folgenreichen Entscheidungen Mensch, Herkunft, Einspruch und Rücknahme dokumentieren.
+
+## So wird dieser Ordner verwendet
+
+Mit der Voranalyse beginnen, Diskussions- und Archivbezüge prüfen; vorgeschlagene Tests und offene Entscheidungen trennen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+Diese README ist der Themeneintrag; für den Einstieg reicht sie aus.
+
+[Zum übergeordneten Ordner](../README.de.md)

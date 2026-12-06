@@ -90,3 +90,24 @@ Every subfolder requires its own README in English, German, Turkish and Arabic. 
 [Back to Discussions](../README.md) · [NextAgora](../../README.md)
 
 - [Effort and Contribution: Agora preliminary analysis](../../NextRoadmap/effort-and-contribution/README.md)
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`approval/`](approval/README.md)
+- [`blockchain/`](blockchain/README.md)
+- [`governance/`](governance/README.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.md)
+- [`verification/`](verification/README.md)
+- [`visibility/`](visibility/README.md)
+
+[Back to the parent folder](../README.md)

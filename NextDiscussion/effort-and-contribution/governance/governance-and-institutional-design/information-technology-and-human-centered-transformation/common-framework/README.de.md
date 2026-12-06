@@ -17,3 +17,19 @@ Arbeitsdokumente:
 - [Digital and AI Governance](digital-and-ai-governance.md)
 
 [Zurück](../README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`authority-and-accountability.md`](authority-and-accountability.md): Begleitdokument; zusammen mit dieser README lesen.
+- [`contribution-and-human-impact.md`](contribution-and-human-impact.md): Begleitdokument; zusammen mit dieser README lesen.
+- [`core-principles.md`](core-principles.md): Begleitdokument; zusammen mit dieser README lesen.
+- [`digital-and-ai-governance.md`](digital-and-ai-governance.md): Begleitdokument; zusammen mit dieser README lesen.
+- [`institutional-scaling.md`](institutional-scaling.md): Begleitdokument; zusammen mit dieser README lesen.
+
+[Zum übergeordneten Ordner](../README.de.md)

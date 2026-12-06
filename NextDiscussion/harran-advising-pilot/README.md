@@ -12,3 +12,15 @@
 - [Research notes and sources](../../NextArticle/HARRAN-ADVISING-PILOT.md)
 - [Preliminary analysis](../../NextRoadmap/HARRAN-ADVISING-INPUT.md)
 - [Project candidate](../../NextProject/HARRAN-ADVISING-CANDIDATE.md)
+
+## How to use this folder
+
+This is an earlier illustrative example, not the active pilot or a finding. Treat it as reading material.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+[Back to the parent folder](../README.md)

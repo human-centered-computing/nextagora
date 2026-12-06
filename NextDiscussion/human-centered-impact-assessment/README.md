@@ -79,3 +79,15 @@ Record assumptions, affected groups, evidence sources, dissent, real contributor
 [Back to Discussions](../README.md) · [NextAgora](../../README.md)
 
 - [Human-Centered Impact Assessment: Agora preliminary analysis](../../NextRoadmap/human-centered-impact-assessment/README.md)
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`ASSESSMENT_TEMPLATE.md`](ASSESSMENT_TEMPLATE.md): Blank impact assessment form
+
+[Back to the parent folder](../README.md)

@@ -7,3 +7,15 @@
 Harran Üniversitesi koordinasyon ofisi modelinin çalışma dosyaları.
 
 - [Yönerge](directive.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`directive.md`](directive.md): Kurumsal taslak; onaylanmış yönerge değil
+
+[Üst klasöre dön](../README.tr.md)

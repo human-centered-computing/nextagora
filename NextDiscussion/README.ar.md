@@ -9,3 +9,25 @@
 - [Participatory Governance](participatory-governance/README.ar.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.ar.md)
 - [NextEthics](next-ethics/README.ar.md)
+
+## كيفية استخدام هذا المجلد
+
+اقرأ السؤال أولاً، وأضف حجة أو مثالاً مضاداً أو سؤالاً مفتوحاً واربط المصادر وميّز الافتراضات.
+
+الإنجليزية هي النص المرجعي. تُحفظ الترجمات التركية والألمانية والعربية في المجلد نفسه وتُحدّث أو يُشار لتقادمها عند التغيير.
+
+### الملفات والمجلدات الفرعية
+
+يمثل ملف README هذا سجل الموضوع ولا يلزم ملف آخر للبدء.
+
+ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
+
+- [`effort-and-contribution/`](effort-and-contribution/README.ar.md)
+- [`harran-advising-pilot/`](harran-advising-pilot/README.ar.md)
+- [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.ar.md)
+- [`industry-5-0/`](industry-5-0/README.ar.md)
+- [`next-ethics/`](next-ethics/README.ar.md)
+- [`participatory-governance/`](participatory-governance/README.ar.md)
+- [`topic-catalog/`](topic-catalog/README.ar.md)
+
+[العودة إلى المجلد الأعلى](../README.ar.md)

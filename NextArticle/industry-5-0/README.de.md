@@ -49,3 +49,15 @@ Grundlagen: [Europäische Kommission — Industry 5.0](https://research-and-inno
 **Verwandt, aber eigenständig:** [Arbeitsartikel Informatik und menschenzentrierte Transformation](../participatory-governance-to-institutional-transformation/README.md) · [NextAgora](../../README.md).
 
 [Zurück zum Artikelindex](../README.md)
+
+## So wird dieser Ordner verwendet
+
+Forschungsfrage und Status lesen. Manuskript, Forschungsdesign und Quellen getrennt pflegen; vor Einreichung Belege prüfen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`references.md`](references.md): Kommentierte Bibliografie
+
+[Zum übergeordneten Ordner](../README.de.md)

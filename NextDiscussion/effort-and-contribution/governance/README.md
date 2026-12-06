@@ -31,3 +31,19 @@ Participants and maintainers have not yet been appointed. Record actual contribu
 **Status:** Discussion scope defined; no approved solution or implementation yet.
 
 - [Institutional Governance and Design: Agora preliminary analysis](../../../NextRoadmap/institutional-governance/README.md)
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`governance-and-institutional-design/`](governance-and-institutional-design/README.md)
+
+[Back to the parent folder](../README.md)

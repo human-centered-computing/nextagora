@@ -21,3 +21,15 @@ Wie lassen sich Beiträge einer Person anerkennen und überprüfen, ohne sie auf
 
 
 [Research](../../../NextResearch/measuring-human-contribution/README.de.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+Diese README ist der Themeneintrag; für den Einstieg reicht sie aus.
+
+[Zum übergeordneten Ordner](../README.de.md)

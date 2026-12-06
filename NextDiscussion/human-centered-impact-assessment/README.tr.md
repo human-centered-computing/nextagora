@@ -77,3 +77,15 @@ Varsayımlar, ilgili kişiler, kanıt kaynakları, karşı görüşler, karar so
 **Durum:** Yalnızca tartışma çerçevesi ve değerlendirme şablonu hazırlandı. Henüz veri toplanmadı, insani etki doğrulanmadı ve yeni bir teknik entegrasyon yapılmadı. Gerçek değerlendiriciler ile kurumsal karar yetkisi daha sonra belirlenecek.
 
 [Tartışmalar](../README.tr.md) · [NextAgora](../../README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`ASSESSMENT_TEMPLATE.tr.md`](ASSESSMENT_TEMPLATE.tr.md): Boş etki değerlendirme formu
+
+[Üst klasöre dön](../README.tr.md)

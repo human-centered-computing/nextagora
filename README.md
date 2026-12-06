@@ -130,3 +130,26 @@ Folder creation, README maintenance, and index updates are manual GitHub operati
 - A mature proposal can enter [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) for implementation tracking, while its discussion and research context remains accessible here to authorized readers.
 
 **Status:** The folders and documentation describe an intended collaboration workflow. Automatic HCU synchronization, publishing, NextTask transfers, and review automation are **not yet implemented**.
+
+## Where NextAgora fits in NextLife
+
+NextAgora is the place to develop ideas before they become formal work. A question can start in Next Discussion or an idea in Next Ideas. Next Research records supporting and conflicting sources. Stay in Agora for early manuscript work, preliminary analysis or project candidates; transfer reviewed material to the separate Next Article, Next Roadmap or Next Project module only after the appropriate human decision. No automatic transfer or live integration is implied.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`ARCHIVE-REUSE-ANALYSIS.md`](ARCHIVE-REUSE-ANALYSIS.md): Record of reviewed and reused archive material
+- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.md): English source and translation rules
+- [`LICENSE`](LICENSE): Repository reuse terms
+- [`NEXTAGORA-STANDARDS.md`](NEXTAGORA-STANDARDS.md): Workspace, archive and contribution rules
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`Next Archive/`](NextArchive/README.md)
+- [`NextArticle/`](NextArticle/README.md)
+- [`NextDiscussion/`](NextDiscussion/README.md)
+- [`NextIdeas/`](NextIdeas/README.md)
+- [`NextProject/`](NextProject/README.md)
+- [`NextResearch/`](NextResearch/README.md)
+- [`NextRoadmap/`](NextRoadmap/README.md)

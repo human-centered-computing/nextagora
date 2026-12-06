@@ -111,3 +111,26 @@ Ordner, README-Dateien und Verzeichniseinträge werden derzeit manuell in GitHub
 - Freigegebene Umsetzungsaufgaben können später über [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) verfolgt werden.
 
 **Status:** Dokumentations- und Verzeichnisstruktur vorhanden; automatische HCU-Synchronisierung, Veröffentlichung und Projektübertragung sind noch nicht implementiert.
+
+## NextAgora in NextLife
+
+NextAgora entwickelt Ideen vor der formellen Umsetzung. Eine Frage kann in Next Discussion, eine Idee in Next Ideas beginnen; Quellen werden in Next Research geprüft. Erst nach menschlicher Entscheidung können geprüfte Entwürfe, Voranalysen oder Projektvorschläge an die separaten NextLife-Module übergeben werden. Eine automatische Weitergabe oder Live-Integration ist damit nicht eingerichtet.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`ARCHIVE-REUSE-ANALYSIS.md`](ARCHIVE-REUSE-ANALYSIS.md): Dokumentation geprüfter und wiederverwendeter Archivmaterialien
+- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.md): Englische Referenzfassung und Übersetzungsregeln
+- [`LICENSE`](LICENSE): Lizenzbedingungen des Repositorys
+- [`NEXTAGORA-STANDARDS.md`](NEXTAGORA-STANDARDS.md): Arbeitsbereichs-, Archiv- und Beitragsregeln
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`Next Archive/`](NextArchive/README.de.md)
+- [`NextArticle/`](NextArticle/README.de.md)
+- [`NextDiscussion/`](NextDiscussion/README.de.md)
+- [`NextIdeas/`](NextIdeas/README.de.md)
+- [`NextProject/`](NextProject/README.de.md)
+- [`NextResearch/`](NextResearch/README.de.md)
+- [`NextRoadmap/`](NextRoadmap/README.de.md)

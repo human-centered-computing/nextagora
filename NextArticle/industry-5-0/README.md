@@ -47,3 +47,15 @@ Reference foundation: [European Commission — Industry 5.0](https://research-an
 **Related but distinct:** [Informatics and Human-Centered Transformation working article](../participatory-governance-to-institutional-transformation/README.md) · [NextAgora](../../README.md).
 
 [Back to Article index](../README.md)
+
+## How to use this folder
+
+Read the article’s working question and current status. Use the manuscript for narrative and the research design or references for method and sources. Review scope, evidence and attribution before preparing a submission.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`references.md`](references.md): Annotated bibliography
+
+[Back to the parent folder](../README.md)

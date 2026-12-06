@@ -25,3 +25,15 @@ How could a person use a verifiable approval system to confirm an exact decision
 - [Data Ethics: Agora preliminary analysis](../../NextRoadmap/data-ethics/README.md)
 
 - [Trustworthy Individual Approvals: Agora preliminary analysis](../../NextRoadmap/individual-approvals/README.md)
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+[Back to the parent folder](../README.md)

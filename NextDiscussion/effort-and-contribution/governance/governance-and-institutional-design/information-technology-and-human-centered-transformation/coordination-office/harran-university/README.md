@@ -7,3 +7,15 @@
 Working files for the Harran University coordination-office model.
 
 - [Directive](directive.md)
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`directive.md`](directive.md): Draft institutional text; not an approved directive
+
+[Back to the parent folder](../README.md)

@@ -34,3 +34,34 @@ Next Discussion owns debate; Next Article, Next Roadmap and Next Project draw on
 - [Data Ethics](data-ethics/README.md)
 - [Trustworthy Individual Approvals](individual-approvals/README.md)
 - [Industry 5.0](industry-5-0/README.md)
+
+## How to use this folder
+
+Read the source review first. Each note distinguishes what a publication or project supports from its limits. Add reviewed sources with the template; do not copy entire papers or infer impact from project descriptions.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`HARRAN-ADVISING-SOURCES.md`](HARRAN-ADVISING-SOURCES.md): Source notes for the earlier example
+- [`SOURCE-CATALOG.md`](SOURCE-CATALOG.md): Reference index and search scope
+- [`SOURCE-REVIEW-TEMPLATE.md`](SOURCE-REVIEW-TEMPLATE.md): Template for a new source review
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`blockchain-and-record-integrity/`](blockchain-and-record-integrity/README.md)
+- [`contribution-approval/`](contribution-approval/README.md)
+- [`contribution-verification/`](contribution-verification/README.md)
+- [`contribution-visibility/`](contribution-visibility/README.md)
+- [`data-ethics/`](data-ethics/README.md)
+- [`digital-and-ai-governance/`](digital-and-ai-governance/README.md)
+- [`effort-and-contribution/`](effort-and-contribution/README.md)
+- [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
+- [`individual-approvals/`](individual-approvals/README.md)
+- [`industry-5-0/`](industry-5-0/README.md)
+- [`institutional-governance/`](institutional-governance/README.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.md)
+- [`participatory-governance/`](participatory-governance/README.md)
+- [`transparency-confidentiality-paradox/`](transparency-confidentiality-paradox/README.md)
+
+[Back to the parent folder](../README.md)

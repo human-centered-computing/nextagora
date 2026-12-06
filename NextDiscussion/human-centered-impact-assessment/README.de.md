@@ -77,3 +77,15 @@ Annahmen, Quellen, Betroffene, Gegenpositionen, Entscheidungsträger und Prüfte
 **Status:** Nur Diskussionsrahmen und Bewertungsformular. Bisher keine Datenerhebung, keine verifizierte Wirkung und keine neue technische Integration. Verantwortliche Prüfer und Entscheidungskompetenzen sind noch festzulegen.
 
 [Diskussionen](../README.de.md) · [NextAgora](../../README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`ASSESSMENT_TEMPLATE.de.md`](ASSESSMENT_TEMPLATE.de.md): Leeres Formular zur Wirkungsbewertung
+
+[Zum übergeordneten Ordner](../README.de.md)

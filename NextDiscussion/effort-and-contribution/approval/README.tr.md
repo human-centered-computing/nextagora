@@ -25,3 +25,15 @@ Katılımcılar ve klasör sorumluları henüz atanmadı. Gerçek katkı sahiple
 [Emek ve Katkı ana klasörü](../README.tr.md)
 
 **Status:** Tartışma çerçevesi tanımlandı; henüz onaylanmış çözüm veya uygulama yok.
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
+
+[Üst klasöre dön](../README.tr.md)

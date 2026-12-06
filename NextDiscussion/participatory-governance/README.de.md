@@ -81,3 +81,15 @@ Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.m
 **Status:** Erste Diskussion und Dokumentation. Mit diesem Ordner wurden weder NextVoice-/NextVote-Anwendungen noch echte Wahlverfahren oder automatische Aufgaben- und Projektabläufe implementiert.
 
 [Zurück zu Diskussionen](../README.de.md) · [NextAgora](../../README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`transparency-confidentiality-paradox.md`](transparency-confidentiality-paradox.md): Begleitdokument; zusammen mit dieser README lesen.
+
+[Zum übergeordneten Ordner](../README.de.md)

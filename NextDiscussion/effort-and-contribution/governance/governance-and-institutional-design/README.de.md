@@ -7,3 +7,19 @@
 Arbeitsbereich für menschenzentrierte institutionelle Strukturen, Aufgaben, Befugnisgrenzen, Beteiligung, Rechenschaft und Aufsicht.
 
 Unterthema: [Information Technology and Human-Centered Transformation](information-technology-and-human-centered-transformation/README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+Diese README ist der Themeneintrag; für den Einstieg reicht sie aus.
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`information-technology-and-human-centered-transformation/`](information-technology-and-human-centered-transformation/README.de.md)
+
+[Zum übergeordneten Ordner](../README.de.md)

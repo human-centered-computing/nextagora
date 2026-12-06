@@ -21,3 +21,15 @@ Bir insanın katkısını tamamladığı iş, kaydettiği saat veya yaptığı k
 
 
 [Research](../../../NextResearch/measuring-human-contribution/README.tr.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
+
+[Üst klasöre dön](../README.tr.md)

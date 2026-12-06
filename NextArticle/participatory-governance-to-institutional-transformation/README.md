@@ -83,3 +83,16 @@ Agree on the final title, one primary research question, research type (conceptu
 **Documentation standard:** Each new subfolder must contain a descriptive README and be linked here. Do not publish confidential feedback, identifiable personal data or ballots without appropriate authorization. Record material AI assistance according to the target journal's policies.
 
 [Back to article index](../README.md) · [Back to topic discussion](../../NextDiscussion/participatory-governance/README.md)
+
+## How to use this folder
+
+Read the article’s working question and current status. Use the manuscript for narrative and the research design or references for method and sources. Review scope, evidence and attribution before preparing a submission.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`manuscript.md`](manuscript.md): Working manuscript, not a publication
+- [`research-design.md`](research-design.md): Proposed method and evaluation design
+
+[Back to the parent folder](../README.md)

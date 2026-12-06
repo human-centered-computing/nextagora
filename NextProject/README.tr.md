@@ -8,3 +8,20 @@ Tartışmadan çıkan proje adaylarını önce burada oluşturup geliştiririz. 
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
 
 [Proje Adayı Şablonu](PROJECT-TEMPLATE.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Kapsamı olan öneriyi proje adayı şablonuna yazın. İhtiyacı, kanıtı, etkilenenleri, ölçüm önerisini ve durumu belirtin. Adaylık onay veya görevlendirme değildir.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`HARRAN-ADVISING-CANDIDATE.md`](HARRAN-ADVISING-CANDIDATE.md): Yalnızca önceki örnek aday; aktif proje değil
+- [`PROJECT-TEMPLATE.tr.md`](PROJECT-TEMPLATE.tr.md): Proje adayı şablonu
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`measuring-human-contribution/`](measuring-human-contribution/README.tr.md)
+
+[Üst klasöre dön](../README.tr.md)

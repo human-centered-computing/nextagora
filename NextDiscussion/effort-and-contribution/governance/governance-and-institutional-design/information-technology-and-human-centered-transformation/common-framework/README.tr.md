@@ -44,3 +44,19 @@ Sorun / ihtiyaç / geri bildirim
 Bu üç yapı otomatik bir büyüme zinciri değildir. Her biri ayrı bir kurumsal tasarım seçeneğidir.
 
 [Üst klasöre dön](../README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`authority-and-accountability.md`](authority-and-accountability.md): Destekleyici belge; bu README ile birlikte okuyun.
+- [`contribution-and-human-impact.md`](contribution-and-human-impact.md): Destekleyici belge; bu README ile birlikte okuyun.
+- [`core-principles.md`](core-principles.md): Destekleyici belge; bu README ile birlikte okuyun.
+- [`digital-and-ai-governance.md`](digital-and-ai-governance.md): Destekleyici belge; bu README ile birlikte okuyun.
+- [`institutional-scaling.md`](institutional-scaling.md): Destekleyici belge; bu README ile birlikte okuyun.
+
+[Üst klasöre dön](../README.tr.md)

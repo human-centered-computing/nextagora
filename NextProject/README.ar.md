@@ -8,3 +8,20 @@
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
 
 [قالب مشروع مقترح](PROJECT-TEMPLATE.ar.md)
+
+## كيفية استخدام هذا المجلد
+
+استخدم قالب المشروع المقترح وحدد المشكلة والأدلة والمتأثرين والقياس والحالة؛ الاقتراح ليس اعتماداً.
+
+الإنجليزية هي النص المرجعي. تُحفظ الترجمات التركية والألمانية والعربية في المجلد نفسه وتُحدّث أو يُشار لتقادمها عند التغيير.
+
+### الملفات والمجلدات الفرعية
+
+- [`HARRAN-ADVISING-CANDIDATE.md`](HARRAN-ADVISING-CANDIDATE.md): مرشح توضيحي سابق وليس مشروعاً جارياً
+- [`PROJECT-TEMPLATE.ar.md`](PROJECT-TEMPLATE.ar.md): قالب مشروع مقترح
+
+ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
+
+- [`measuring-human-contribution/`](measuring-human-contribution/README.ar.md)
+
+[العودة إلى المجلد الأعلى](../README.ar.md)
