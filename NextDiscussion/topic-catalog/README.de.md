@@ -21,6 +21,7 @@ Jedes Thema erscheint einmal, nicht jede Datei oder Übersetzung. Koordinationss
 | 13 | Vertrauenswürdige individuelle Freigaben | [Diskussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Industrie 5.0 | [Diskussion](../industry-5-0/README.md) |
 | 15 | Menschenzentrierte Landwirtschaft | [Diskussion](../human-centered-farming/README.de.md) |
+| 16 | Menschenzentrierte Transformationsarchitektur | [Diskussion](../human-centered-transformation-architecture/README.de.md) · [Pilotvorschlag](../../NextProject/human-centered-transformation-architecture/README.de.md) |
 
 Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesicherten Ergebnissen unterscheiden.
 

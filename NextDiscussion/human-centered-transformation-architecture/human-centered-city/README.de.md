@@ -1,0 +1,7 @@
+# Menschenzentrierte Stadt
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+Mit der Bevölkerung eine Frage zu öffentlichem Raum, Mobilität oder Dienstleistungen auswählen. Besonders Betroffene einbinden und prüfen, ob Hürden sinken, ohne neue zu erzeugen.
+
+[Übergeordnetes Thema](../README.de.md)

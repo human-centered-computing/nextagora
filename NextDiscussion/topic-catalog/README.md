@@ -21,6 +21,7 @@ One entry per topic, not one per file or translation. Nested materials on instit
 | 13 | Trustworthy Individual Approvals | [Discussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Industry 5.0 | [Discussion](../industry-5-0/README.md) |
 | 15 | Human-Centered Farming | [Discussion](../human-centered-farming/README.md) |
+| 16 | Human-Centered Transformation Architecture | [Discussion](../human-centered-transformation-architecture/README.md) · [Pilot proposal](../../NextProject/human-centered-transformation-architecture/README.md) |
 
 Speculative ideas are welcome; distinguish an open question or hypothesis from an established result.
 
