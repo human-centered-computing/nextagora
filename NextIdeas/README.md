@@ -15,3 +15,21 @@ Use Next Discussion for debate and objections, Next Research for source review, 
 [Idea or claim record template](CLAIM-TEMPLATE.md)
 
 Additional open proposals: [Contribution Verification](contribution-verification/README.md) and [Blockchain and Record Integrity](blockchain-and-record-integrity/README.md).
+
+## How to use this folder
+
+Read the idea or claim and its evidence status. Record the proposed wording here; develop arguments in the linked discussion and cite source reviews rather than duplicating them.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`CLAIM-TEMPLATE.md`](CLAIM-TEMPLATE.md): Template for an idea or claim
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`blockchain-and-record-integrity/`](blockchain-and-record-integrity/README.md)
+- [`contribution-verification/`](contribution-verification/README.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.md)
+
+[Back to the parent folder](../README.md)

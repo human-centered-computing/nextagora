@@ -15,3 +15,15 @@ Test a changed statement, disputed identity, revocation and outage in a fictiona
 ## Open question
 
 What proof is required of the exact version, identity, intent and authorization?
+
+## How to use this folder
+
+Start with the preliminary analysis. Follow provenance links to the discussion and archive; record a proposed next check and an open decision separately. This is not an approved implementation plan.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+[Back to the parent folder](../README.md)

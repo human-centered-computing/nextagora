@@ -17,3 +17,32 @@ Related Agora workspaces: [NextProject candidates](../NextProject/README.md).
 - [Governance design](../NextDiscussion/effort-and-contribution/governance/README.md) and [data ethics](../NextDiscussion/next-ethics/README.md) retain questions and proposed options. Do not register a completed analysis until scope, evidence, and status are recorded.
 
 Use the [topic catalog](../NextDiscussion/topic-catalog/README.md#preliminary-analysis) to open all 14 archive-grounded preliminary analyses.
+
+## How to use this folder
+
+Start with the preliminary analysis. Follow provenance links to the discussion and archive; record a proposed next check and an open decision separately. This is not an approved implementation plan.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`HARRAN-ADVISING-INPUT.md`](HARRAN-ADVISING-INPUT.md): Historical illustrative analysis input
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`blockchain-and-record-integrity/`](blockchain-and-record-integrity/README.md)
+- [`contribution-approval/`](contribution-approval/README.md)
+- [`contribution-verification/`](contribution-verification/README.md)
+- [`contribution-visibility/`](contribution-visibility/README.md)
+- [`data-ethics/`](data-ethics/README.md)
+- [`digital-and-ai-governance/`](digital-and-ai-governance/README.md)
+- [`effort-and-contribution/`](effort-and-contribution/README.md)
+- [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
+- [`individual-approvals/`](individual-approvals/README.md)
+- [`industry-5-0/`](industry-5-0/README.md)
+- [`institutional-governance/`](institutional-governance/README.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.md)
+- [`participatory-governance/`](participatory-governance/README.md)
+- [`transparency-confidentiality-paradox/`](transparency-confidentiality-paradox/README.md)
+
+[Back to the parent folder](../README.md)

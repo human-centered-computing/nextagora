@@ -87,3 +87,24 @@
 
 
 [قياس المساهمة البشرية](measuring-human-contribution/README.ar.md)
+
+## كيفية استخدام هذا المجلد
+
+اقرأ السؤال أولاً، وأضف حجة أو مثالاً مضاداً أو سؤالاً مفتوحاً واربط المصادر وميّز الافتراضات.
+
+الإنجليزية هي النص المرجعي. تُحفظ الترجمات التركية والألمانية والعربية في المجلد نفسه وتُحدّث أو يُشار لتقادمها عند التغيير.
+
+### الملفات والمجلدات الفرعية
+
+يمثل ملف README هذا سجل الموضوع ولا يلزم ملف آخر للبدء.
+
+ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
+
+- [`approval/`](approval/README.ar.md)
+- [`blockchain/`](blockchain/README.ar.md)
+- [`governance/`](governance/README.ar.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.ar.md)
+- [`verification/`](verification/README.ar.md)
+- [`visibility/`](visibility/README.ar.md)
+
+[العودة إلى المجلد الأعلى](../README.ar.md)

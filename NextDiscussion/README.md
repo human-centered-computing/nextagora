@@ -37,3 +37,25 @@ Use NextAgora for uncertainties, conflicting assumptions and topics still under 
 **Status:** Workspace documentation; legacy links stay intact; no external module or application changes.
 
 [Browse the complete topic catalog and the speculative-discussion rules](topic-catalog/README.md).
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`effort-and-contribution/`](effort-and-contribution/README.md)
+- [`harran-advising-pilot/`](harran-advising-pilot/README.md)
+- [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.md)
+- [`industry-5-0/`](industry-5-0/README.md)
+- [`next-ethics/`](next-ethics/README.md)
+- [`participatory-governance/`](participatory-governance/README.md)
+- [`topic-catalog/`](topic-catalog/README.md)
+
+[Back to the parent folder](../README.md)

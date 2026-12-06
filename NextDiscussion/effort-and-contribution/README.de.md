@@ -89,3 +89,24 @@ Diese Geschichten dienen als **Gedankenexperimente** zu Sichtbarkeit, Bedeutung,
 Jeder Unterordner erhält eine eigene englische, deutsche, türkische und arabische README mit Ziel, Fragen, Dokumenten, Verantwortung und Links. Dateinamen verwenden kleine englische Buchstaben und Bindestriche. Quellen, tatsächliche Beiträge, Gegenpositionen und Entscheidungen bleiben nachvollziehbar. Zuständigkeiten werden erst nach Bestätigung vergeben. Datenschutz und Unterscheidung zwischen menschlicher Autorschaft und KI-Unterstützung beachten.
 
 [Zu Discussions](../README.de.md) · [NextAgora](../../README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+Diese README ist der Themeneintrag; für den Einstieg reicht sie aus.
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`approval/`](approval/README.de.md)
+- [`blockchain/`](blockchain/README.de.md)
+- [`governance/`](governance/README.de.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.de.md)
+- [`verification/`](verification/README.de.md)
+- [`visibility/`](visibility/README.de.md)
+
+[Zum übergeordneten Ordner](../README.de.md)

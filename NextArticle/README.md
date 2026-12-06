@@ -47,3 +47,20 @@ The existing [Participatory Governance → Institutional Transformation article]
 Related Agora workspaces: [preliminary analysis](../NextRoadmap/README.md) and [project candidates](../NextProject/README.md).
 
 [Industry 5.0 discussion](../NextDiscussion/industry-5-0/README.md) · [Industry 5.0 literature](../NextResearch/industry-5-0/README.md) · [Participatory governance discussion](../NextDiscussion/participatory-governance/README.md).
+
+## How to use this folder
+
+Read the article’s working question and current status. Use the manuscript for narrative and the research design or references for method and sources. Review scope, evidence and attribution before preparing a submission.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`HARRAN-ADVISING-PILOT.md`](HARRAN-ADVISING-PILOT.md): Earlier illustrative note; not current pilot evidence
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`industry-5-0/`](industry-5-0/README.md)
+- [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.md)
+
+[Back to the parent folder](../README.md)

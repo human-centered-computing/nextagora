@@ -83,3 +83,16 @@ Endgültigen Titel, präzise Forschungsfrage, Methode, untersuchten Rechtsrahmen
 **Dokumentation:** Jeder neue Unterordner benötigt eine beschreibende README und einen Link aus diesem Verzeichnis. Persönliche Daten, vertrauliche Rückmeldungen oder Wahlgeheimnisse dürfen nicht unbefugt veröffentlicht werden; KI-Hilfe ist nach den Publikationsregeln offenzulegen.
 
 [Zurück zum Artikelverzeichnis](../README.de.md) · [Zurück zur Diskussion](../../NextDiscussion/participatory-governance/README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Forschungsfrage und Status lesen. Manuskript, Forschungsdesign und Quellen getrennt pflegen; vor Einreichung Belege prüfen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`manuscript.md`](manuscript.md): Arbeitsmanuskript, nicht veröffentlicht
+- [`research-design.md`](research-design.md): Vorgeschlagene Methode und Evaluationsplan
+
+[Zum übergeordneten Ordner](../README.de.md)

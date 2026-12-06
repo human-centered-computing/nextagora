@@ -15,3 +15,15 @@ Trace a fictional concern to its chosen response and to a separate outcome check
 ## Open question
 
 Can an authorized reviewer trace why a response was chosen and whether it helped?
+
+## How to use this folder
+
+Start with the preliminary analysis. Follow provenance links to the discussion and archive; record a proposed next check and an open decision separately. This is not an approved implementation plan.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+This README is the topic record; no separate document is needed to start.
+
+[Back to the parent folder](../README.md)

@@ -29,3 +29,19 @@ Mitwirkende und Verantwortliche sind noch nicht festgelegt. Tatsächliche Beitr�
 [Zurück zu Arbeit und Beiträge](../README.de.md)
 
 **Status:** Diskussionsthema definiert; noch keine genehmigte Regelung oder Umsetzung.
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+Diese README ist der Themeneintrag; für den Einstieg reicht sie aus.
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`governance-and-institutional-design/`](governance-and-institutional-design/README.de.md)
+
+[Zum übergeordneten Ordner](../README.de.md)

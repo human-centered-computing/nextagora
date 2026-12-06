@@ -85,3 +85,15 @@ Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağ
 **Durum:** Tartışma ve belgelendirme çerçevesi oluşturuldu. Bu klasörün açılmasıyla herhangi bir NextVoice/NextVote sistemi, seçim mekanizması veya otomatik görev/proje aktarımı uygulanmış değildir.
 
 [Tartışmalar ana sayfası](../README.tr.md) · [NextAgora](../../README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`transparency-confidentiality-paradox.tr.md`](transparency-confidentiality-paradox.tr.md): Destekleyici belge; bu README ile birlikte okuyun.
+
+[Üst klasöre dön](../README.tr.md)

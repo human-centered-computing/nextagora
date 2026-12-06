@@ -18,3 +18,20 @@ For substantial new drafts use `NextProject/<project-slug>/README.md`; start fro
 Earlier governance models and directives remain design material in Next Discussion. Link them if a scoped candidate later arises; do not turn a discussion, a placeholder, or a draft directive into an active project. No new project candidate resulted from this inventory.
 
 [Measuring Human Contribution](measuring-human-contribution/README.md) is a synthetic comparison candidate only.
+
+## How to use this folder
+
+Use the project candidate template for a scoped proposal. Record the problem, evidence, affected people, possible measure and status. Do not imply assignment, approval or execution.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`HARRAN-ADVISING-CANDIDATE.md`](HARRAN-ADVISING-CANDIDATE.md): Historical illustrative candidate, not an active project
+- [`PROJECT-TEMPLATE.md`](PROJECT-TEMPLATE.md): Template for a project candidate
+
+Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
+
+- [`measuring-human-contribution/`](measuring-human-contribution/README.md)
+
+[Back to the parent folder](../README.md)

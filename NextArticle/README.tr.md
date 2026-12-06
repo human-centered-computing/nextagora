@@ -7,3 +7,20 @@ Makale taslakları, kaynaklar, araştırma notları ve ilgili tartışma bağlan
 - [Participatory Governance](participatory-governance-to-institutional-transformation/README.md)
 - [Industry 5.0](industry-5-0/README.md)
 - [Harran advising research pilot](HARRAN-ADVISING-PILOT.md)
+
+## Bu klasör nasıl kullanılır?
+
+Makalenin sorusunu ve durumunu okuyun. Ana metin için taslağı, yöntem ve kaynaklar için araştırma planı veya kaynakçayı kullanın. Bu dosyalar yayımlanmış makale değildir.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`HARRAN-ADVISING-PILOT.md`](HARRAN-ADVISING-PILOT.md): Önceki örnek notu; güncel pilot kanıtı değil
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`industry-5-0/`](industry-5-0/README.tr.md)
+- [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.tr.md)
+
+[Üst klasöre dön](../README.tr.md)

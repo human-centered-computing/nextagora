@@ -83,3 +83,16 @@ Kesin makale başlığını, temel araştırma sorusunu, yöntemi, hangi hukuk d
 **Belgelendirme ilkesi:** Oluşturulacak her alt klasörde ayrı açıklayıcı README bulunur. Özel başvurular, kişisel bilgiler veya gizli oy verileri yetkisiz biçimde yayımlanmaz. Yapay zekâ desteği hedef yayın yerinin ilkelerine uygun şekilde açıklanır.
 
 [Makale ana dizini](../README.tr.md) · [Kaynak tartışma](../../NextDiscussion/participatory-governance/README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Makalenin sorusunu ve durumunu okuyun. Ana metin için taslağı, yöntem ve kaynaklar için araştırma planı veya kaynakçayı kullanın. Bu dosyalar yayımlanmış makale değildir.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`manuscript.md`](manuscript.md): Makale taslağı, yayın değildir
+- [`research-design.md`](research-design.md): Önerilen yöntem ve değerlendirme planı
+
+[Üst klasöre dön](../README.tr.md)

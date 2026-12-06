@@ -12,3 +12,22 @@ Dieser Bereich entwickelt institutionelle Modelle, die Informationstechnologie u
 - [Gemeinsamer institutioneller Rahmen](common-framework/)
 
 Die Modelle werden jeweils nach Bedarf, rechtlicher Zuständigkeit, Evidenz, menschlicher Wirkung, Kosten und Rechenschaftspflicht bewertet.
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+Diese README ist der Themeneintrag; für den Einstieg reicht sie aus.
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`common-framework/`](common-framework/README.de.md)
+- [`coordination-office/`](coordination-office/README.de.md)
+- [`ministry/`](ministry/README.de.md)
+- [`presidency/`](presidency/README.de.md)
+
+[Zum übergeordneten Ordner](../README.de.md)

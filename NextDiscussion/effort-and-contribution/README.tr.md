@@ -88,3 +88,24 @@ Bu konuyla ilişkili hikâyeler, emek ve katkının görünürlüğünü, anlam�
 Her alt klasörün **İngilizce, Almanca, Türkçe ve Arapça README** dosyaları bulunur. README; amaç, sorular, içerik türleri, sorumlular ve bağlantıları açıklar. Dosya adları İngilizce ve küçük harfli olur. Tartışma kayıtlarında kaynaklar, katkılar, karşı görüşler, karar gerekçeleri ve tarihler tutulur. Sorumlular teyit edilmeden isim atanmaz. Kişisel veriler korunur; insan emeği ve yapay zekâ desteği ayrı kaydedilir.
 
 [Tartışmalar](../README.tr.md) · [NextAgora](../../README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`approval/`](approval/README.tr.md)
+- [`blockchain/`](blockchain/README.tr.md)
+- [`governance/`](governance/README.tr.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.tr.md)
+- [`verification/`](verification/README.tr.md)
+- [`visibility/`](visibility/README.tr.md)
+
+[Üst klasöre dön](../README.tr.md)

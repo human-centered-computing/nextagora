@@ -11,3 +11,21 @@ Die Debatte findet in Next Discussion statt, die Quellenprüfung in Next Researc
 **Beispiel:** „Beiträge sollten nicht auf Punkte reduziert werden“ ist normativ. „Qualitative Nachweise erfassen mehr übersehene Beiträge“ ist empirisch und hier nicht bestätigt.
 
 [Measuring Human Contribution](measuring-human-contribution/README.de.md) · [Next Discussion](../NextDiscussion/README.de.md) · [Next Research](../NextResearch/README.de.md) · [Next Article](../NextArticle/README.de.md)
+
+## So wird dieser Ordner verwendet
+
+Idee oder Behauptung und Belegstatus lesen. Die Formulierung hier erfassen, die Argumente in der verlinkten Diskussion entwickeln.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`CLAIM-TEMPLATE.md`](CLAIM-TEMPLATE.md): Vorlage für Idee oder Behauptung
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`blockchain-and-record-integrity/`](blockchain-and-record-integrity/README.de.md)
+- [`contribution-verification/`](contribution-verification/README.de.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.de.md)
+
+[Zum übergeordneten Ordner](../README.de.md)

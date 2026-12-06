@@ -9,3 +9,25 @@ Yeni ve devam eden tüm tartışmaları bu klasörde yürütün. Makale çalış
 - [Participatory Governance](participatory-governance/README.tr.md)
 - [Human-Centered Impact Assessment](human-centered-impact-assessment/README.tr.md)
 - [NextEthics](next-ethics/README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`effort-and-contribution/`](effort-and-contribution/README.tr.md)
+- [`harran-advising-pilot/`](harran-advising-pilot/README.tr.md)
+- [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.tr.md)
+- [`industry-5-0/`](industry-5-0/README.tr.md)
+- [`next-ethics/`](next-ethics/README.tr.md)
+- [`participatory-governance/`](participatory-governance/README.tr.md)
+- [`topic-catalog/`](topic-catalog/README.tr.md)
+
+[Üst klasöre dön](../README.tr.md)

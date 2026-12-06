@@ -7,3 +7,15 @@
 Arbeitsdateien zum Koordinierungsstellenmodell der Harran-Universität.
 
 - [Richtlinie](directive.md)
+
+## So wird dieser Ordner verwendet
+
+Zuerst die Frage lesen. Argumente, Gegenbeispiele oder offene Fragen ergänzen und Quellen verlinken; Vermutungen kennzeichnen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`directive.md`](directive.md): Institutioneller Entwurf, keine freigegebene Richtlinie
+
+[Zum übergeordneten Ordner](../README.de.md)

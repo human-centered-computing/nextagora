@@ -7,3 +7,20 @@
 - [Participatory Governance](participatory-governance-to-institutional-transformation/README.md)
 - [Industry 5.0](industry-5-0/README.md)
 - [Harran advising research pilot](HARRAN-ADVISING-PILOT.md)
+
+## كيفية استخدام هذا المجلد
+
+اقرأ سؤال المقال وحالته. استخدم المسودة للنص وخطة البحث أو المراجع للمنهج والمصادر. لا تعتبرها منشورة.
+
+الإنجليزية هي النص المرجعي. تُحفظ الترجمات التركية والألمانية والعربية في المجلد نفسه وتُحدّث أو يُشار لتقادمها عند التغيير.
+
+### الملفات والمجلدات الفرعية
+
+- [`HARRAN-ADVISING-PILOT.md`](HARRAN-ADVISING-PILOT.md): مثال سابق وليس دليلاً على تجربة جارية
+
+ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
+
+- [`industry-5-0/`](industry-5-0/README.ar.md)
+- [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.ar.md)
+
+[العودة إلى المجلد الأعلى](../README.ar.md)

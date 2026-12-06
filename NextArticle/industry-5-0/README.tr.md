@@ -49,3 +49,15 @@ Resmî başlangıç kaynağı: [Avrupa Komisyonu — Industry 5.0](https://resea
 **İlgili ancak ayrı çalışma:** [Bilişim ve İnsan Merkezli Dönüşüm makalesi](../participatory-governance-to-institutional-transformation/README.tr.md) · [NextAgora](../../README.tr.md).
 
 [Makale dizinine dön](../README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Makalenin sorusunu ve durumunu okuyun. Ana metin için taslağı, yöntem ve kaynaklar için araştırma planı veya kaynakçayı kullanın. Bu dosyalar yayımlanmış makale değildir.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`references.tr.md`](references.tr.md): Açıklamalı kaynakça
+
+[Üst klasöre dön](../README.tr.md)

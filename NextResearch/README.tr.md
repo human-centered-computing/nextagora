@@ -24,3 +24,34 @@ Makaleleri, raporları, önceki projeleri ve veri kaynaklarını burada toplar v
 - [Veri Etiği](data-ethics/README.tr.md)
 - [Güvenilir Bireysel Onaylar](individual-approvals/README.tr.md)
 - [Sanayi 5.0](industry-5-0/README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce kaynak incelemesini okuyun. Makalenin veya projenin neyi desteklediğini ve neyi kanıtlamadığını ayırın. Yeni kaynakları şablonla ekleyin.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`HARRAN-ADVISING-SOURCES.md`](HARRAN-ADVISING-SOURCES.md): Önceki örneğin kaynak notları
+- [`SOURCE-CATALOG.md`](SOURCE-CATALOG.md): Kaynak dizini ve tarama kapsamı
+- [`SOURCE-REVIEW-TEMPLATE.md`](SOURCE-REVIEW-TEMPLATE.md): Yeni kaynak inceleme şablonu
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`blockchain-and-record-integrity/`](blockchain-and-record-integrity/README.tr.md)
+- [`contribution-approval/`](contribution-approval/README.tr.md)
+- [`contribution-verification/`](contribution-verification/README.tr.md)
+- [`contribution-visibility/`](contribution-visibility/README.tr.md)
+- [`data-ethics/`](data-ethics/README.tr.md)
+- [`digital-and-ai-governance/`](digital-and-ai-governance/README.tr.md)
+- [`effort-and-contribution/`](effort-and-contribution/README.tr.md)
+- [`human-centered-impact-assessment/`](human-centered-impact-assessment/README.tr.md)
+- [`individual-approvals/`](individual-approvals/README.tr.md)
+- [`industry-5-0/`](industry-5-0/README.tr.md)
+- [`institutional-governance/`](institutional-governance/README.tr.md)
+- [`measuring-human-contribution/`](measuring-human-contribution/README.tr.md)
+- [`participatory-governance/`](participatory-governance/README.tr.md)
+- [`transparency-confidentiality-paradox/`](transparency-confidentiality-paradox/README.tr.md)
+
+[Üst klasöre dön](../README.tr.md)

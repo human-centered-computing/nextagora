@@ -111,3 +111,26 @@ Klasör oluşturma, README yazma ve dizin güncelleme işlemleri şimdilik GitHu
 - Uygulamaya alınacak işler [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) üzerinden takip edilebilir.
 
 **Durum:** Klasörler ve açıklamalar hazırdır. HCU ile otomatik eşitleme, yayın, görev aktarımı ve otomatik inceleme henüz geliştirilmedi.
+
+## NextAgora, NextLife’a nasıl bağlanır?
+
+Next Agora, bir fikir resmî çalışmaya dönüşmeden önce onu geliştirdiğimiz alandır. Bir soru Next Discussion’da, fikir Next Ideas’ta başlayabilir. Destekleyen ve çelişen kaynaklar Next Research’te incelenir. Makale ön çalışması, ön analiz veya proje adayını önce Agora’da geliştiririz. Yetkili insan kararından sonra incelenmiş materyal ayrı Next Article, Next Roadmap veya Next Project modülüne aktarılabilir. Bu dosyalar otomatik aktarım ya da canlı entegrasyon kurmaz.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+- [`ARCHIVE-REUSE-ANALYSIS.md`](ARCHIVE-REUSE-ANALYSIS.md): İncelenen ve yeniden kullanılan arşiv kayıtları
+- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.md): İngilizce ana metin ve çeviri kuralları
+- [`LICENSE`](LICENSE): Depo kullanım koşulları
+- [`NEXTAGORA-STANDARDS.md`](NEXTAGORA-STANDARDS.md): Çalışma alanı, arşiv ve katkı kuralları
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`Next Archive/`](NextArchive/README.tr.md)
+- [`NextArticle/`](NextArticle/README.tr.md)
+- [`NextDiscussion/`](NextDiscussion/README.tr.md)
+- [`NextIdeas/`](NextIdeas/README.tr.md)
+- [`NextProject/`](NextProject/README.tr.md)
+- [`NextResearch/`](NextResearch/README.tr.md)
+- [`NextRoadmap/`](NextRoadmap/README.tr.md)

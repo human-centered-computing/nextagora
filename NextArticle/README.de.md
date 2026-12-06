@@ -7,3 +7,20 @@ Hier sammeln wir Manuskripte, Quellen, Forschungsnotizen und Links zu Debatten. 
 - [Participatory Governance](participatory-governance-to-institutional-transformation/README.md)
 - [Industry 5.0](industry-5-0/README.md)
 - [Harran advising research pilot](HARRAN-ADVISING-PILOT.md)
+
+## So wird dieser Ordner verwendet
+
+Forschungsfrage und Status lesen. Manuskript, Forschungsdesign und Quellen getrennt pflegen; vor Einreichung Belege prüfen.
+
+Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben im selben Ordner; bei Änderungen aktualisieren oder kennzeichnen.
+
+### Dateien und Unterordner
+
+- [`HARRAN-ADVISING-PILOT.md`](HARRAN-ADVISING-PILOT.md): Älteres Beispiel; kein Beleg eines laufenden Piloten
+
+Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung vorliegt, wird die vorhandene Datei verlinkt.
+
+- [`industry-5-0/`](industry-5-0/README.de.md)
+- [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.de.md)
+
+[Zum übergeordneten Ordner](../README.de.md)

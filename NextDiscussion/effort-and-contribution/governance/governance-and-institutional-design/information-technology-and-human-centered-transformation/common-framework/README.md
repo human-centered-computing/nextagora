@@ -34,3 +34,19 @@ Problem / need / feedback
 Coordination-office, presidency and ministry models are not an automatic hierarchy. Each is a separate institutional-design option that must be justified by need, lawful authority, evidence, human impact, cost and accountability.
 
 [Back](../README.md)
+
+## How to use this folder
+
+Read the question first. Add a reasoned response, a counterexample or an open question. Link a source review when available; label speculation and preserve dissent.
+
+English is canonical. Keep Turkish, German and Arabic translations in this folder and update or flag them when the source changes.
+
+### Files and subfolders
+
+- [`authority-and-accountability.md`](authority-and-accountability.md): Supporting document; read with this folder’s README.
+- [`contribution-and-human-impact.md`](contribution-and-human-impact.md): Supporting document; read with this folder’s README.
+- [`core-principles.md`](core-principles.md): Supporting document; read with this folder’s README.
+- [`digital-and-ai-governance.md`](digital-and-ai-governance.md): Supporting document; read with this folder’s README.
+- [`institutional-scaling.md`](institutional-scaling.md): Supporting document; read with this folder’s README.
+
+[Back to the parent folder](../README.md)

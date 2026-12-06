@@ -56,3 +56,15 @@ Kanıtı olmayan fikirler de tartışılabilir; açık soru veya hipotezi doğru
 - [Veri Etiği](../../NextResearch/data-ethics/README.tr.md)
 - [Güvenilir Bireysel Onaylar](../../NextResearch/individual-approvals/README.tr.md)
 - [Sanayi 5.0](../../NextResearch/industry-5-0/README.tr.md)
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
+
+[Üst klasöre dön](../README.tr.md)

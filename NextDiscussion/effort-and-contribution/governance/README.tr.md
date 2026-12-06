@@ -29,3 +29,19 @@ Katılımcılar ve klasör sorumluları henüz atanmadı. Gerçek katkı sahiple
 [Emek ve Katkı ana klasörü](../README.tr.md)
 
 **Status:** Tartışma çerçevesi tanımlandı; henüz onaylanmış çözüm veya uygulama yok.
+
+## Bu klasör nasıl kullanılır?
+
+Önce soruyu okuyun. Gerekçeli görüş, karşı örnek veya açık soru ekleyin; varsa kaynağı bağlayın. Varsayımları bulgu gibi sunmayın.
+
+İngilizce ana metindir. Türkçe, Almanca ve Arapça çevirileri aynı klasörde tutun; ana metin değiştiğinde çeviriyi güncelleyin veya eski kaldığını belirtin.
+
+### Dosyalar ve alt klasörler
+
+Konu kaydı bu README’dir; başlamak için ayrı dosya gerekmez.
+
+Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çevirisi yoksa mevcut dosyaya bağlantı verilir.
+
+- [`governance-and-institutional-design/`](governance-and-institutional-design/README.tr.md)
+
+[Üst klasöre dön](../README.tr.md)

@@ -105,3 +105,26 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 - يمكن لمقترح ناضج الانتقال إلى [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) لمتابعة التنفيذ مع بقاء سياق النقاش والبحث متاحًا هنا للقراء المخولين.
 
 **الحالة:** تصف المجلدات والوثائق سير عمل تعاونيًا مقصودًا. المزامنة التلقائية مع HCU والنشر والنقل إلى NextTask وأتمتة المراجعة **غير منفذة بعد**.
+
+## دور NextAgora في NextLife
+
+يطوّر NextAgora الأفكار قبل تحولها إلى عمل رسمي. يبدأ السؤال في Next Discussion أو الفكرة في Next Ideas، وتراجع المصادر في Next Research. لا تُنقل المسودات أو التحليلات الأولية أو المشاريع المقترحة إلى وحدات NextLife المستقلة إلا بعد مراجعة بشرية. لا يعني هذا وجود نقل تلقائي أو تكامل حي.
+
+الإنجليزية هي النص المرجعي. تُحفظ الترجمات التركية والألمانية والعربية في المجلد نفسه وتُحدّث أو يُشار لتقادمها عند التغيير.
+
+### الملفات والمجلدات الفرعية
+
+- [`ARCHIVE-REUSE-ANALYSIS.md`](ARCHIVE-REUSE-ANALYSIS.md): سجل مواد الأرشيف التي روجعت وأعيد استخدامها
+- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.md): قواعد النص المرجعي والترجمات
+- [`LICENSE`](LICENSE): شروط استخدام المستودع
+- [`NEXTAGORA-STANDARDS.md`](NEXTAGORA-STANDARDS.md): قواعد العمل والأرشفة والمساهمة
+
+ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
+
+- [`Next Archive/`](NextArchive/README.ar.md)
+- [`NextArticle/`](NextArticle/README.ar.md)
+- [`NextDiscussion/`](NextDiscussion/README.ar.md)
+- [`NextIdeas/`](NextIdeas/README.ar.md)
+- [`NextProject/`](NextProject/README.ar.md)
+- [`NextResearch/`](NextResearch/README.ar.md)
+- [`NextRoadmap/`](NextRoadmap/README.ar.md)
