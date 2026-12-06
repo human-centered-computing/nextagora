@@ -5,3 +5,11 @@
 Kaynak okuma bağlantısı; asıl liste ve sınırlamaları tartışma dosyasında korunuyor. Buradan yeni bir hukuki sonuç veya politika çıkmıyor.
 
 [Reading list](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md#reading-list-and-verified-links)
+
+## Yayımlanmış çalışmalar, proje örnekleri ve açık sorular
+
+Kamuya gerekçe, kısıtlı kanıt ve bağımsız incelemeyi ayır; kişilerin yeniden tanınma riskine bak.
+
+Kaynak künyeleri ve sınırlamaları İngilizce ana inceleme dosyasında yer alır.
+
+[Kaynak incelemesi](SOURCE-REVIEW.md) · [Next Discussion](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md) · [Next Roadmap](../../NextRoadmap/transparency-confidentiality-paradox/README.tr.md)

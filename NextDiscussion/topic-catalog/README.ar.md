@@ -39,3 +39,20 @@
 - [أخلاقيات البيانات](../../NextRoadmap/data-ethics/README.ar.md)
 - [الموافقات الفردية الموثوقة](../../NextRoadmap/individual-approvals/README.ar.md)
 - [الصناعة 5.0](../../NextRoadmap/industry-5-0/README.ar.md) · [NextResearch](../../NextResearch/industry-5-0/README.ar.md) · [NextArticle](../../NextArticle/industry-5-0/README.ar.md)
+
+## البحث حسب الموضوع
+
+- [الجهد والمساهمة](../../NextResearch/effort-and-contribution/README.ar.md)
+- [قياس المساهمة البشرية](../../NextResearch/measuring-human-contribution/README.ar.md)
+- [الموافقة على المساهمات](../../NextResearch/contribution-approval/README.ar.md)
+- [التحقق من المساهمات](../../NextResearch/contribution-verification/README.ar.md)
+- [ظهور المساهمات](../../NextResearch/contribution-visibility/README.ar.md)
+- [البلوك تشين وسلامة السجلات](../../NextResearch/blockchain-and-record-integrity/README.ar.md)
+- [الحوكمة والتصميم المؤسسي](../../NextResearch/institutional-governance/README.ar.md)
+- [حوكمة التقنية والذكاء الاصطناعي](../../NextResearch/digital-and-ai-governance/README.ar.md)
+- [الحوكمة التشاركية](../../NextResearch/participatory-governance/README.ar.md)
+- [الشفافية والسرية](../../NextResearch/transparency-confidentiality-paradox/README.ar.md)
+- [تقييم الأثر المتمحور حول الإنسان](../../NextResearch/human-centered-impact-assessment/README.ar.md)
+- [أخلاقيات البيانات](../../NextResearch/data-ethics/README.ar.md)
+- [الموافقات الفردية الموثوقة](../../NextResearch/individual-approvals/README.ar.md)
+- [الصناعة 5.0](../../NextResearch/industry-5-0/README.ar.md)

@@ -39,3 +39,20 @@ Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesiche
 - [Datenethik](../../NextRoadmap/data-ethics/README.de.md)
 - [Vertrauenswürdige individuelle Freigaben](../../NextRoadmap/individual-approvals/README.de.md)
 - [Industrie 5.0](../../NextRoadmap/industry-5-0/README.de.md) · [NextResearch](../../NextResearch/industry-5-0/README.de.md) · [NextArticle](../../NextArticle/industry-5-0/README.de.md)
+
+## Recherche nach Themen
+
+- [Aufwand und Beitrag](../../NextResearch/effort-and-contribution/README.de.md)
+- [Menschliche Beiträge messen](../../NextResearch/measuring-human-contribution/README.de.md)
+- [Freigabe von Beiträgen](../../NextResearch/contribution-approval/README.de.md)
+- [Prüfung von Beiträgen](../../NextResearch/contribution-verification/README.de.md)
+- [Sichtbarkeit von Beiträgen](../../NextResearch/contribution-visibility/README.de.md)
+- [Blockchain und Integrität](../../NextResearch/blockchain-and-record-integrity/README.de.md)
+- [Institutionelle Governance und Gestaltung](../../NextResearch/institutional-governance/README.de.md)
+- [Digital- und KI-Governance](../../NextResearch/digital-and-ai-governance/README.de.md)
+- [Partizipative Governance](../../NextResearch/participatory-governance/README.de.md)
+- [Transparenz und Vertraulichkeit](../../NextResearch/transparency-confidentiality-paradox/README.de.md)
+- [Menschenzentrierte Wirkungsbewertung](../../NextResearch/human-centered-impact-assessment/README.de.md)
+- [Datenethik](../../NextResearch/data-ethics/README.de.md)
+- [Vertrauenswürdige individuelle Freigaben](../../NextResearch/individual-approvals/README.de.md)
+- [Industrie 5.0](../../NextResearch/industry-5-0/README.de.md)
