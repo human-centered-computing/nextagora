@@ -6,3 +6,5 @@ Projektvorschläge entstehen aus Diskussionen und werden zuerst in Agora ausgear
 
 
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+
+[Vorlage für Projektkandidaten](PROJECT-TEMPLATE.de.md)

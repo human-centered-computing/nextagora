@@ -13,3 +13,5 @@ Use Next Discussion for debate and objections, Next Research for source review, 
 [Measuring Human Contribution](measuring-human-contribution/README.md) · [Next Discussion](../NextDiscussion/README.md) · [Next Research](../NextResearch/README.md) · [Next Article](../NextArticle/README.md)
 
 [Idea or claim record template](CLAIM-TEMPLATE.md)
+
+Additional open proposals: [Contribution Verification](contribution-verification/README.md) and [Blockchain and Record Integrity](blockchain-and-record-integrity/README.md).

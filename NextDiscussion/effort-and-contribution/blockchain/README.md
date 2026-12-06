@@ -16,7 +16,7 @@ Compare cryptographic logs, signatures, trusted timestamps and distributed ledge
 
 ## How to work here
 
-Discuss these questions here and document evidence, proposed approaches, objections and open decisions. The README is the stable overview; add a descriptive `*.md` discussion record for a substantial question when needed, with contributors, sources, dates and revision history. Do not infer approval or legal rights from a verification result. Register mature ideas in [ideas](../../../ideas/README.md), manuscripts in [article](../../../article/README.md), and implementation proposals in [projects](../../../projects/README.md). GitHub Discussions may be linked after review; none is active by default.
+Discuss these questions here and document evidence, proposed approaches, objections and open decisions. The README is the stable overview; add a descriptive `*.md` discussion record for a substantial question when needed, with contributors, sources, dates and revision history. Do not infer approval or legal rights from a verification result. Register mature ideas in [ideas](../../../NextIdeas/README.md), manuscripts in [article](../../../NextArticle/README.md), and implementation proposals in [projects](../../../NextProject/README.md). GitHub Discussions may be linked after review; none is active by default.
 
 ## Responsibility and links
 
@@ -25,3 +25,5 @@ Participants and maintainers have not yet been appointed. Record actual contribu
 [Back to Effort and Contribution](../README.md)
 
 **Status:** Discussion scope defined; no approved solution or implementation yet.
+
+- [Blockchain and Record Integrity: Agora preliminary analysis](../../../NextRoadmap/blockchain-and-record-integrity/README.md)

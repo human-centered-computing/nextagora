@@ -60,9 +60,9 @@
 ## الروابط والمخرجات البحثية
 
 - [الحوكمة التشاركية](../participatory-governance/README.md) — كيف يشارك الناس بالتغذية الراجعة والتصويت وكيف تنعكس آراؤهم في القرارات.
-- [مقال مورات–إبراهيم المشترك](../../article/participatory-governance-to-institutional-transformation/README.md) — النموذج العلمي المخطط؛ تضمين التحقق من الأثر كبعد تقييم أساسي لا كنتيجة ثابتة.
+- [مقال مورات–إبراهيم المشترك](../../NextArticle/participatory-governance-to-institutional-transformation/README.md) — النموذج العلمي المخطط؛ تضمين التحقق من الأثر كبعد تقييم أساسي لا كنتيجة ثابتة.
 - [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.md) — دورة حياة مقترحة لتنفيذ مشاريع التحول المخولة والإبلاغ عن نتائجها.
-- [أفكار NextAgora](../../ideas/README.md) و[المقالات](../../article/README.md) و[المشاريع](../../projects/README.md) — التسلسل المعتاد من النقاش إلى الفكرة ثم المقال و/أو المشروع.
+- [أفكار NextAgora](../../NextIdeas/README.md) و[المقالات](../../NextArticle/README.md) و[المشاريع](../../NextProject/README.md) — التسلسل المعتاد من النقاش إلى الفكرة ثم المقال و/أو المشروع.
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — تجارب فكرية سردية اختيارية؛ اربط قصصًا بعينها عند اختيارها فقط ولا تعامل الخيال كدليل على النتيجة.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) — نسب العمل البشري في التقييمات وفق الأدلة.
 

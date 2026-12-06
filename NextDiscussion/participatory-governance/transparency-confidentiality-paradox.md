@@ -1,6 +1,6 @@
 # The Transparency–Confidentiality Paradox: Protecting Human Rights While Preserving Accountability
 
-[Turkish discussion](transparency-confidentiality-paradox.tr.md) · [Participatory Governance](README.md) · [Related working manuscript](../../article/participatory-governance-to-institutional-transformation/manuscript.md)
+[Turkish discussion](transparency-confidentiality-paradox.tr.md) · [Participatory Governance](README.md) · [Related working manuscript](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md)
 
 > **Status:** Open research discussion and normative design proposal, not validated findings or an adopted institutional policy. Hypothetical cases are not empirical evidence.
 
@@ -87,4 +87,6 @@ A person reports a possible serious failure in a public service using NextVoice 
 
 **Reference note:** The sources provide theoretical, legal or design foundations. They do not verify that the proposed NextAgora/NextResult model works. Scholarly and legal citations must be checked and brought into the target journal's citation style before submission.
 
-[Back to Participatory Governance](README.md) · [Turkish version](transparency-confidentiality-paradox.tr.md) · [Manuscript Discussion](../../article/participatory-governance-to-institutional-transformation/manuscript.md#7-discussion)
+[Back to Participatory Governance](README.md) · [Turkish version](transparency-confidentiality-paradox.tr.md) · [Manuscript Discussion](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md#7-discussion)
+
+- [Transparency and Confidentiality: Agora preliminary analysis](../../NextRoadmap/transparency-confidentiality-paradox/README.md)

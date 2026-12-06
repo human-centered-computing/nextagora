@@ -1,19 +1,41 @@
-# Themenverzeichnis
+# NextAgora-Themenliste
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-## Auch unkonventionelle Ideen sind willkommen
+Jedes Thema erscheint einmal, nicht jede Datei oder Übersetzung. Koordinationsstelle, Präsidentschaft, Ministerium und der Richtlinienentwurf bleiben Unterthemen der institutionellen Governance. Das Archiv ist eine Quelle, kein siebter aktiver Arbeitsbereich.
 
-Spekulative und bislang unbelegte Ideen gehören in Next Discussion. Als **spekulativ** oder **ungeprüfte Hypothese** kennzeichnen. Annahmen, Einwände und mögliche Gegenbelege festhalten. Eine offene Frage darf ohne Belege beginnen; Tatsachenbehauptungen brauchen Belege.
+| # | NextAgora-Themenliste | Diskussion |
+| ---: | --- | --- |
+| 1 | Aufwand und Beitrag | [Diskussion](../effort-and-contribution/README.md) |
+| 2 | Menschliche Beiträge messen | [Diskussion](../effort-and-contribution/measuring-human-contribution/README.md) |
+| 3 | Freigabe von Beiträgen | [Diskussion](../effort-and-contribution/approval/README.md) |
+| 4 | Prüfung von Beiträgen | [Diskussion](../effort-and-contribution/verification/README.md) |
+| 5 | Sichtbarkeit von Beiträgen | [Diskussion](../effort-and-contribution/visibility/README.md) |
+| 6 | Blockchain und Integrität | [Diskussion](../effort-and-contribution/blockchain/README.md) |
+| 7 | Institutionelle Governance und Gestaltung | [Diskussion](../effort-and-contribution/governance/README.md) |
+| 8 | Digital- und KI-Governance | [Diskussion](../effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md) |
+| 9 | Partizipative Governance | [Diskussion](../participatory-governance/README.md) |
+| 10 | Transparenz und Vertraulichkeit | [Diskussion](../participatory-governance/transparency-confidentiality-paradox.md) |
+| 11 | Menschenzentrierte Wirkungsbewertung | [Diskussion](../human-centered-impact-assessment/README.md) |
+| 12 | Datenethik | [Diskussion](../next-ethics/README.md) |
+| 13 | Vertrauenswürdige individuelle Freigaben | [Diskussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
+| 14 | Industrie 5.0 | [Diskussion](../industry-5-0/README.md) |
 
-- [Aufwand und Beitrag](../effort-and-contribution/README.md)
-- [Freigabe, Prüfung, Sichtbarkeit, Blockchain](../effort-and-contribution/README.md#topic-folders)
-- [Institutionelle Governance und Koordination](../effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md)
-- [Menschenzentrierte Wirkungsbewertung](../human-centered-impact-assessment/README.md)
-- [Partizipative Governance](../participatory-governance/README.md)
-- [Transparenz und Vertraulichkeit](../participatory-governance/transparency-confidentiality-paradox.md)
-- [Datenethik und individuelle Freigaben](../next-ethics/README.md)
-- [Menschliche Beiträge messen](../effort-and-contribution/measuring-human-contribution/README.md)
-- [Industrie 5.0](../industry-5-0/README.md)
+Auch spekulative Ideen sind willkommen; offene Fragen und Hypothesen von gesicherten Ergebnissen unterscheiden.
 
-[Next Research](../../NextResearch/README.de.md) · [Next Ideas](../../NextIdeas/README.de.md) · [Next Article](../../NextArticle/README.de.md) · [Next Roadmap](../../NextRoadmap/README.de.md) · [Next Project](../../NextProject/README.de.md)
+## Voranalyse
+
+- [Aufwand und Beitrag](../../NextRoadmap/effort-and-contribution/README.de.md)
+- [Menschliche Beiträge messen](../../NextRoadmap/measuring-human-contribution/README.de.md) · [NextIdeas](../../NextIdeas/measuring-human-contribution/README.de.md) · [NextResearch](../../NextResearch/measuring-human-contribution/README.de.md) · [NextProject](../../NextProject/measuring-human-contribution/README.de.md)
+- [Freigabe von Beiträgen](../../NextRoadmap/contribution-approval/README.de.md)
+- [Prüfung von Beiträgen](../../NextRoadmap/contribution-verification/README.de.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.de.md)
+- [Sichtbarkeit von Beiträgen](../../NextRoadmap/contribution-visibility/README.de.md)
+- [Blockchain und Integrität](../../NextRoadmap/blockchain-and-record-integrity/README.de.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.de.md)
+- [Institutionelle Governance und Gestaltung](../../NextRoadmap/institutional-governance/README.de.md)
+- [Digital- und KI-Governance](../../NextRoadmap/digital-and-ai-governance/README.de.md)
+- [Partizipative Governance](../../NextRoadmap/participatory-governance/README.de.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.de.md)
+- [Transparenz und Vertraulichkeit](../../NextRoadmap/transparency-confidentiality-paradox/README.de.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.de.md)
+- [Menschenzentrierte Wirkungsbewertung](../../NextRoadmap/human-centered-impact-assessment/README.de.md)
+- [Datenethik](../../NextRoadmap/data-ethics/README.de.md)
+- [Vertrauenswürdige individuelle Freigaben](../../NextRoadmap/individual-approvals/README.de.md)
+- [Industrie 5.0](../../NextRoadmap/industry-5-0/README.de.md) · [NextResearch](../../NextResearch/industry-5-0/README.de.md) · [NextArticle](../../NextArticle/industry-5-0/README.de.md)

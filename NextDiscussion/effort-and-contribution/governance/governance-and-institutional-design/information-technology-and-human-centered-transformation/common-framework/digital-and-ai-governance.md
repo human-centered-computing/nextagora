@@ -77,3 +77,5 @@ Genellenebilir ve güvenle paylaşılabilir yazılım çekirdeklerinde açık ka
 Kuruma özgü sırlar, anahtarlar, hassas yapılandırmalar ve kişisel veriler açık depolardan ayrı tutulur.
 
 Teknik mimari mümkün olduğu ölçüde veri taşınabilirliği, birlikte çalışabilirlik ve tedarikçiden çıkış imkânını desteklemelidir.
+
+- [Digital and AI Governance: Agora preliminary analysis](../../../../../../NextRoadmap/digital-and-ai-governance/README.md)

@@ -15,3 +15,5 @@ Related Agora workspaces: [NextProject candidates](../NextProject/README.md).
 
 - [Human-centered assessment template](../NextDiscussion/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) is a blank reusable input, not a completed analysis.
 - [Governance design](../NextDiscussion/effort-and-contribution/governance/README.md) and [data ethics](../NextDiscussion/next-ethics/README.md) retain questions and proposed options. Do not register a completed analysis until scope, evidence, and status are recorded.
+
+Use the [topic catalog](../NextDiscussion/topic-catalog/README.md#preliminary-analysis) to open all 14 archive-grounded preliminary analyses.

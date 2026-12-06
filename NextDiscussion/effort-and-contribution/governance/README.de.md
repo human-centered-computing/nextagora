@@ -16,7 +16,7 @@ Rollen, Rechte, Verantwortlichkeit, gerechte Entscheidungen und Aufsicht bei der
 
 ## Arbeitsweise
 
-Hier Fragen, Belege, Vorschläge, Einwände und offene Entscheidungen dokumentieren. Diese README bleibt eine stabile Übersicht; für umfangreiche Fragen können eigene, beschreibend benannte Markdown-Dokumente mit Datum, Quellen und Beiträgen angelegt werden. Reife Ideen gehören nach [ideas](../../../ideas/README.de.md), Manuskripte nach [article](../../../article/README.de.md) und Projekte nach [projects](../../../projects/README.de.md). GitHub Discussions kann später bei Bedarf genutzt werden; derzeit wurde keine solche Diskussion eröffnet.
+Hier Fragen, Belege, Vorschläge, Einwände und offene Entscheidungen dokumentieren. Diese README bleibt eine stabile Übersicht; für umfangreiche Fragen können eigene, beschreibend benannte Markdown-Dokumente mit Datum, Quellen und Beiträgen angelegt werden. Reife Ideen gehören nach [ideas](../../../NextIdeas/README.de.md), Manuskripte nach [article](../../../NextArticle/README.de.md) und Projekte nach [projects](../../../NextProject/README.de.md). GitHub Discussions kann später bei Bedarf genutzt werden; derzeit wurde keine solche Diskussion eröffnet.
 
 ## Governance und institutionelles Design
 

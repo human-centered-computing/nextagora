@@ -1,19 +1,41 @@
-# Topic catalog
+# NextAgora Topic Index
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-## All topics welcome
+One entry per topic, not one per file or translation. Nested materials on institutional design (coordination office, presidency, ministry and the draft institutional text) remain subtopics of Institutional Governance. NextArchive is a source, not a seventh active topic workspace.
 
-Unconventional, speculative and currently unsupported ideas are welcome in Next Discussion. Label them **speculative** or **untested hypothesis**, state assumptions, invite objections and note what could change the assessment. Use a fictional/synthetic label when applicable. No evidence is required to open a question; evidence is required for factual conclusions. Keep one topic folder and its original records.
+| # | NextAgora Topic Index | Discussion |
+| ---: | --- | --- |
+| 1 | Effort and Contribution | [Discussion](../effort-and-contribution/README.md) |
+| 2 | Measuring Human Contribution | [Discussion](../effort-and-contribution/measuring-human-contribution/README.md) |
+| 3 | Contribution Approval | [Discussion](../effort-and-contribution/approval/README.md) |
+| 4 | Contribution Verification | [Discussion](../effort-and-contribution/verification/README.md) |
+| 5 | Contribution Visibility | [Discussion](../effort-and-contribution/visibility/README.md) |
+| 6 | Blockchain and Record Integrity | [Discussion](../effort-and-contribution/blockchain/README.md) |
+| 7 | Institutional Governance and Design | [Discussion](../effort-and-contribution/governance/README.md) |
+| 8 | Digital and AI Governance | [Discussion](../effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md) |
+| 9 | Participatory Governance | [Discussion](../participatory-governance/README.md) |
+| 10 | Transparency and Confidentiality | [Discussion](../participatory-governance/transparency-confidentiality-paradox.md) |
+| 11 | Human-Centered Impact Assessment | [Discussion](../human-centered-impact-assessment/README.md) |
+| 12 | Data Ethics | [Discussion](../next-ethics/README.md) |
+| 13 | Trustworthy Individual Approvals | [Discussion](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
+| 14 | Industry 5.0 | [Discussion](../industry-5-0/README.md) |
 
-- [Effort and Contribution](../effort-and-contribution/README.md)
-- [Approval, verification, visibility, blockchain](../effort-and-contribution/README.md#topic-folders)
-- [Institutional governance and coordination](../effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md)
-- [Human-centered impact assessment](../human-centered-impact-assessment/README.md)
-- [Participatory governance](../participatory-governance/README.md)
-- [Transparency and confidentiality](../participatory-governance/transparency-confidentiality-paradox.md)
-- [Data ethics and individual approvals](../next-ethics/README.md)
-- [Measuring Human Contribution](../effort-and-contribution/measuring-human-contribution/README.md)
-- [Industry 5.0](../industry-5-0/README.md)
+Speculative ideas are welcome; distinguish an open question or hypothesis from an established result.
 
-[Next Research](../../NextResearch/README.md) · [Next Ideas](../../NextIdeas/README.md) · [Next Article](../../NextArticle/README.md) · [Next Roadmap](../../NextRoadmap/README.md) · [Next Project](../../NextProject/README.md)
+## Preliminary analysis
+
+- [Effort and Contribution](../../NextRoadmap/effort-and-contribution/README.md)
+- [Measuring Human Contribution](../../NextRoadmap/measuring-human-contribution/README.md) · [NextIdeas](../../NextIdeas/measuring-human-contribution/README.md) · [NextResearch](../../NextResearch/measuring-human-contribution/README.md) · [NextProject](../../NextProject/measuring-human-contribution/README.md)
+- [Contribution Approval](../../NextRoadmap/contribution-approval/README.md)
+- [Contribution Verification](../../NextRoadmap/contribution-verification/README.md) · [NextIdeas](../../NextIdeas/contribution-verification/README.md)
+- [Contribution Visibility](../../NextRoadmap/contribution-visibility/README.md)
+- [Blockchain and Record Integrity](../../NextRoadmap/blockchain-and-record-integrity/README.md) · [NextIdeas](../../NextIdeas/blockchain-and-record-integrity/README.md)
+- [Institutional Governance and Design](../../NextRoadmap/institutional-governance/README.md)
+- [Digital and AI Governance](../../NextRoadmap/digital-and-ai-governance/README.md)
+- [Participatory Governance](../../NextRoadmap/participatory-governance/README.md) · [NextArticle](../../NextArticle/participatory-governance-to-institutional-transformation/README.md)
+- [Transparency and Confidentiality](../../NextRoadmap/transparency-confidentiality-paradox/README.md) · [NextResearch](../../NextResearch/transparency-confidentiality-paradox/README.md)
+- [Human-Centered Impact Assessment](../../NextRoadmap/human-centered-impact-assessment/README.md)
+- [Data Ethics](../../NextRoadmap/data-ethics/README.md)
+- [Trustworthy Individual Approvals](../../NextRoadmap/individual-approvals/README.md)
+- [Industry 5.0](../../NextRoadmap/industry-5-0/README.md) · [NextResearch](../../NextResearch/industry-5-0/README.md) · [NextArticle](../../NextArticle/industry-5-0/README.md)

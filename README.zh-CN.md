@@ -65,11 +65,11 @@ NextAgora 是推理与研究层，不是个人反馈、选票或运营影响数�
 
 ## 学习循环
 
-1. **讨论：** 在 [discussions](discussions/README.md) 从人的需求或问题开始，记录论点、反对意见、证据、不确定性和贡献。
-2. **提炼创意：** 在 [ideas](ideas/README.md) 登记问题、拟议方案、假设及未解决事项，并链接原始讨论。
+1. **讨论：** 在 [discussions](NextDiscussion/README.md) 从人的需求或问题开始，记录论点、反对意见、证据、不确定性和贡献。
+2. **提炼创意：** 在 [ideas](NextIdeas/README.md) 登记问题、拟议方案、假设及未解决事项，并链接原始讨论。
 3. **想象与探索：** 必要时使用 HCU 故事或情境作为思想实验。
 4. **反思与修订：** 将相关故事链接、假设和见解反馈到原议题 README 或讨论记录。
-5. **形成成果：** 在 [article](article/README.md) 撰写科学论文，或在 [projects](projects/README.md) 开展技术及组织项目，并保留来源链接。
+5. **形成成果：** 在 [article](NextArticle/README.md) 撰写科学论文，或在 [projects](NextProject/README.md) 开展技术及组织项目，并保留来源链接。
 6. **重新审视：** 通过证据、批评和实际评估修订主张；议题成熟并审查访问权限后，可使用 GitHub Discussions 扩大参与。
 
 提案足够明确时，将限定范围的结论、理由、状态和讨论链接提交至相关 [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) 分析。未解决的问题继续留在 NextAgora，保留重要异议。文档化提案不构成实施授权。
@@ -78,21 +78,21 @@ NextAgora 是推理与研究层，不是个人反馈、选票或运营影响数�
 
 ## 工作空间地图
 
-- [创意](ideas/README.md) — 提案和不断演进的假设。
-- [讨论](discussions/README.md) — 理性对话、证据和决策历史。
-- [努力与贡献](discussions/effort-and-contribution/README.md) — 可见性、核验、批准、记录完整性和治理。
-- [参与式治理](discussions/participatory-governance/README.md) — NextVoice 和 NextVote 的规划参与机制及可追责的反馈行动路径。
-- [以人为中心的影响评估](discussions/human-centered-impact-assessment/README.md) — 核验人的受益、权利、损害及纠正措施，而非只统计完成的活动。
-- [文章](article/README.md) — 科学论文撰写与评审。
-- [项目](projects/README.md) — 项目简报、原型、实施规划和评估。
+- [创意](NextIdeas/README.md) — 提案和不断演进的假设。
+- [讨论](NextDiscussion/README.md) — 理性对话、证据和决策历史。
+- [努力与贡献](NextDiscussion/effort-and-contribution/README.md) — 可见性、核验、批准、记录完整性和治理。
+- [参与式治理](NextDiscussion/participatory-governance/README.md) — NextVoice 和 NextVote 的规划参与机制及可追责的反馈行动路径。
+- [以人为中心的影响评估](NextDiscussion/human-centered-impact-assessment/README.md) — 核验人的受益、权利、损害及纠正措施，而非只统计完成的活动。
+- [文章](NextArticle/README.md) — 科学论文撰写与评审。
+- [项目](NextProject/README.md) — 项目简报、原型、实施规划和评估。
 
 ## 文件夹与项目文档标准
 
 每个新目录必须包含 README.md，说明目的、内容、用法和维护者，并从父目录 README 链接。英语为规范语言；提供 README.de.md、README.tr.md、README.ar.md。不得留下空目录或无文档目录。
 
-每个项目在 `projects/<kebab-case-name>/` 下使用独立目录，根据[项目模板](projects/PROJECT_TEMPLATE.md) 编写 README，记录目标、范围、参与者、状态、相关创意、讨论、研究、情境链接及贡献历史，并登记至[项目索引](projects/README.md)。交叉链接原始记录，而非复制历史。
+每个项目在 `projects/<kebab-case-name>/` 下使用独立目录，根据[项目模板](NextProject/PROJECT-TEMPLATE.md) 编写 README，记录目标、范围、参与者、状态、相关创意、讨论、研究、情境链接及贡献历史，并登记至[项目索引](NextProject/README.md)。交叉链接原始记录，而非复制历史。
 
-每篇科学论文在 `article/<article-slug>/` 下设置独立目录，包含说明性 README、论文稿件、参考文献、明确的贡献者及原始讨论链接，并登记至[文章索引](article/README.md)。研究结论反馈给原议题。目录建立、README 维护及索引更新目前为 GitHub 手动操作。
+每篇科学论文在 `article/<article-slug>/` 下设置独立目录，包含说明性 README、论文稿件、参考文献、明确的贡献者及原始讨论链接，并登记至[文章索引](NextArticle/README.md)。研究结论反馈给原议题。目录建立、README 维护及索引更新目前为 GitHub 手动操作。
 
 ## 工作规则
 

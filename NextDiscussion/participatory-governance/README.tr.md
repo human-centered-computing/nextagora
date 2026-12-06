@@ -55,9 +55,9 @@ Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçm
 ## Çalışma yöntemi
 
 1. **Önce tartışma:** Sorular, karşı görüşler, kaynaklar, paydaşlar, insan hakları ve belirsizlikleri burada ele alırız. README, konunun güncel özetini ve bağlantılarını tutar; kapsamlı tartışmalar için gerektiğinde İngilizce adlı ayrı Markdown notu açılır.
-2. **Tartışmadan fikre:** Olgunlaşan önerileri [NextAgora/ideas](../../ideas/README.tr.md) altında tanımlar ve buraya geri bağlarız.
+2. **Tartışmadan fikre:** Olgunlaşan önerileri [NextAgora/ideas](../../NextIdeas/README.tr.md) altında tanımlar ve buraya geri bağlarız.
 3. **Hikâyelerle düşünce deneyi:** Uygun [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) hikâyelerini **kimliği ve doğrudan bağlantısıyla** burada kaydederiz. Henüz bu konu için seçilmiş bir hikâye bulunmuyor. Hikâyeler bilimsel kanıt yerine geçmez.
-4. **Makale ve proje:** Bilimsel çalışmalar [NextAgora/article](../../article/README.tr.md), proje fikirleri [NextAgora/projects](../../projects/README.tr.md) altında geliştirilir. Yetkilendirilmiş gerçek kurumsal uygulama projeleri NextProject'e bağlanır.
+4. **Makale ve proje:** Bilimsel çalışmalar [NextAgora/article](../../NextArticle/README.tr.md), proje fikirleri [NextAgora/projects](../../NextProject/README.tr.md) altında geliştirilir. Yetkilendirilmiş gerçek kurumsal uygulama projeleri NextProject'e bağlanır.
 5. **Yeniden değerlendirme:** Gerçek uygulama ve paydaş sonuçlarını tartışmaya geri taşır; itirazları ve karar geçmişini koruruz. GitHub Discussions ancak konu olgunlaşırsa ayrıca açılabilir.
 
 ## İbrahim ile planlanan ortak bilimsel makale
@@ -68,7 +68,7 @@ Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçm
 
 **Araştırma odağı:** NextVoice üzerinden bireylerin görüş, sorun ve çözüm önerileriyle; NextVote üzerinden danışma, önceliklendirme ve uygun durumlarda oylama yoluyla katılımını birlikte incelemek. Her geri bildirimin gerekçeli yanıt, gerektiğinde NextTask görevi ve gerektiğinde NextProject dönüşüm projesi biçimindeki **üç etki değerlendirmesine** nasıl bağlanacağını modellemek. İnsan hakları, hukuk, veri koruma, kurumların karar yetkisi, denetlenebilirlik, itiraz, yapay zekâ destekli analiz ve ölçülebilir insan yararını disiplinler arası değerlendirmek. Bağlayıcı seçimlerle danışma oylamalarını, kuramsal önerilerle bilimsel olarak doğrulanmış bulguları ayırmak.
 
-**Makale çalışma alanı oluşturuldu:** [Ortak makalenin Türkçe README dosyası](../../article/participatory-governance-to-institutional-transformation/README.tr.md) · [İlk İngilizce makale iskeleti](../../article/participatory-governance-to-institutional-transformation/manuscript.md). Makale klasörü ve ilk iskelet hazırdır; araştırma sorusu, yöntem, kaynakça, veri, yazar rolleri ve yayın hedefi ortak çalışmayla netleşecektir. Tartışmalar burada sürdürülecek.
+**Makale çalışma alanı oluşturuldu:** [Ortak makalenin Türkçe README dosyası](../../NextArticle/participatory-governance-to-institutional-transformation/README.tr.md) · [İlk İngilizce makale iskeleti](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md). Makale klasörü ve ilk iskelet hazırdır; araştırma sorusu, yöntem, kaynakça, veri, yazar rolleri ve yayın hedefi ortak çalışmayla netleşecektir. Tartışmalar burada sürdürülecek.
 
 ## Katılımın insana etkisini doğrulama
 

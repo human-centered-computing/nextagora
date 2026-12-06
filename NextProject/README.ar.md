@@ -6,3 +6,5 @@
 
 
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+
+[قالب مشروع مقترح](PROJECT-TEMPLATE.ar.md)

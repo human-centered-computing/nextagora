@@ -21,3 +21,5 @@ How can we recognize and verify a person's contribution without reducing it to t
 
 
 [Research](../../../NextResearch/measuring-human-contribution/README.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.md)
+
+- [Measuring Human Contribution: Agora preliminary analysis](../../../NextRoadmap/measuring-human-contribution/README.md)
