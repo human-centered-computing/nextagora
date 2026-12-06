@@ -9,3 +9,11 @@ Propose one concrete Agora question, invite participation through an approved pu
 Do not treat popularity as public opinion. Do not import private posts, profile individuals, retain unnecessary identifiers or quote identifiable text without checking platform rules and permission. Process edits and deletions under the applicable terms. Separate direct observations, interpretation and open questions.
 
 [Social communication research design](RESEARCH-AND-PILOT.md) · [Next Discussion](../README.md)
+
+## Discussion tags
+
+Registered tags and the report template: no collection is running.
+
+[Discussion tags](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[Reports by topic and date](reports/README.md)
