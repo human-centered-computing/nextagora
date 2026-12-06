@@ -2,9 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+> Dieses frühere Beispiel ist weder der Bildungspilot Siverek noch ein laufendes Projekt.
+
 Zeigt mehr eingeplante Beratungszeit, dass Studierende rechtzeitig einen Termin erhalten?
 
-[Research and sources](../../NextArticle/HARRAN-ADVISING-PILOT.md) · [Analysis](../../NextRoadmap/HARRAN-ADVISING-INPUT.md) · [Project](../../NextProject/HARRAN-ADVISING-CANDIDATE.md)
+[Research and sources](HARRAN-ADVISING-PILOT.md) · [Analysis](HARRAN-ADVISING-INPUT.md) · [Project](HARRAN-ADVISING-CANDIDATE.md)
 
 ## So wird dieser Ordner verwendet
 

@@ -1,6 +1,6 @@
 # Harran advising: source notes
 
-[Discussion](../NextDiscussion/harran-advising-pilot/README.md) · [Article](../NextArticle/HARRAN-ADVISING-PILOT.md) · [Preliminary analysis](../NextRoadmap/HARRAN-ADVISING-INPUT.md) · [Project candidate](../NextProject/HARRAN-ADVISING-CANDIDATE.md)
+[Discussion](README.md) · [Article](HARRAN-ADVISING-PILOT.md) · [Preliminary analysis](HARRAN-ADVISING-INPUT.md) · [Project candidate](HARRAN-ADVISING-CANDIDATE.md)
 
 | Card | Source and type | Finding or use | Limit and review |
 | --- | --- | --- | --- |

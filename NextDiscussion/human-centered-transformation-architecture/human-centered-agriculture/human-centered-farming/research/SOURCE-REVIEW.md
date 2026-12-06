@@ -14,4 +14,4 @@ Targeted review, not exhaustive. These sources inform the pilot design; none val
 2. With comparable crop, stage and plots, compare current irrigation with sensor-informed human decisions. Calibrate readings, meter water, log interventions and sensor outages, record marketable yield and quality, and measure labour and cost. Track other inputs without changing them. If comparable plots are unavailable, treat the first run as feasibility, not causal evidence.
 3. Decide what counts as acceptable yield and quality before comparing. Report absolute inputs as well as inputs per marketable kilogram, differences in conditions, and limitations. Keep fertilizer and pesticide actuation out of scope.
 
-[Discussion](../../NextDiscussion/human-centered-farming/README.md) · [Research summary](README.md)
+[Discussion](../README.md) · [Research summary](README.md)

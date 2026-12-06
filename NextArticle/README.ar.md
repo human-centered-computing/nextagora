@@ -6,7 +6,7 @@
 
 - [Participatory Governance](participatory-governance-to-institutional-transformation/README.md)
 - [Industry 5.0](industry-5-0/README.md)
-- [Harran advising research pilot](HARRAN-ADVISING-PILOT.md)
+- [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md)
 
 ## كيفية استخدام هذا المجلد
 
@@ -16,7 +16,7 @@
 
 ### الملفات والمجلدات الفرعية
 
-- [`HARRAN-ADVISING-PILOT.md`](HARRAN-ADVISING-PILOT.md): مثال سابق وليس دليلاً على تجربة جارية
+- [`HARRAN-ADVISING-PILOT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-PILOT.md): مثال سابق وليس دليلاً على تجربة جارية
 
 ابدأ بملف README المرتبط بالموضوع الفرعي. عند غياب الترجمة يشير الرابط إلى الملف المتاح.
 

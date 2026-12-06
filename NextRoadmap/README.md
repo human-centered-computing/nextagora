@@ -6,7 +6,7 @@ NextAgora maintainers use this folder to collect questions, discussions, evaluat
 
 [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) owns the canonical analysis, decision status and plan. Link back to Agora from the resulting analysis; this folder does not approve decisions or synchronize automatically.
 
-- [Harran advising: sample analysis input](HARRAN-ADVISING-INPUT.md)
+- [Harran advising: sample analysis input](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md)
 - [NextArticle research workspace](../NextArticle/README.md)
 
 Related Agora workspaces: [NextProject candidates](../NextProject/README.md).
@@ -26,7 +26,7 @@ English is canonical. Keep Turkish, German and Arabic translations in this folde
 
 ### Files and subfolders
 
-- [`HARRAN-ADVISING-INPUT.md`](HARRAN-ADVISING-INPUT.md): Historical illustrative analysis input
+- [`HARRAN-ADVISING-INPUT.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-INPUT.md): Historical illustrative analysis input
 
 Start with the linked README for a subtopic. If a document has no translation in this folder, its English filename is shown.
 

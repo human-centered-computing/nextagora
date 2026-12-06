@@ -10,4 +10,4 @@ Satılabilir ürünün kilosu başına suyu, satılabilir verimi ve kaliteyi, ma
 
 Önce kaynak incelemesini okuyun; belgelenmiş bulgularla henüz sınanması gerekenleri ayırın. İtirazları tartışmaya, yeni kaynak incelemelerini NextResearch’e ekleyin. Bu, onaylanmış bir saha denemesi değildir.
 
-[Araştırma](../../NextResearch/human-centered-farming/README.tr.md) · [Üst klasöre dön](../README.tr.md)
+[Araştırma](research/README.tr.md) · [Üst klasöre dön](../README.tr.md)

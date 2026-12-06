@@ -6,4 +6,4 @@ FAO vaka çalışmaları kapsayıcı otomasyonun önündeki engelleri gösteriyo
 
 Önce kaynak incelemesini okuyun; belgelenmiş bulgularla henüz sınanması gerekenleri ayırın. İtirazları tartışmaya, yeni kaynak incelemelerini NextResearch’e ekleyin. Bu, onaylanmış bir saha denemesi değildir.
 
-[Kaynak incelemesi (İngilizce)](SOURCE-REVIEW.md) · [Tartışma](../../NextDiscussion/human-centered-farming/README.tr.md) · [Üst klasöre dön](../README.tr.md)
+[Kaynak incelemesi (İngilizce)](SOURCE-REVIEW.md) · [Tartışma](../README.tr.md) · [Üst klasöre dön](../../../../../NextResearch/README.tr.md)

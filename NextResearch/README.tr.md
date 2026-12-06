@@ -4,7 +4,7 @@
 
 Makaleleri, raporları, önceki projeleri ve veri kaynaklarını burada toplar ve değerlendiririz: Ne bulmuşlar, hangi iddiayı destekliyor veya zayıflatıyor, neyi kanıtlamıyor? Kaynağı bir kez kaydederiz. Next Discussion tartışmayı yürütür; inceleme notları makale ön çalışmasını, ön analizi ve proje adayını besler. Otomatik aktarım yok.
 
-[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](HARRAN-ADVISING-SOURCES.md)
+[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md)
 
 ## Konu araştırmaları
 
@@ -33,7 +33,7 @@ Makaleleri, raporları, önceki projeleri ve veri kaynaklarını burada toplar v
 
 ### Dosyalar ve alt klasörler
 
-- [`HARRAN-ADVISING-SOURCES.md`](HARRAN-ADVISING-SOURCES.md): Önceki örneğin kaynak notları
+- [`HARRAN-ADVISING-SOURCES.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md): Önceki örneğin kaynak notları
 - [`SOURCE-CATALOG.md`](SOURCE-CATALOG.md): Kaynak dizini ve tarama kapsamı
 - [`SOURCE-REVIEW-TEMPLATE.md`](SOURCE-REVIEW-TEMPLATE.md): Yeni kaynak inceleme şablonu
 

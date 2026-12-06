@@ -10,4 +10,4 @@ Erfasst werden Wasser pro Kilogramm vermarktbarer Ware, vermarktbarer Ertrag und
 
 Zuerst die Quellenübersicht lesen. Belegte Ergebnisse von offenen Fragen trennen. Einwände gehören in die Diskussion, neue Quellenprüfungen in NextResearch. Es handelt sich nicht um einen genehmigten Feldversuch.
 
-[Forschung](../../NextResearch/human-centered-farming/README.de.md) · [Zurück zum übergeordneten Ordner](../README.de.md)
+[Forschung](research/README.de.md) · [Zurück zum übergeordneten Ordner](../README.de.md)

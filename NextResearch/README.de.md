@@ -4,7 +4,7 @@
 
 Hier prüfen wir Fachartikel, Berichte, frühere Projekte und Datenquellen. Jeder Eintrag nennt Befund, Aussagekraft und Grenzen. Die Diskussion bleibt in Next Discussion. Es gibt keine automatische Übergabe.
 
-[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](HARRAN-ADVISING-SOURCES.md)
+[Source review template](SOURCE-REVIEW-TEMPLATE.md) · [Harran advising example](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md)
 
 ## Themenrecherche
 
@@ -33,7 +33,7 @@ Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben i
 
 ### Dateien und Unterordner
 
-- [`HARRAN-ADVISING-SOURCES.md`](HARRAN-ADVISING-SOURCES.md): Quellen zum früheren Beispiel
+- [`HARRAN-ADVISING-SOURCES.md`](../NextDiscussion/human-centered-transformation-architecture/education/harran-advising-pilot/HARRAN-ADVISING-SOURCES.md): Quellen zum früheren Beispiel
 - [`SOURCE-CATALOG.md`](SOURCE-CATALOG.md): Quellenregister und Suchumfang
 - [`SOURCE-REVIEW-TEMPLATE.md`](SOURCE-REVIEW-TEMPLATE.md): Vorlage für eine Quellenprüfung
 

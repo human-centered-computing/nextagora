@@ -17,3 +17,5 @@
 - [الصناعة المتمحورة حول الإنسان](human-centered-industry/README.ar.md): تصميم العمل ورفاه العاملين وسلامتهم ومشاركتهم.
 
 [تجربة التعليم في سيفَرَك](siverek-education-pilot/README.ar.md)
+
+[التعليم](education/README.ar.md)

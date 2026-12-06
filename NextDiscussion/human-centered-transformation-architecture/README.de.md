@@ -17,3 +17,5 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 - [Menschenzentrierte Industrie](human-centered-industry/README.de.md): Arbeitsgestaltung, Wohlbefinden, Sicherheit und Mitsprache der Beschäftigten.
 
 [Bildungspilot Siverek](siverek-education-pilot/README.de.md)
+
+[Bildung](education/README.de.md)

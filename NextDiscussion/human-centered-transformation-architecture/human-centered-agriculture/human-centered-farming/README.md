@@ -10,4 +10,4 @@ Measure litres of water per kg of marketable crop, marketable yield and quality,
 
 Read the source review first; distinguish documented findings from what we still need to test. Add objections to the discussion and new source reviews to NextResearch. This is not an approved field trial.
 
-[Research](../../NextResearch/human-centered-farming/README.md) · [Back to the parent folder](../README.md)
+[Research](research/README.md) · [Back to the parent folder](../README.md)

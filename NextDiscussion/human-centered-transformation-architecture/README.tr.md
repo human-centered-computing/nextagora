@@ -17,3 +17,5 @@ Bu alanda yetişen meslek insanları **İnsan Merkezli Dönüşüm Mimarları**.
 - [İnsan Merkezli Sanayi](human-centered-industry/README.tr.md): iş tasarımı, çalışan esenliği, güvenliği ve katılımı.
 
 [Siverek Eğitim Pilotu](siverek-education-pilot/README.tr.md)
+
+[Eğitim](education/README.tr.md)

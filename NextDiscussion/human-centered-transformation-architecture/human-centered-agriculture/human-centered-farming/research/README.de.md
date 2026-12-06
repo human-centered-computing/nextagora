@@ -6,4 +6,4 @@ Die FAO-Fallstudien zeigen Hürden inklusiver Automatisierung. Der Wageningen-Ve
 
 Zuerst die Quellenübersicht lesen. Belegte Ergebnisse von offenen Fragen trennen. Einwände gehören in die Diskussion, neue Quellenprüfungen in NextResearch. Es handelt sich nicht um einen genehmigten Feldversuch.
 
-[Quellenübersicht (Englisch)](SOURCE-REVIEW.md) · [Diskussion](../../NextDiscussion/human-centered-farming/README.de.md) · [Zurück zum übergeordneten Ordner](../README.de.md)
+[Quellenübersicht (Englisch)](SOURCE-REVIEW.md) · [Diskussion](../README.de.md) · [Zurück zum übergeordneten Ordner](../../../../../NextResearch/README.de.md)

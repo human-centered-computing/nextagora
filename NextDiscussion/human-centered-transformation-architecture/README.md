@@ -17,3 +17,5 @@ The professionals trained in this field are **Human-Centered Transformation Arch
 - [Human-Centered Industry](human-centered-industry/README.md): work design, worker well-being, safety and participation.
 
 [Siverek Education Pilot](siverek-education-pilot/README.md)
+
+[Education](education/README.md)

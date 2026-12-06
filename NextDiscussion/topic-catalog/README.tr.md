@@ -20,7 +20,7 @@ Her konu bir kez listelenir; dosyalar ve çeviriler ayrı konu değildir. Koordi
 | 12 | Veri Etiği | [Tartışma](../next-ethics/README.md) |
 | 13 | Güvenilir Bireysel Onaylar | [Tartışma](../next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals) |
 | 14 | Sanayi 5.0 | [Tartışma](../industry-5-0/README.md) |
-| 15 | İnsan Merkezli Çiftçilik | [Tartışma](../human-centered-farming/README.tr.md) |
+| 15 | İnsan Merkezli Çiftçilik | [Tartışma](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.tr.md) |
 | 16 | İnsan Merkezli Dönüşüm Mimarlığı | [Tartışma](../human-centered-transformation-architecture/README.tr.md) · [Pilot önerisi](../../NextProject/human-centered-transformation-architecture/README.tr.md) |
 
 Kanıtı olmayan fikirler de tartışılabilir; açık soru veya hipotezi doğrulanmış sonuçla karıştırmayın.
@@ -58,7 +58,7 @@ Kanıtı olmayan fikirler de tartışılabilir; açık soru veya hipotezi doğru
 - [Veri Etiği](../../NextResearch/data-ethics/README.tr.md)
 - [Güvenilir Bireysel Onaylar](../../NextResearch/individual-approvals/README.tr.md)
 - [Sanayi 5.0](../../NextResearch/industry-5-0/README.tr.md)
-- [İnsan Merkezli Çiftçilik](../../NextResearch/human-centered-farming/README.tr.md)
+- [İnsan Merkezli Çiftçilik](../human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.tr.md)
 
 ## Bu klasör nasıl kullanılır?
 

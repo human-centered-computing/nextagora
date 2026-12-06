@@ -3,7 +3,7 @@
 **Status:** documentation prototype, not a deployed screen or working integration.  
 **Pilot question:** Can we trace a change prompted by student feedback and distinguish the intervention from its effect on students?
 
-[Discussion](../NextDiscussion/harran-advising-pilot/README.md) · [Research and sources](#research-and-sources) · [Synthesis](#synthesis) · [NextArticle handoff](#nextarticle-handoff) · [Roadmap decision](#roadmap-decision)
+[Discussion](README.md) · [Research and sources](#research-and-sources) · [Synthesis](#synthesis) · [NextArticle handoff](#nextarticle-handoff) · [Roadmap decision](#roadmap-decision)
 
 ## Proposed topic layout
 
@@ -13,11 +13,11 @@ In NextDesign: on narrow screens the sections remain selectable with keyboard fo
 
 ## Discussion
 
-The active discussion is in [NextDiscussion](../NextDiscussion/harran-advising-pilot/README.md). Keep research notes and source reviews here, not a duplicate conversation.
+The active discussion is in [NextDiscussion](README.md). Keep research notes and source reviews here, not a duplicate conversation.
 
 ## Research and sources
 
-See [Next Research source reviews](../NextResearch/HARRAN-ADVISING-SOURCES.md). Author verification is pending.
+See [Next Research source reviews](HARRAN-ADVISING-SOURCES.md). Author verification is pending.
 
 ## Synthesis
 
@@ -33,7 +33,7 @@ Example export payload, conceptual only: topic URL and reviewed revision, questi
 
 ## Roadmap decision
 
-No implementation decision in this case. If a human decision is made, link both ways to [Agora analysis inputs](../NextRoadmap/README.md) and the [canonical NextRoadmap analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora) and capture the options considered, rationale, decision owner, cited evidence and unresolved questions. NextAgora owns deliberation and source review; NextArticle owns the manuscript; NextRoadmap owns implementation decisions and plans.
+No implementation decision in this case. If a human decision is made, link both ways to [Agora analysis inputs](../../../../NextRoadmap/README.md) and the [canonical NextRoadmap analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora) and capture the options considered, rationale, decision owner, cited evidence and unresolved questions. NextAgora owns deliberation and source review; NextArticle owns the manuscript; NextRoadmap owns implementation decisions and plans.
 
 ## Acceptance for a future UI pilot
 
