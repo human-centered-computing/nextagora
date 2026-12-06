@@ -24,3 +24,6 @@
 [التعليم المتمحور حول الإنسان](human-centered-education/README.ar.md)
 
 [الحوكمة](governance/README.ar.md) · [أخلاقيات البيانات](data-ethics/README.ar.md)
+
+- [البيئة والمناخ المتمحوران حول الإنسان](human-centered-environment-and-climate/README.ar.md)
+- [الخدمات الاجتماعية المتمحورة حول الإنسان](human-centered-social-services/README.ar.md)
