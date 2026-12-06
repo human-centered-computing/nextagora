@@ -1,0 +1,9 @@
+# NextIoT
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+Sensoren, Messwerte, Kalibrierung und Gerätestatus.
+
+Planung und Repository-Gerüst; keine laufende Implementierung verifiziert.
+
+[Repository](https://github.com/human-centered-computing/nextiot) · Analyse nicht verifiziert · [Landwirtschaft](../README.de.md)

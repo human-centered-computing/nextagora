@@ -9,4 +9,13 @@ Design agricultural change with farmers. Study access, livelihoods and how benef
 
 - [Greenhouse, Fish Pond, and Solar Energy](greenhouse-fish-pond-solar-energy/README.md)
 
+## NextLife module workstreams
+
+- [NextGeo](next-geo/README.md): Plot maps, terrain and geographic context.
+- [NextAgro](next-agro/README.md): Farmer workflows, advice and outcomes.
+- [NextWater](next-water/README.md): Water sources, irrigation and consumption.
+- [NextVision](next-vision/README.md): Shared image and video processing, not a farm-only module.
+- [NextIoT](next-iot/README.md): Sensors, measurements, calibration and device status.
+- [NextEnergy](next-energy/README.md): Solar generation, electricity use and energy monitoring.
+
 [Parent topic](../README.md)
