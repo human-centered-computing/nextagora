@@ -3,7 +3,7 @@
 **Status:** documentation prototype, not a deployed screen or working integration.  
 **Pilot question:** Can we trace a change prompted by student feedback and distinguish the intervention from its effect on students?
 
-[Discussion](#discussion) · [Research and sources](#research-and-sources) · [Synthesis](#synthesis) · [NextArticle handoff](#nextarticle-handoff) · [Roadmap decision](#roadmap-decision)
+[Discussion](../NextDiscussion/harran-advising-pilot/README.md) · [Research and sources](#research-and-sources) · [Synthesis](#synthesis) · [NextArticle handoff](#nextarticle-handoff) · [Roadmap decision](#roadmap-decision)
 
 ## Proposed topic layout
 
@@ -13,10 +13,7 @@ In NextDesign: on narrow screens the sections remain selectable with keyboard fo
 
 ## Discussion
 
-**Fictional prompt (TR):** “Danışmanlık süresi ayrıldı ama zamanında görüşme yapabildik mi?”  
-**Interpretation to test:** More time allocated may help. It does not demonstrate that students obtained appointments, were seen faster or resolved their questions.  
-**Counterpoint to retain:** An increase in allotted time can coexist with longer waiting times if demand rises or slots are concentrated at inconvenient hours.  
-**Next question:** What evidence would distinguish those explanations?
+The active discussion is in [NextDiscussion](../NextDiscussion/harran-advising-pilot/README.md). Keep research notes and source reviews here, not a duplicate conversation.
 
 ## Research and sources
 

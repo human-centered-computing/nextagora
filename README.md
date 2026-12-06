@@ -70,7 +70,7 @@ Record the **question/idea ID**, originating discussion and feedback references 
 
 ## The learning loop
 
-1. **Discuss** — begin with a human need or question in [discussions](discussions/README.md). Record arguments, counterarguments, evidence, uncertainty, and contributions in the relevant topic directory.
+1. **Discuss** — begin with a human need or question in [NextDiscussion](NextDiscussion/README.md). Record arguments, counterarguments, evidence, uncertainty, and contributions in the relevant topic directory.
 2. **Distill an idea** — when the discussion yields a sufficiently reasoned proposal, register its problem, intended approach, assumptions and unresolved issues in [ideas](ideas/README.md), linking to the originating discussion.
 3. **Imagine and explore** — where helpful, use a Human-Centered Universe story or scenario as a thought experiment, not as empirical proof.
 4. **Reflect and refine** — record related HCU story links, assumptions and insights in the originating topic README or a related discussion note, then revisit the idea.
@@ -94,10 +94,11 @@ Start with the discussion in NextAgora. Prepare early drafts, preliminary analys
 - [NextProject](NextProject/README.md) — open and develop project candidates from discussions in Agora.
 
 - [Ideas](ideas/README.md) — proposals and evolving hypotheses.
-- [Discussions](discussions/README.md) — reasoned dialogue, evidence, and decision history.
-- [Effort and Contribution](discussions/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
-- [Participatory Governance](discussions/participatory-governance/README.md) — second discussion topic; participation via planned NextVoice and NextVote, including accountable feedback-to-action pathways.
-- [Human-Centered Impact Assessment](discussions/human-centered-impact-assessment/README.md) — cross-cutting discussion topic for verifying human benefits, rights, harms and corrective action, rather than counting completed activities.
+- [NextDiscussion](NextDiscussion/README.md) — start and continue all Agora discussions here.
+- [Previous discussion paths](discussions/README.md) — maintained for historical links.
+- [Effort and Contribution](NextDiscussion/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
+- [Participatory Governance](NextDiscussion/participatory-governance/README.md) — second discussion topic; participation via planned NextVoice and NextVote, including accountable feedback-to-action pathways.
+- [Human-Centered Impact Assessment](NextDiscussion/human-centered-impact-assessment/README.md) — cross-cutting discussion topic for verifying human benefits, rights, harms and corrective action, rather than counting completed activities.
 - [Previous article workspace](article/README.md) — retained copies and historical links; edit in NextArticle.
 - [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
 
