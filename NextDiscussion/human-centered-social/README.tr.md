@@ -26,3 +26,5 @@ Agora’da yol `Next Agora / Konu`; sosyal medyada tekil etiket `#NextAgoraKonu`
 - [Tartışma etiketleri](DISCUSSION-TAGS.md) · [Geri bildirim raporları](reports/README.tr.md)
 
 Bağlantılar belge amaçlıdır; veri çeken bir bağlantı kurulmadı.
+
+[Ücretsiz elle arama ve API erişimi](SYSTEM-ACCESS.tr.md)

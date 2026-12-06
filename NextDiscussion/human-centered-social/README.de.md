@@ -26,3 +26,5 @@ Agora nutzt den Pfad `Next Agora / Thema`, soziale Medien den eindeutigen Hashta
 - [Diskussionshashtags](DISCUSSION-TAGS.md) · [Rückmeldungsberichte](reports/README.de.md)
 
 Nur Dokumentation; kein aktiver Datenabruf.
+
+[Manuelle Suche und API-Zugang](SYSTEM-ACCESS.de.md)

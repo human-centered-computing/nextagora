@@ -26,3 +26,5 @@ Registered tags and the report template: no collection is running.
 - [Discussion tags](DISCUSSION-TAGS.md) · [Feedback reports](reports/README.md)
 
 Access is documented only; no live connection is enabled.
+
+[Manual search and API access](SYSTEM-ACCESS.md)
