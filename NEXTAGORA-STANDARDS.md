@@ -13,3 +13,7 @@
 ## Speculative discussions
 
 Welcome unconventional and unsupported ideas under Next Discussion. Label epistemic status; link evidence when available. Record the formulation in Next Ideas and the exchange in Next Discussion. A paper is always optional. No new category or proof requirement is needed to open a question. See the [topic catalog](NextDiscussion/topic-catalog/README.md).
+
+## Archive before removal
+
+Use [Next Archive](NextArchive/README.md) for superseded or inactive material. Preserve links where possible and verify recovery before changing an active copy. Permanent deletion requires a separate decision; never delete automatically or broaden access by archiving.
