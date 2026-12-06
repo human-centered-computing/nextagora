@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Ana menü:** [Next Discussion](NextDiscussion/README.tr.md) · [Next Research](NextResearch/README.tr.md) · [Next Ideas](ideas/README.tr.md) · [Next Article](NextArticle/README.tr.md) · [Next Roadmap](NextRoadmap/README.tr.md) · [Next Project](NextProject/README.tr.md)
+**Ana menü:** [Next Discussion](NextDiscussion/README.tr.md) · [Next Research](NextResearch/README.tr.md) · [Next Ideas](NextIdeas/README.tr.md) · [Next Article](NextArticle/README.tr.md) · [Next Roadmap](NextRoadmap/README.tr.md) · [Next Project](NextProject/README.tr.md)
 
 **[Human-Centered Universe'ü keşfet](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -73,7 +73,7 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 ## Birlikte geliştirme döngüsü
 
 1. **Tartışma:** Çalışmaya bir ihtiyaç veya soruyla [discussions](discussions/README.tr.md) altında, ilgili konu klasöründe başlıyoruz. Kanıtları, katkıları, farklı görüşleri ve açık soruları koruyoruz.
-2. **Fikir geliştirme:** Tartışma olgunlaştığında gerekçeli öneriyi, varsayımlarını ve çözümlenmemiş meseleleri [ideas](ideas/README.tr.md) altında kaydediyoruz; ilk tartışmaya bağlantı veriyoruz.
+2. **Fikir geliştirme:** Tartışma olgunlaştığında gerekçeli öneriyi, varsayımlarını ve çözümlenmemiş meseleleri [ideas](NextIdeas/README.tr.md) altında kaydediyoruz; ilk tartışmaya bağlantı veriyoruz.
 3. **Hikâyeyle keşif:** Uygun durumlarda Human-Centered Universe senaryolarından düşünce deneyi olarak yararlanıyoruz; hikâyeleri bilimsel kanıt saymıyoruz.
 4. **Değerlendirme ve geliştirme:** Hikâye bağlantılarını, varsayımları ve çıkarımları ilgili konu README'sinde veya tartışma notunda kaydedip fikre geri taşıyoruz.
 5. **Bilimsel veya uygulamalı çıktı:** Fikirden [article](article/README.tr.md) altında makale ve/veya [projects](projects/README.tr.md) altında proje geliştiriyoruz. Kaynak tartışma ve fikir bağlantılarını koruyoruz.
@@ -83,7 +83,7 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 
 ## Çalışma alanları
 
-- [Next Ideas](ideas/README.md)
+- [Next Ideas](NextIdeas/README.md)
 - [Tartışmalar](discussions/README.md)
 - [Emek ve Katkı](discussions/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
 - [Katılımcı Yönetişim](discussions/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.

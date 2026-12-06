@@ -20,4 +20,4 @@ How can we recognize and verify a person's contribution without reducing it to t
 [Back to Effort and Contribution](../README.md)
 
 
-[Research](../../../NextResearch/measuring-human-contribution/README.md) · [Idea](../../../ideas/measuring-human-contribution/README.md)
+[Research](../../../NextResearch/measuring-human-contribution/README.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.md)

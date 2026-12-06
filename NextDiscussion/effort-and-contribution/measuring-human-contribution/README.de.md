@@ -20,4 +20,4 @@ Wie lassen sich Beiträge einer Person anerkennen und überprüfen, ohne sie auf
 [Zurück zu Aufwand und Beitrag](../README.de.md)
 
 
-[Research](../../../NextResearch/measuring-human-contribution/README.de.md) · [Idea](../../../ideas/measuring-human-contribution/README.de.md)
+[Research](../../../NextResearch/measuring-human-contribution/README.de.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.de.md)

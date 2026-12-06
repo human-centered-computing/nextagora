@@ -20,4 +20,4 @@
 [العودة إلى الجهد والمساهمة](../README.ar.md)
 
 
-[Research](../../../NextResearch/measuring-human-contribution/README.ar.md) · [Idea](../../../ideas/measuring-human-contribution/README.ar.md)
+[Research](../../../NextResearch/measuring-human-contribution/README.ar.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.ar.md)

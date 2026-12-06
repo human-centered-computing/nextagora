@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Next Ideas](ideas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md)
+**Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Next Ideas](NextIdeas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md)
 
 **[Explore Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -73,7 +73,7 @@ Record the **question/idea ID**, originating discussion and feedback references 
 ## The learning loop
 
 1. **Discuss** — begin with a human need or question in [NextDiscussion](NextDiscussion/README.md). Record arguments, counterarguments, evidence, uncertainty, and contributions in the relevant topic directory.
-2. **Distill an idea** — when the discussion yields a sufficiently reasoned proposal, register its problem, intended approach, assumptions and unresolved issues in [ideas](ideas/README.md), linking to the originating discussion.
+2. **Distill an idea** — when the discussion yields a sufficiently reasoned proposal, register its problem, intended approach, assumptions and unresolved issues in [ideas](NextIdeas/README.md), linking to the originating discussion.
 3. **Imagine and explore** — where helpful, use a Human-Centered Universe story or scenario as a thought experiment, not as empirical proof.
 4. **Reflect and refine** — record related HCU story links, assumptions and insights in the originating topic README or a related discussion note, then revisit the idea.
 5. **Develop outputs** — work on scientific manuscripts under [NextArticle](NextArticle/README.md) and/or technical or organizational implementations under [projects](projects/README.md). Keep links to the source discussion and idea.
@@ -95,7 +95,7 @@ Start with the discussion in NextAgora. Prepare early drafts, preliminary analys
 - [NextRoadmap](NextRoadmap/README.md) — preliminary analysis in Agora; formal analyses remain in the separate Roadmap repository.
 - [NextProject](NextProject/README.md) — open and develop project candidates from discussions in Agora.
 
-- [Next Ideas](ideas/README.md) — proposals and evolving hypotheses.
+- [Next Ideas](NextIdeas/README.md) — proposals, philosophical positions and claims; evidence is welcome, not required to start.
 - [NextDiscussion](NextDiscussion/README.md) — start and continue all Agora discussions here.
 - [Previous discussion paths](discussions/README.md) — maintained for historical links.
 - [Effort and Contribution](NextDiscussion/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.

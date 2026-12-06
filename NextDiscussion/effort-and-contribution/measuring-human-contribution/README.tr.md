@@ -20,4 +20,4 @@ Bir insanın katkısını tamamladığı iş, kaydettiği saat veya yaptığı k
 [Emek ve Katkı’ya dön](../README.tr.md)
 
 
-[Research](../../../NextResearch/measuring-human-contribution/README.tr.md) · [Idea](../../../ideas/measuring-human-contribution/README.tr.md)
+[Research](../../../NextResearch/measuring-human-contribution/README.tr.md) · [Idea](../../../NextIdeas/measuring-human-contribution/README.tr.md)

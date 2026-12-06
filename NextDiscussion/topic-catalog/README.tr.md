@@ -16,4 +16,4 @@ Kanıtı henüz olmayan, sıra dışı veya spekülatif fikirler Next Discussion
 - [İnsan Katkısının Ölçülmesi](../effort-and-contribution/measuring-human-contribution/README.md)
 - [Sanayi 5.0](../industry-5-0/README.md)
 
-[Next Research](../../NextResearch/README.tr.md) · [Next Ideas](../../ideas/README.tr.md) · [Next Article](../../NextArticle/README.tr.md) · [Next Roadmap](../../NextRoadmap/README.tr.md) · [Next Project](../../NextProject/README.tr.md)
+[Next Research](../../NextResearch/README.tr.md) · [Next Ideas](../../NextIdeas/README.tr.md) · [Next Article](../../NextArticle/README.tr.md) · [Next Roadmap](../../NextRoadmap/README.tr.md) · [Next Project](../../NextProject/README.tr.md)

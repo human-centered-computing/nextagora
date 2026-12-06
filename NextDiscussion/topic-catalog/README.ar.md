@@ -16,4 +16,4 @@
 - [قياس المساهمة البشرية](../effort-and-contribution/measuring-human-contribution/README.md)
 - [الصناعة 5.0](../industry-5-0/README.md)
 
-[Next Research](../../NextResearch/README.ar.md) · [Next Ideas](../../ideas/README.ar.md) · [Next Article](../../NextArticle/README.ar.md) · [Next Roadmap](../../NextRoadmap/README.ar.md) · [Next Project](../../NextProject/README.ar.md)
+[Next Research](../../NextResearch/README.ar.md) · [Next Ideas](../../NextIdeas/README.ar.md) · [Next Article](../../NextArticle/README.ar.md) · [Next Roadmap](../../NextRoadmap/README.ar.md) · [Next Project](../../NextProject/README.ar.md)

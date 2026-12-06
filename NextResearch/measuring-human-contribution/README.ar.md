@@ -4,4 +4,4 @@
 
 يصف [NISO CRediT](https://credit.niso.org/) أدوار المساهمة في العمل العلمي دون ترتيب الأشخاص أو تحديد التأليف. تحذر [SPACE paper](https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/) من اختزال إنتاجية البرمجيات في مقياس واحد. لا يثبت أي منهما أن السجلات النوعية تكشف المساهمات التي يغفل عنها القياس بصورة أفضل.
 
-[Discussion](../../NextDiscussion/effort-and-contribution/measuring-human-contribution/README.ar.md) · [Idea](../../ideas/measuring-human-contribution/README.ar.md)
+[Discussion](../../NextDiscussion/effort-and-contribution/measuring-human-contribution/README.ar.md) · [Idea](../../NextIdeas/measuring-human-contribution/README.ar.md)
