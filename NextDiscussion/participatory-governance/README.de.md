@@ -51,9 +51,9 @@ Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswi
 ## Vorgehensweise
 
 1. **Diskutieren:** Fragen, Quellen, Alternativen, Gegenargumente und offene Entscheidungen hier erfassen. Die README bleibt Übersicht und Themenverzeichnis; für umfangreiche Fragestellungen können gesonderte, englisch benannte Markdown-Notizen angelegt werden.
-2. **Idee entwickeln:** Ausgereifte Vorschläge unter [NextAgora/ideas](../../ideas/README.de.md) dokumentieren und zu diesem Thema zurückverlinken.
+2. **Idee entwickeln:** Ausgereifte Vorschläge unter [NextAgora/ideas](../../NextIdeas/README.de.md) dokumentieren und zu diesem Thema zurückverlinken.
 3. **Szenarien untersuchen:** Bei Bedarf konkrete Geschichten aus dem [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) mit ID und URL verlinken. Derzeit ist noch keine einzelne Geschichte ausgewählt. Fiktion ersetzt keine empirische Prüfung.
-4. **Ergebnisse entwickeln:** Wissenschaftliche Artikel gehören nach [NextAgora/article](../../article/README.de.md), Forschungs- und Projektvorschläge nach [NextAgora/projects](../../projects/README.de.md). Genehmigte operative Transformationsvorhaben können mit NextProject verbunden werden.
+4. **Ergebnisse entwickeln:** Wissenschaftliche Artikel gehören nach [NextAgora/article](../../NextArticle/README.de.md), Forschungs- und Projektvorschläge nach [NextAgora/projects](../../NextProject/README.de.md). Genehmigte operative Transformationsvorhaben können mit NextProject verbunden werden.
 5. **Erneut bewerten:** Erkenntnisse aus der Praxis, Kritik und Ergebnisse zurückführen und abweichende Ansichten erhalten. GitHub Discussions kann erst nach weiterer Reifung genutzt werden.
 
 ## Geplanter gemeinsamer wissenschaftlicher Artikel mit İbrahim
@@ -64,7 +64,7 @@ Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswi
 
 **Forschungsfokus:** Untersuchen, wie Beteiligung über NextVoice-Rückmeldungen und NextVote-Konsultationen beziehungsweise zulässige Abstimmungen mit einem Modell aus drei Wirkungsprüfungen (begründete Antwort, interne NextTask-Aufgabe, strukturelles NextProject-Vorhaben) verbunden werden könnte. Menschenrechte, Datenschutz, institutionelle Entscheidungskompetenzen, Transparenz, Widerspruchsmöglichkeiten, menschliche Aufsicht, KI-Unterstützung und messbaren Nutzen gemeinsam betrachten. Unverbindliche Konsultationen und rechtsverbindliche Wahlen sowie theoretische Vorschläge und empirisch belegte Befunde klar unterscheiden.
 
-**Artikelarbeitsbereich erstellt:** [Deutsche Artikel-README](../../article/participatory-governance-to-institutional-transformation/README.de.md) · [Erste englische Manuskriptgliederung](../../article/participatory-governance-to-institutional-transformation/manuscript.md). Der Ordner und eine anfängliche Gliederung liegen vor; Forschungsfrage, Methode, Literatur, Evidenz, Autorenschaft und Publikationsziel müssen gemeinsam ausgearbeitet werden. Diskussionen bleiben hier erhalten.
+**Artikelarbeitsbereich erstellt:** [Deutsche Artikel-README](../../NextArticle/participatory-governance-to-institutional-transformation/README.de.md) · [Erste englische Manuskriptgliederung](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md). Der Ordner und eine anfängliche Gliederung liegen vor; Forschungsfrage, Methode, Literatur, Evidenz, Autorenschaft und Publikationsziel müssen gemeinsam ausgearbeitet werden. Diskussionen bleiben hier erhalten.
 
 ## Menschliche Wirkung von Beteiligung überprüfen
 

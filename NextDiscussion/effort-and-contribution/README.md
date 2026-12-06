@@ -74,13 +74,13 @@ These related stories serve as **thought experiments** about the visibility, mea
 
 **Language and source note:** German text files are now available for every linked HCU story, including all 30 WRK entries and `HUM-0009`. **These are unreviewed machine-translation drafts (`machine_draft`), not editorially approved German translations.** WRK stories originate in Turkish; both English and German require human editorial review.
 
-**Discussion practice:** Record the story ID and URL, bring questions and objections to the relevant [subtopic](#topic-folders), and keep key findings summarized in this README. Fictional scenarios are not empirical evidence. Link mature proposals to [ideas](../../ideas/README.md), [articles](../../article/README.md) and/or [projects](../../projects/README.md).
+**Discussion practice:** Record the story ID and URL, bring questions and objections to the relevant [subtopic](#topic-folders), and keep key findings summarized in this README. Fictional scenarios are not empirical evidence. Link mature proposals to [ideas](../../NextIdeas/README.md), [articles](../../NextArticle/README.md) and/or [projects](../../NextProject/README.md).
 
 ## Agreed progression
 
 1. **Discuss** questions, proposals, counterarguments and evidence here, in the relevant subtopic. Each README states the scope, open questions and findings; use separate descriptive Markdown notes for substantial discussions, not every utterance.
-2. **Form an idea:** once a discussion is mature, register its clear problem, proposed approach and evidence in [NextAgora/ideas](../../ideas/README.md). Link both directions; preserve disagreement.
-3. **Develop outputs:** evidence-based scientific manuscripts belong under [NextAgora/article](../../article/README.md); practical implementations belong under [NextAgora/projects](../../projects/README.md). An idea can lead to either or both.
+2. **Form an idea:** once a discussion is mature, register its clear problem, proposed approach and evidence in [NextAgora/ideas](../../NextIdeas/README.md). Link both directions; preserve disagreement.
+3. **Develop outputs:** evidence-based scientific manuscripts belong under [NextAgora/article](../../NextArticle/README.md); practical implementations belong under [NextAgora/projects](../../NextProject/README.md). An idea can lead to either or both.
 4. **Broaden discussion later:** after an initial review, GitHub Discussions may be enabled and an invitation opened. Link to that thread from the relevant README. **No GitHub Discussions thread or permission change has yet been made.**
 
 ## Documentation rules

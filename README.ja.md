@@ -65,11 +65,11 @@ NextAgora は推論と研究の層であり、個人のフィードバック、�
 
 ## 学習サイクル
 
-1. **議論する：** [discussions](discussions/README.md) で人間のニーズや問いから始め、論点、反論、証拠、不確実性、貢献を記録します。
-2. **アイデアを具体化する：** [ideas](ideas/README.md) に課題、提案する方法、前提、未解決事項を記録し、元の議論をリンクします。
+1. **議論する：** [discussions](NextDiscussion/README.md) で人間のニーズや問いから始め、論点、反論、証拠、不確実性、貢献を記録します。
+2. **アイデアを具体化する：** [ideas](NextIdeas/README.md) に課題、提案する方法、前提、未解決事項を記録し、元の議論をリンクします。
 3. **想像し探索する：** 適切な場合、HCU の物語やシナリオを思考実験に用います。
 4. **振り返り改善する：** 関連ストーリー、前提、洞察を元の議題 README または議論記録に戻します。
-5. **成果を作る：** [article](article/README.md) で科学論文を、[projects](projects/README.md) で技術・組織上のプロジェクトを進め、出典を保持します。
+5. **成果を作る：** [article](NextArticle/README.md) で科学論文を、[projects](NextProject/README.md) で技術・組織上のプロジェクトを進め、出典を保持します。
 6. **知見を見直す：** 証拠、批判、現実の評価を基に改善します。議題が成熟しアクセス権を確認した後、GitHub Discussions を利用できます。
 
 十分に具体化された提案の範囲、結論、理由、状態、議論へのリンクを [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) の分析に記録します。未解決事項や重要な反対意見は NextAgora に残します。計画の記録は実装の承認ではありません。
@@ -78,21 +78,21 @@ NextAgora は推論と研究の層であり、個人のフィードバック、�
 
 ## 作業空間の構成
 
-- [アイデア](ideas/README.md) — 提案と発展する仮説。
-- [議論](discussions/README.md) — 対話、証拠、意思決定の履歴。
-- [努力と貢献](discussions/effort-and-contribution/README.md) — 可視性、検証、承認、記録の完全性、ガバナンス。
-- [参加型ガバナンス](discussions/participatory-governance/README.md) — NextVoice、NextVote を通じた参加と説明責任のある対応経路。
-- [人間中心の影響評価](discussions/human-centered-impact-assessment/README.md) — 活動数ではなく、人への便益、権利、害、是正措置を検証します。
-- [論文](article/README.md) — 学術論文の執筆とレビュー。
-- [プロジェクト](projects/README.md) — 概要、試作、実装計画、評価。
+- [アイデア](NextIdeas/README.md) — 提案と発展する仮説。
+- [議論](NextDiscussion/README.md) — 対話、証拠、意思決定の履歴。
+- [努力と貢献](NextDiscussion/effort-and-contribution/README.md) — 可視性、検証、承認、記録の完全性、ガバナンス。
+- [参加型ガバナンス](NextDiscussion/participatory-governance/README.md) — NextVoice、NextVote を通じた参加と説明責任のある対応経路。
+- [人間中心の影響評価](NextDiscussion/human-centered-impact-assessment/README.md) — 活動数ではなく、人への便益、権利、害、是正措置を検証します。
+- [論文](NextArticle/README.md) — 学術論文の執筆とレビュー。
+- [プロジェクト](NextProject/README.md) — 概要、試作、実装計画、評価。
 
 ## フォルダとプロジェクトの文書化基準
 
 新しいディレクトリには目的、内容、利用方法、管理者を説明する README.md を用意し、親ディレクトリの README からリンクします。英語を正規言語とし、README.de.md、README.tr.md、README.ar.md を追加します。空または未文書化のディレクトリを残さないでください。
 
-各プロジェクトは `projects/<kebab-case-name>/` に独立したディレクトリを設け、[テンプレート](projects/PROJECT_TEMPLATE.md) に沿って目的、範囲、参加者、状態、関連アイデア・議論・研究・シナリオ、貢献履歴を記録します。[プロジェクト一覧](projects/README.md) に登録し、履歴を複製せず元の記録にリンクします。
+各プロジェクトは `projects/<kebab-case-name>/` に独立したディレクトリを設け、[テンプレート](NextProject/PROJECT-TEMPLATE.md) に沿って目的、範囲、参加者、状態、関連アイデア・議論・研究・シナリオ、貢献履歴を記録します。[プロジェクト一覧](NextProject/README.md) に登録し、履歴を複製せず元の記録にリンクします。
 
-科学論文ごとに `article/<article-slug>/` を作成し、説明用 README、原稿、参考文献、貢献者、元の議論へのリンクを含めます。[論文一覧](article/README.md) に登録し、知見を元の議題に戻します。ディレクトリ作成・README 更新・一覧管理は現在 GitHub で手動で行います。
+科学論文ごとに `article/<article-slug>/` を作成し、説明用 README、原稿、参考文献、貢献者、元の議論へのリンクを含めます。[論文一覧](NextArticle/README.md) に登録し、知見を元の議題に戻します。ディレクトリ作成・README 更新・一覧管理は現在 GitHub で手動で行います。
 
 ## 作業ルール
 

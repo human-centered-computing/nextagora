@@ -16,7 +16,7 @@ Emek ve katkıları kişisel verileri gereksiz yere açıklamadan görünür ve 
 
 ## Burada nasıl çalışacağız?
 
-Burada soruları ve çözüm seçeneklerini, kaynakları, katkı sahiplerini, karşı görüşleri ve açık kararları ele alacağız. README sabit rehber olacak; kapsamlı bir soru olgunlaşınca gerekirse İngilizce isimli ayrı bir `*.md` dosyasında tarihler ve gerekçelerle tutulacak. Doğrulama sonucu kendiliğinden onay veya hukuki hak doğurmaz. Olgun fikirler [ideas](../../../ideas/README.tr.md), makaleler [article](../../../article/README.tr.md), projeler [projects](../../../projects/README.tr.md) altında geliştirilecek. Geniş katılımlı GitHub Discussions daha sonra açılabilir; şu anda açık değildir.
+Burada soruları ve çözüm seçeneklerini, kaynakları, katkı sahiplerini, karşı görüşleri ve açık kararları ele alacağız. README sabit rehber olacak; kapsamlı bir soru olgunlaşınca gerekirse İngilizce isimli ayrı bir `*.md` dosyasında tarihler ve gerekçelerle tutulacak. Doğrulama sonucu kendiliğinden onay veya hukuki hak doğurmaz. Olgun fikirler [ideas](../../../NextIdeas/README.tr.md), makaleler [article](../../../NextArticle/README.tr.md), projeler [projects](../../../NextProject/README.tr.md) altında geliştirilecek. Geniş katılımlı GitHub Discussions daha sonra açılabilir; şu anda açık değildir.
 
 ## Sorumluluk ve bağlantılar
 

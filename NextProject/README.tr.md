@@ -6,3 +6,5 @@ Tartışmadan çıkan proje adaylarını önce burada oluşturup geliştiririz. 
 
 
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
+
+[Proje Adayı Şablonu](PROJECT-TEMPLATE.tr.md)

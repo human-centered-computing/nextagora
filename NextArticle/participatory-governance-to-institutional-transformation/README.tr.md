@@ -50,14 +50,14 @@ Bu kayıt ortak makale niyetini gösterir. Kesin yazar sırası, akademik kurum 
 2. **Kavramsal / tasarım bilimi modeli:** NextVoice, NextVote, NextTask ve NextProject arasındaki rol, veri, karar ve etki ilişkilerinin tanımlanması; alternatif modellerin eleştirel karşılaştırılması.
 3. **Hukuki ve etik inceleme:** Yetki, temsil, danışma ile bağlayıcı oylama ayrımı, KVKK, insan denetimi, ayrımcılık, denetlenebilirlik ve itiraz süreçlerinin analizi.
 4. **Değerlendirme tasarımı:** Örnek olayların, olası yetkilendirilmiş bir pilotun, ölçütlerin ve sınırlılıkların belirlenmesi. **Henüz saha verisi veya etki bulgusu yoktur.**
-5. **Geri besleme:** [Katılımcı Yönetişim tartışmasına](../../discussions/participatory-governance/README.tr.md) geri dönülerek karşı görüş ve yeni kanıtlarla modelin iyileştirilmesi.
+5. **Geri besleme:** [Katılımcı Yönetişim tartışmasına](../../NextDiscussion/participatory-governance/README.tr.md) geri dönülerek karşı görüş ve yeni kanıtlarla modelin iyileştirilmesi.
 
 ## Dosyalar ve ilişkiler
 
 - [manuscript.md](manuscript.md) — İngilizce ilk makale iskeleti; tamamlanmış makale değildir.
-- [Kaynak tartışma: Katılımcı Yönetişim](../../discussions/participatory-governance/README.tr.md) — araştırma soruları ve tartışmalar.
+- [Kaynak tartışma: Katılımcı Yönetişim](../../NextDiscussion/participatory-governance/README.tr.md) — araştırma soruları ve tartışmalar.
 - [Makale dizini](../README.tr.md) — tüm makalelerin ortak listesi.
-- [Fikirler](../../ideas/README.tr.md) — model olgunlaştığında ayrıca tanımlanabilecek fikir kaydı.
+- [Fikirler](../../NextIdeas/README.tr.md) — model olgunlaştığında ayrıca tanımlanabilecek fikir kaydı.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.tr.md) — gerçek katkılar ve bilimsel yazarlık ayrımı.
 
 ## Bireysel ve toplu kanıtlarla insan–yapay zekâ ortak değerlendirmesi
@@ -72,7 +72,7 @@ Kamuya sunulacak sonuçlar için [anonim yayın ve mahremiyet politikası](https
 
 ## İnsan merkezli sonuçların doğrulanması
 
-**Makalenin değerlendirme ölçütü insanların yaşadığı gerçek değişim olmalıdır.** Geri bildirime yanıt verilmesi, oylama yapılması, görev kapanması veya proje tamamlanması tek başına yarar kanıtı sayılmayacaktır. [İnsan Merkezli Etki Değerlendirmesi tartışması](../../discussions/human-centered-impact-assessment/README.tr.md) ve [vaka şablonu](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) aracılığıyla başlangıç koşulları, etkilenen bireylerin deneyimleri, haklar, olası zararlar, kanıtlar ve düzeltici kararlar araştırma yöntemine dâhil edilecektir. **Henüz gerçek sonuçlar doğrulanmış değildir.**
+**Makalenin değerlendirme ölçütü insanların yaşadığı gerçek değişim olmalıdır.** Geri bildirime yanıt verilmesi, oylama yapılması, görev kapanması veya proje tamamlanması tek başına yarar kanıtı sayılmayacaktır. [İnsan Merkezli Etki Değerlendirmesi tartışması](../../NextDiscussion/human-centered-impact-assessment/README.tr.md) ve [vaka şablonu](../../NextDiscussion/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) aracılığıyla başlangıç koşulları, etkilenen bireylerin deneyimleri, haklar, olası zararlar, kanıtlar ve düzeltici kararlar araştırma yöntemine dâhil edilecektir. **Henüz gerçek sonuçlar doğrulanmış değildir.**
 
 **Planlanan sonuç değerlendirme modülü:** Makalede insanlara sağlanan gerçek sonuçların kanıtla incelenmesi için [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.tr.md) modülünü mimari öneri olarak ele alacağız. Çalışan veya etkisi doğrulanmış yazılım iddia edilmeyecektir.
 
@@ -82,4 +82,4 @@ Kesin makale başlığını, temel araştırma sorusunu, yöntemi, hangi hukuk d
 
 **Belgelendirme ilkesi:** Oluşturulacak her alt klasörde ayrı açıklayıcı README bulunur. Özel başvurular, kişisel bilgiler veya gizli oy verileri yetkisiz biçimde yayımlanmaz. Yapay zekâ desteği hedef yayın yerinin ilkelerine uygun şekilde açıklanır.
 
-[Makale ana dizini](../README.tr.md) · [Kaynak tartışma](../../discussions/participatory-governance/README.tr.md)
+[Makale ana dizini](../README.tr.md) · [Kaynak tartışma](../../NextDiscussion/participatory-governance/README.tr.md)
