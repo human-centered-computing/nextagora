@@ -28,3 +28,5 @@ Registered tags and the report template: no collection is running.
 Access is documented only; no live connection is enabled.
 
 [Manual search and API access](SYSTEM-ACCESS.md)
+
+[Public announcements from GitHub to X](ANNOUNCEMENT-STANDARD.md)

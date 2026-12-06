@@ -28,3 +28,5 @@ Agora’da yol `Next Agora / Konu`; sosyal medyada tekil etiket `#NextAgoraKonu`
 Bağlantılar belge amaçlıdır; veri çeken bir bağlantı kurulmadı.
 
 [Ücretsiz elle arama ve API erişimi](SYSTEM-ACCESS.tr.md)
+
+[GitHub’dan X’e kamu duyurusu standardı](ANNOUNCEMENT-STANDARD.tr.md)
