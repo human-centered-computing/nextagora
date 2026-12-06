@@ -15,6 +15,7 @@ Bu alanda yetişen meslek insanları **İnsan Merkezli Dönüşüm Mimarları**.
 - [İnsan Merkezli Tarım](human-centered-agriculture/README.tr.md): tarımsal çalışma, kırsal geçim ve hizmetlere erişim.
 - [İnsan Merkezli Şehir](human-centered-city/README.tr.md): kent sakinleriyle şehir tasarımı, kamusal alan, ulaşım ve hizmetlere erişim.
 - [İnsan Merkezli Sanayi](human-centered-industry/README.tr.md): iş tasarımı, çalışan esenliği, güvenliği ve katılımı.
+- [İnsan Merkezli Sağlık](human-centered-health/README.tr.md)
 
 [Siverek Eğitim Pilotu](siverek-education-pilot/README.tr.md)
 

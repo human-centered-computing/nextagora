@@ -15,6 +15,7 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 - [Menschenzentrierte Landwirtschaft](human-centered-agriculture/README.de.md): landwirtschaftliche Arbeit, ländliche Lebensgrundlagen und Zugang zu Dienstleistungen.
 - [Menschenzentrierte Stadt](human-centered-city/README.de.md): Stadtgestaltung mit der Bevölkerung, öffentlicher Raum, Mobilität und Zugang zu Dienstleistungen.
 - [Menschenzentrierte Industrie](human-centered-industry/README.de.md): Arbeitsgestaltung, Wohlbefinden, Sicherheit und Mitsprache der Beschäftigten.
+- [Menschenzentrierte Gesundheit](human-centered-health/README.de.md)
 
 [Bildungspilot Siverek](siverek-education-pilot/README.de.md)
 
