@@ -9,3 +9,11 @@ Eine konkrete Agora-Frage auswählen, mit einem genehmigten Beitrag zur Teilnahm
 Beliebtheit nicht als öffentliche Meinung behandeln. Keine privaten Beiträge, keine Personenprofile und keine unnötigen Identifikatoren. Identifizierbare Zitate nur nach Prüfung von Plattformregeln und Erlaubnis. Änderungen und Löschungen nach geltenden Vorgaben berücksichtigen.
 
 [Forschungsdesign für soziale Kommunikation](RESEARCH-AND-PILOT.md) · [Next Discussion](../README.de.md)
+
+## Diskussionshashtags
+
+Agora nutzt den Pfad `Next Agora / Thema`, soziale Medien den eindeutigen Hashtag `#NextAgoraThema`. Alle Übersetzungen teilen ihn. Im Bericht Änderungen und Gründe dokumentieren. Keine automatische Sammlung oder Veröffentlichung.
+
+[Diskussionshashtags](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[Berichte nach Thema und Datum](reports/README.de.md)

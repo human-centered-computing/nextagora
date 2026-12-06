@@ -9,3 +9,11 @@ Agora’dan tek bir somut soru seçin ve onaylı bir gönderiyle görüş isteyi
 Beğeni ve gönderi sayısını kamuoyu saymayın. Özel paylaşımları almayın, kişileri profillemeyin, gereksiz kimlik bilgilerini tutmayın; kişiyi tanımlayan alıntılar için platform koşullarını ve izni kontrol edin. Düzeltme ve silme taleplerini geçerli koşullara göre işleyin. Gözlem, yorum ve açık soruları ayırın.
 
 [Sosyal iletişim araştırma tasarımı](RESEARCH-AND-PILOT.md) · [Next Discussion](../README.tr.md)
+
+## Tartışma etiketleri
+
+Agora’da yol `Next Agora / Konu`; sosyal medyada tekil etiket `#NextAgoraKonu` biçimindedir. Dört dil aynı etikete bağlanır. Raporda katılımın neleri değiştirdiğini gerekçesiyle açıklayın. Otomatik takip veya yayın henüz yok.
+
+[Tartışma etiketleri](DISCUSSION-TAGS.md) · [Report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md)
+
+[Konuya ve tarihe göre raporlar](reports/README.tr.md)
