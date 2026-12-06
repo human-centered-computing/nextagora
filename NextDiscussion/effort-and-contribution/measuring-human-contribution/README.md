@@ -18,3 +18,6 @@ How can we recognize and verify a person's contribution without reducing it to t
 **Opening example:** One person implements a change; another catches a mistake before release. What evidence would recognize both fairly, and who should verify it?
 
 [Back to Effort and Contribution](../README.md)
+
+
+[Research](../../../NextResearch/measuring-human-contribution/README.md) · [Idea](../../../ideas/measuring-human-contribution/README.md)

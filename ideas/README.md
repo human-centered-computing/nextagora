@@ -9,3 +9,6 @@ Capture a problem, affected people, assumptions, alternative approaches, evidenc
 [Back to NextAgora](../README.md)
 
 **Status:** Workspace documentation; no research or implementation files have been migrated automatically.
+
+
+- [Measuring Human Contribution](measuring-human-contribution/README.md)

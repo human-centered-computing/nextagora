@@ -18,3 +18,6 @@ Wie lassen sich Beiträge einer Person anerkennen und überprüfen, ohne sie auf
 **Einstiegsbeispiel:** Eine Person setzt eine Änderung um; eine andere entdeckt vor der Freigabe einen Fehler. Welche Nachweise würdigen beide Beiträge fair, und wer überprüft sie?
 
 [Zurück zu Aufwand und Beitrag](../README.de.md)
+
+
+[Research](../../../NextResearch/measuring-human-contribution/README.de.md) · [Idea](../../../ideas/measuring-human-contribution/README.de.md)

@@ -106,7 +106,7 @@ Start with the discussion in NextAgora. Prepare early drafts, preliminary analys
 
 ## Folder and project documentation standard
 
-[NextAgora language standard](LANGUAGE-STANDARD.md): English names and canonical content; Turkish, German and Arabic translations in the same folder.
+[NextAgora Standards](NEXTAGORA-STANDARDS.md) · [Language standard](LANGUAGE-STANDARD.md): English names and canonical content; Turkish, German and Arabic translations in the same folder.
 
 Every new directory under **NextAgora** must contain its own `README.md` explaining **what the directory is for**, what belongs there, how it is used, and who maintains it. Link each new directory from the README of its parent folder so it can be discovered without searching GitHub. English is canonical; add `README.de.md`, `README.tr.md` and `README.ar.md` translations. Do not leave undocumented or empty directories.
 

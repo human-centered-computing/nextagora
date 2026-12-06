@@ -18,3 +18,6 @@
 **مثال افتتاحي:** ينفذ شخص تعديلاً ويكتشف آخر خطأً قبل الإصدار. ما الأدلة التي تنصف مساهمتيهما، ومن يتحقق منها؟
 
 [العودة إلى الجهد والمساهمة](../README.ar.md)
+
+
+[Research](../../../NextResearch/measuring-human-contribution/README.ar.md) · [Idea](../../../ideas/measuring-human-contribution/README.ar.md)

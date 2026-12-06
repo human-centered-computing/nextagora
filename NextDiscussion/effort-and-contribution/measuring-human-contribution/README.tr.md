@@ -18,3 +18,6 @@ Bir insanın katkısını tamamladığı iş, kaydettiği saat veya yaptığı k
 **İlk örnek:** Bir kişi değişikliği uyguluyor, diğeri yayımdan önce bir hatayı yakalıyor. İkisinin de katkısını hangi kanıtla adil biçimde tanırız ve bu kanıtı kim doğrular?
 
 [Emek ve Katkı’ya dön](../README.tr.md)
+
+
+[Research](../../../NextResearch/measuring-human-contribution/README.tr.md) · [Idea](../../../ideas/measuring-human-contribution/README.tr.md)
