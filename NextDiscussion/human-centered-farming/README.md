@@ -14,4 +14,8 @@ Read the source review first; distinguish documented findings from what we still
 
 Start with one high-demand service and nearby members, using an existing supplier or lease before purchasing. Offer trained operators with the equipment. Publish the price basis and include labour, fuel, transport, maintenance, downtime and a replacement reserve. Reserve access for small farms during peak windows, and make exceptions reviewable. AI can suggest routes, estimate demand and flag maintenance; the dispatcher confirms bookings and the operator controls the machine. Permit phone bookings. Compare the total price per job and on-time completion with local alternatives, broken down by farm size; also measure cancellations and downtime.
 
+## First service: combine harvesting
+
+Proposed pilot: one crop, one harvest period and neighboring villages. Work with existing combine operators rather than buying a machine. Before the season, record members' preferred harvest windows, field size, access and crop readiness. Obtain comparable local quotes for the same included services, not assumed savings. Publish the per-decare price and any travel or minimum-job charge in advance. Group nearby small fields, reserve slots for small farms, and keep a backup provider. AI suggests the schedule; the dispatcher confirms it with farmers and operators. Compare total cost per decare, share of jobs completed within the agreed window, delays by farm size, and sample harvest losses against existing arrangements.
+
 [Research](../../NextResearch/human-centered-farming/README.md) · [Back to the parent folder](../README.md)

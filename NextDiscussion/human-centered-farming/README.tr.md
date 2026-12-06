@@ -14,4 +14,8 @@ Satılabilir ürünün kilosu başına suyu, satılabilir verimi ve kaliteyi, ma
 
 Satın almadan önce mevcut bir sağlayıcıyla veya kiralamayla, birbirine yakın üyeler için çok talep edilen tek bir hizmeti deneyelim. Makineyi eğitimli operatörle sunalım. Ücret hesabı şeffaf olsun; işçilik, yakıt, ulaşım, bakım, arıza ve yenileme payını kapsasın. Yoğun dönemlerde küçük işletmelere yer ayıralım, istisnalar incelenebilsin. Yapay zekâ rota, talep tahmini ve bakım uyarısı önersin; planı teknik ekip onaylasın, makineyi operatör kullansın. Telefonla talep alınabilsin. İş başına toplam ücreti ve zamanında tamamlanmayı yerel seçeneklerle, işletme büyüklüğüne göre karşılaştıralım; iptal ve arıza sürelerini de ölçelim.
 
+## İlk hizmet: biçerdöverle hasat
+
+Pilot önerisi: tek ürün, tek hasat dönemi ve birbirine yakın köyler. Makine satın almadan mevcut biçerdöver işletmecileriyle çalışalım. Sezondan önce üreticinin hasat aralığını, arazi büyüklüğünü, giriş koşullarını ve ürünün durumunu kaydedelim. Aynı hizmet kapsamı için yerel teklifler alalım; tasarrufu peşinen varsaymayalım. Dekar fiyatı, varsa yol ve asgari iş ücreti önceden belli olsun. Küçük parselleri yakınlığa göre gruplayalım, küçük üreticiye sıra ayıralım ve yedek işletmeci belirleyelim. Yapay zekâ takvim önersin; teknik ekip çiftçi ve operatörle teyit etsin. Dekar başına toplam maliyeti, kararlaştırılan sürede tamamlanan işleri, işletme büyüklüğüne göre gecikmeleri ve örnek hasat kaybını mevcut yöntemle karşılaştıralım.
+
 [Araştırma](../../NextResearch/human-centered-farming/README.tr.md) · [Üst klasöre dön](../README.tr.md)
