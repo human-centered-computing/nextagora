@@ -12,7 +12,9 @@ Record arguments, counterarguments, evidence, stakeholder positions, unresolved 
 
 ## Discussion workflow and topic index
 
-**The agreed starting point is discussion, not immediate project creation.** Participants examine questions, evidence, arguments, alternatives and disagreements in topic folders. When a reasoned proposal emerges, register and link it under [Ideas](../ideas/README.md). From there, develop an academic manuscript under [NextArticle](../NextArticle/README.md), a preliminary analysis under [NextRoadmap](../NextRoadmap/README.md), or a project candidate under [NextProject](../NextProject/README.md). None is mandatory. Link outputs back to their originating discussions.
+Record a free-standing proposal, philosophical position or claim in [Next Ideas](../NextIdeas/README.md); keep replies, dissent and debate here. The absence of evidence does not bar discussion.
+
+**The agreed starting point is discussion, not immediate project creation.** Participants examine questions, evidence, arguments, alternatives and disagreements in topic folders. When a reasoned proposal emerges, register and link it under [Next Ideas](../NextIdeas/README.md). From there, develop an academic manuscript under [NextArticle](../NextArticle/README.md), a preliminary analysis under [NextRoadmap](../NextRoadmap/README.md), or a project candidate under [NextProject](../NextProject/README.md). None is mandatory. Link outputs back to their originating discussions.
 
 Each topic and subtopic must have a descriptive README explaining its purpose, research questions, contributors/maintenance responsibility (if assigned), source records and next steps. Use a separate named Markdown note for an extensive individual question when needed. The README is an index and current summary, not a raw conversation transcript. GitHub Discussions may be enabled later for broader debate after appropriate access and privacy review; no such feature is assumed active.
 

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Hauptmenü:** [Next Discussion](NextDiscussion/README.de.md) · [Next Research](NextResearch/README.de.md) · [Next Ideas](ideas/README.de.md) · [Next Article](NextArticle/README.de.md) · [Next Roadmap](NextRoadmap/README.de.md) · [Next Project](NextProject/README.de.md)
+**Hauptmenü:** [Next Discussion](NextDiscussion/README.de.md) · [Next Research](NextResearch/README.de.md) · [Next Ideas](NextIdeas/README.de.md) · [Next Article](NextArticle/README.de.md) · [Next Roadmap](NextRoadmap/README.de.md) · [Next Project](NextProject/README.de.md)
 
 **[Human-Centered Universe erkunden](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -73,7 +73,7 @@ Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerec
 ## Der iterative Lernkreislauf
 
 1. **Diskutieren:** Mit einer Frage oder einem menschlichen Bedarf in einem Themenordner unter [discussions](discussions/README.de.md) beginnen und Belege, Gegenargumente sowie offene Fragen erhalten.
-2. **Idee formulieren:** Ein ausreichend begründeter Vorschlag wird mit Annahmen und offenen Fragen unter [ideas](ideas/README.de.md) dokumentiert und mit der Ursprungsdiskussion verknüpft.
+2. **Idee formulieren:** Ein ausreichend begründeter Vorschlag wird mit Annahmen und offenen Fragen unter [ideas](NextIdeas/README.de.md) dokumentiert und mit der Ursprungsdiskussion verknüpft.
 3. **Gedankenexperimente nutzen:** Bei Bedarf Szenarien im Human-Centered Universe erkunden, ohne Fiktion als empirischen Nachweis zu behandeln.
 4. **Auswerten und verbessern:** Links zu HCU-Geschichten, Annahmen und Erkenntnisse im README des jeweiligen Themas oder einer Diskussionsnotiz dokumentieren und zur Idee zurückführen.
 5. **Ergebnisse entwickeln:** Wissenschaftliche Texte unter [article](article/README.de.md) und/oder Umsetzungsprojekte unter [projects](projects/README.de.md) erstellen, mit Rückverweisen zur Diskussion.
@@ -83,7 +83,7 @@ Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerec
 
 ## Arbeitsbereiche
 
-- [Next Ideas](ideas/README.md)
+- [Next Ideas](NextIdeas/README.md)
 - [Diskussionen](discussions/README.md)
 - [Arbeit und Beiträge](discussions/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
 - [Partizipative Governance](discussions/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.

@@ -16,4 +16,4 @@ Unconventional, speculative and currently unsupported ideas are welcome in Next 
 - [Measuring Human Contribution](../effort-and-contribution/measuring-human-contribution/README.md)
 - [Industry 5.0](../industry-5-0/README.md)
 
-[Next Research](../../NextResearch/README.md) · [Next Ideas](../../ideas/README.md) · [Next Article](../../NextArticle/README.md) · [Next Roadmap](../../NextRoadmap/README.md) · [Next Project](../../NextProject/README.md)
+[Next Research](../../NextResearch/README.md) · [Next Ideas](../../NextIdeas/README.md) · [Next Article](../../NextArticle/README.md) · [Next Roadmap](../../NextRoadmap/README.md) · [Next Project](../../NextProject/README.md)

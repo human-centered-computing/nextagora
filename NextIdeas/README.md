@@ -1,0 +1,15 @@
+# Next Ideas
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+Next Ideas is Agora’s home for philosophical positions, original proposals, and claims. People may submit a claim without evidence; record the limits of its support, not a verdict about the person.
+
+**Type:** proposal, normative/philosophical claim, conceptual claim, or empirical claim. **Support:** no evidence supplied, supporting evidence, conflicting evidence, or reviewed with limits. These are separate fields, not a scale of truth. Normative or conceptual positions need reasons, assumptions and counterarguments; do not make them pass an empirical test that does not apply. For empirical claims record what observation might support or contradict them.
+
+Use Next Discussion for debate and objections, Next Research for source review, and Next Article only when authors decide to develop a paper. No paper, consensus or publication is required. Review ideas on their merits while respecting people and privacy.
+
+**Example:** “Contribution should not be reduced to a score” is a normative position. “A qualitative record identifies more overlooked contributions” is a testable empirical claim with no result established here.
+
+[Measuring Human Contribution](measuring-human-contribution/README.md) · [Next Discussion](../NextDiscussion/README.md) · [Next Research](../NextResearch/README.md) · [Next Article](../NextArticle/README.md)
+
+[Idea or claim record template](CLAIM-TEMPLATE.md)

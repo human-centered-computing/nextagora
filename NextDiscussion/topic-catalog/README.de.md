@@ -16,4 +16,4 @@ Spekulative und bislang unbelegte Ideen gehören in Next Discussion. Als **speku
 - [Menschliche Beiträge messen](../effort-and-contribution/measuring-human-contribution/README.md)
 - [Industrie 5.0](../industry-5-0/README.md)
 
-[Next Research](../../NextResearch/README.de.md) · [Next Ideas](../../ideas/README.de.md) · [Next Article](../../NextArticle/README.de.md) · [Next Roadmap](../../NextRoadmap/README.de.md) · [Next Project](../../NextProject/README.de.md)
+[Next Research](../../NextResearch/README.de.md) · [Next Ideas](../../NextIdeas/README.de.md) · [Next Article](../../NextArticle/README.de.md) · [Next Roadmap](../../NextRoadmap/README.de.md) · [Next Project](../../NextProject/README.de.md)
