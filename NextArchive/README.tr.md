@@ -9,5 +9,3 @@ Next Archive, güncelliğini yitirmiş veya aktif çalışmadan çıkarılan Nex
 Kalıcı silme ayrı onay gerektirir. Saklama, gizlilik, etkilenen bağlantılar ve geri yükleme kontrol edilmeden silinti yapılmaz. Git’in güncel dalından kaldırmak eski commit’leri veya kopyaları yok etmez. Otomatik silme yoktur.
 
 [NextAgora](../README.tr.md)
-
-[Eski çalışma alanı kopyaları](legacy/README.tr.md)

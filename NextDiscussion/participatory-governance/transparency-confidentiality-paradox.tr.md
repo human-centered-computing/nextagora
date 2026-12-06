@@ -1,6 +1,6 @@
 # Şeffaflık ve Gizlilik Paradoksu: İnsan Haklarını Korurken Hesap Verebilirliği Sağlamak
 
-[English](transparency-confidentiality-paradox.md) · [Katılımcı Yönetişim](README.tr.md) · [İlgili makale taslağı](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md)
+[English](transparency-confidentiality-paradox.md) · [Katılımcı Yönetişim](README.tr.md) · [İlgili makale taslağı](../../article/participatory-governance-to-institutional-transformation/manuscript.md)
 
 > **Durum:** Devam eden NextAgora tartışması ve normatif tasarım önerisi. Kabul edilmiş kurumsal politika, sonuçlanmış hukukî inceleme veya kanıtlanmış etki değildir. Örnek olaylar varsayımsaldır.
 
@@ -91,4 +91,4 @@ NextVoice'da ciddi bir kamu hizmeti aksaklığı bildiren kişi, tüm anlatısı
 
 **Kaynak kullanım notu:** Yukarıdaki akademik yayınlar, kararlar ve mevzuat farklı türde kaynaklardır. Hiçbiri önerdiğimiz NextAgora–NextResult sisteminin başarısını kanıtlamaz. Makaleye geçerken kaynakların ilgili hükümleri, sürümleri ve yayın biçimi birlikte kontrol edilmelidir.
 
-[Katılımcı Yönetişim](README.tr.md) · [English](transparency-confidentiality-paradox.md) · [Makalenin Discussion bölümü](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md#7-discussion)
+[Katılımcı Yönetişim](README.tr.md) · [English](transparency-confidentiality-paradox.md) · [Makalenin Discussion bölümü](../../article/participatory-governance-to-institutional-transformation/manuscript.md#7-discussion)

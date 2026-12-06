@@ -4,7 +4,7 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
-This folder is the canonical research input for Next Article. Keep manuscript drafts, research design, source evaluations, notes and links to topic discussions here. Next Article itself is unchanged; handoff is manual for now. Make future edits here, not in the archived copy. Maintain this folder through NextAgora's research maintainers; authors verify citations and claims.
+This folder is the canonical research input for Next Article. Keep manuscript drafts, research design, source evaluations, notes and links to topic discussions here. Next Article itself is unchanged; handoff is manual for now. Make future edits here, not in the preserved `article/` copy. Maintain this folder through NextAgora's research maintainers; authors verify citations and claims.
 
 ## Standard workflow
 

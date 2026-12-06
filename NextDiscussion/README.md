@@ -4,7 +4,7 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
-NextDiscussion is NextAgora’s single active entry point for all new and ongoing discussion threads. The old `discussions/` files were moved to [Next Archive](../NextArchive/legacy/README.md). NextAgora topic maintainers keep one active record per discussion and cross-link related threads.
+NextDiscussion is NextAgora’s single active entry point for all new and ongoing discussion threads. The old `discussions/` paths are preserved for earlier links. NextAgora topic maintainers keep one active record per discussion and cross-link related threads.
 
 Review papers, reports and prior projects in [Next Research](../NextResearch/README.md) and link the result back to the topic.
 

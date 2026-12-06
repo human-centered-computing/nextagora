@@ -72,11 +72,11 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 
 ## Birlikte geliştirme döngüsü
 
-1. **Tartışma:** Çalışmaya bir ihtiyaç veya soruyla [discussions](NextDiscussion/README.tr.md) altında, ilgili konu klasöründe başlıyoruz. Kanıtları, katkıları, farklı görüşleri ve açık soruları koruyoruz.
+1. **Tartışma:** Çalışmaya bir ihtiyaç veya soruyla [discussions](discussions/README.tr.md) altında, ilgili konu klasöründe başlıyoruz. Kanıtları, katkıları, farklı görüşleri ve açık soruları koruyoruz.
 2. **Fikir geliştirme:** Tartışma olgunlaştığında gerekçeli öneriyi, varsayımlarını ve çözümlenmemiş meseleleri [ideas](NextIdeas/README.tr.md) altında kaydediyoruz; ilk tartışmaya bağlantı veriyoruz.
 3. **Hikâyeyle keşif:** Uygun durumlarda Human-Centered Universe senaryolarından düşünce deneyi olarak yararlanıyoruz; hikâyeleri bilimsel kanıt saymıyoruz.
 4. **Değerlendirme ve geliştirme:** Hikâye bağlantılarını, varsayımları ve çıkarımları ilgili konu README'sinde veya tartışma notunda kaydedip fikre geri taşıyoruz.
-5. **Bilimsel veya uygulamalı çıktı:** Fikirden [article](NextArticle/README.tr.md) altında makale ve/veya [projects](NextProject/README.tr.md) altında proje geliştiriyoruz. Kaynak tartışma ve fikir bağlantılarını koruyoruz.
+5. **Bilimsel veya uygulamalı çıktı:** Fikirden [article](article/README.tr.md) altında makale ve/veya [projects](projects/README.tr.md) altında proje geliştiriyoruz. Kaynak tartışma ve fikir bağlantılarını koruyoruz.
 6. **Yeniden değerlendirme:** Yeni kanıt ve itirazlarla çalışmayı geliştiriyoruz. Konu olgunlaşıp erişim koşulları değerlendirildiğinde daha geniş katılım için GitHub Discussions kullanılabilir.
 
 **Bu süreç tek yönlü değil, tekrarlanan bir öğrenme döngüsüdür.**
@@ -84,20 +84,20 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 ## Çalışma alanları
 
 - [Next Ideas](NextIdeas/README.md)
-- [Tartışmalar](NextDiscussion/README.md)
-- [Emek ve Katkı](NextDiscussion/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
-- [Katılımcı Yönetişim](NextDiscussion/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.
-- [İnsan Merkezli Etki Değerlendirmesi](NextDiscussion/human-centered-impact-assessment/README.tr.md) — üçüncü tartışma konusu; çalışmaların insan üzerindeki gerçek sonuçlarını, hakları, zararları ve iyileştirme kararlarını değerlendirme.
-- [Makale geliştirme](NextArticle/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
-- [Projelendirme](NextProject/README.md)
+- [Tartışmalar](discussions/README.md)
+- [Emek ve Katkı](discussions/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
+- [Katılımcı Yönetişim](discussions/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.
+- [İnsan Merkezli Etki Değerlendirmesi](discussions/human-centered-impact-assessment/README.tr.md) — üçüncü tartışma konusu; çalışmaların insan üzerindeki gerçek sonuçlarını, hakları, zararları ve iyileştirme kararlarını değerlendirme.
+- [Makale geliştirme](article/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
+- [Projelendirme](projects/README.md)
 
 ## Klasör ve proje belgelendirme standardı
 
 **NextAgora altında açılan her yeni klasörde**, klasörün **ne amaçla oluşturulduğunu**, hangi içeriği barındırdığını, nasıl kullanılacağını ve sorumlusunu açıklayan bir `README.md` bulunur. Her yeni klasör üst klasörün README dosyasından bağlantılanır. İngilizce temel belgedir; `README.de.md`, `README.tr.md` ve `README.ar.md` çevirileri eklenir. Açıklamasız veya boş klasör oluşturulmaz.
 
-**Her proje için** [projects](NextProject/README.tr.md) altında ayrı bir klasör açılır. Klasör adı kısa, benzersiz, küçük harfli ve `kebab-case` biçiminde olur (örnek: `projects/citizen-feedback/`). Proje klasörü, [proje şablonundan](NextArchive/legacy/projects/PROJECT_TEMPLATE.tr.md) yararlanılarak hazırlanmış bir `README.md` ile başlar. Bu dosya projenin amacını, kapsamını, sorumlularını, durumunu, ilgili fikir/tartışma/araştırma/senaryo bağlantılarını ve katkı kayıtlarını açıklar. Yeni proje [proje dizinine](NextProject/README.tr.md) de eklenir. Fikir ve tartışma geçmişi kendi çalışma alanında korunur; proje içinden bağlantı verilir.
+**Her proje için** [projects](projects/README.tr.md) altında ayrı bir klasör açılır. Klasör adı kısa, benzersiz, küçük harfli ve `kebab-case` biçiminde olur (örnek: `projects/citizen-feedback/`). Proje klasörü, [proje şablonundan](projects/PROJECT_TEMPLATE.tr.md) yararlanılarak hazırlanmış bir `README.md` ile başlar. Bu dosya projenin amacını, kapsamını, sorumlularını, durumunu, ilgili fikir/tartışma/araştırma/senaryo bağlantılarını ve katkı kayıtlarını açıklar. Yeni proje [proje dizinine](projects/README.tr.md) de eklenir. Fikir ve tartışma geçmişi kendi çalışma alanında korunur; proje içinden bağlantı verilir.
 
-**Makale standardı:** Her bilimsel makale `article/<makale-adi>/` altında ayrı klasörde, açıklayıcı README, makale taslağı, kaynaklar, gerçek katkı sahipleri ve ilgili konu/tartışma bağlantılarıyla geliştirilir. Her makale [makale dizinine](NextArticle/README.tr.md) eklenir ve bulguları ilgili konu README'sine geri bağlanır. Öncelikle konu klasörlerinde çalışılır; daha geniş GitHub Discussions tartışması ancak konu olgunlaşınca açılabilir.
+**Makale standardı:** Her bilimsel makale `article/<makale-adi>/` altında ayrı klasörde, açıklayıcı README, makale taslağı, kaynaklar, gerçek katkı sahipleri ve ilgili konu/tartışma bağlantılarıyla geliştirilir. Her makale [makale dizinine](article/README.tr.md) eklenir ve bulguları ilgili konu README'sine geri bağlanır. Öncelikle konu klasörlerinde çalışılır; daha geniş GitHub Discussions tartışması ancak konu olgunlaşınca açılabilir.
 
 Klasör oluşturma, README yazma ve dizin güncelleme işlemleri şimdilik GitHub üzerinde elle yapılır; otomatik eşitleme henüz yoktur.
 

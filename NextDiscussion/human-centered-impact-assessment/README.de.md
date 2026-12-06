@@ -60,9 +60,9 @@ Die [Vorlage für menschenzentrierte Wirkungsbewertung](ASSESSMENT_TEMPLATE.de.m
 ## Verbindungen
 
 - [Partizipative Governance](../participatory-governance/README.de.md) — Beteiligung über NextVoice und NextVote sowie institutionelle Entscheidungen.
-- [Gemeinsamer Forschungsartikel von Murat und İbrahim](../../NextArticle/participatory-governance-to-institutional-transformation/README.de.md) — wissenschaftliche Modellierung; Wirkungsprüfung ist eine erforderliche Dimension, noch kein belegtes Ergebnis.
+- [Gemeinsamer Forschungsartikel von Murat und İbrahim](../../article/participatory-governance-to-institutional-transformation/README.de.md) — wissenschaftliche Modellierung; Wirkungsprüfung ist eine erforderliche Dimension, noch kein belegtes Ergebnis.
 - [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.de.md) — zukünftige Projektumsetzung und Wirkungskontrolle.
-- [Ideen](../../NextIdeas/README.de.md), [Artikel](../../NextArticle/README.de.md), [Projekte](../../NextProject/README.de.md) — Forschungsergebnisse aus der Diskussion.
+- [Ideen](../../ideas/README.de.md), [Artikel](../../article/README.de.md), [Projekte](../../projects/README.de.md) — Forschungsergebnisse aus der Diskussion.
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — optionales Gedankenexperiment, kein empirischer Beleg.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) — Anerkennung tatsächlich erbrachter Beiträge.
 

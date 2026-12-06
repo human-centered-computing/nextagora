@@ -60,9 +60,9 @@ Use the [human-centered impact assessment template](ASSESSMENT_TEMPLATE.md) to d
 ## Connections and research outputs
 
 - [Participatory Governance](../participatory-governance/README.md) — how people participate through feedback and voting, and how their views are reflected in decisions.
-- [Joint Murat–İbrahim research article](../../NextArticle/participatory-governance-to-institutional-transformation/README.md) — planned scientific model; include impact validation as an essential evaluation dimension, not a proven finding.
+- [Joint Murat–İbrahim research article](../../article/participatory-governance-to-institutional-transformation/README.md) — planned scientific model; include impact validation as an essential evaluation dimension, not a proven finding.
 - [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.md) — proposed lifecycle for implementing authorized transformation projects and reporting results.
-- [NextAgora ideas](../../NextIdeas/README.md), [article](../../NextArticle/README.md), and [projects](../../NextProject/README.md) — the usual discussion → idea → article and/or project progression.
+- [NextAgora ideas](../../ideas/README.md), [article](../../article/README.md), and [projects](../../projects/README.md) — the usual discussion → idea → article and/or project progression.
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — optional narrative thought experiments; link specific stories here only when selected and never treat fiction as outcome evidence.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) — evidence-based attribution of human work in assessments.
 

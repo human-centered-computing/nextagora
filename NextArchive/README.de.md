@@ -9,5 +9,3 @@ Originalpfad, Revision, Datum, Grund und prüfende Person dokumentieren. Eine wi
 Endgültiges Löschen erfordert eine gesonderte Freigabe und die Prüfung von Aufbewahrung, Datenschutz, Verweisen und Wiederherstellung. Das Entfernen aus dem aktuellen Git-Stand löscht die Historie nicht.
 
 [NextAgora](../README.de.md)
-
-[Historische Arbeitsbereiche](legacy/README.de.md)

@@ -50,14 +50,14 @@ The names indicate an **intended joint article**, not confirmed submission-ready
 2. **Conceptual / design-science modeling:** Define roles, decision rights, information flows and data records for NextVoice, NextVote, NextTask and NextProject; document alternative designs and assumptions.
 3. **Legal and ethical assessment:** Examine institutional authority, consultation versus binding votes, equality, accessibility, personal data protection, security, explainability, human oversight and avenues for appeal.
 4. **Evaluation design:** Define representative use cases and a possible authorized pilot, comparison criteria and human-outcome measures; **no pilot results or empirical validation are claimed**.
-5. **Revision:** Use evidence and critical feedback from the [originating discussion](../../NextDiscussion/participatory-governance/README.md), retaining disagreements and limitations.
+5. **Revision:** Use evidence and critical feedback from the [originating discussion](../../discussions/participatory-governance/README.md), retaining disagreements and limitations.
 
 ## Files and records
 
 - [manuscript.md](manuscript.md) — English working outline and preliminary manuscript structure. Not a completed paper.
-- [Source discussion / Participatory Governance](../../NextDiscussion/participatory-governance/README.md) — research questions, debate, rationale, and links to possible HCU narratives.
+- [Source discussion / Participatory Governance](../../discussions/participatory-governance/README.md) — research questions, debate, rationale, and links to possible HCU narratives.
 - [NextAgora article index](../README.md) — canonical listing of manuscripts.
-- [NextAgora ideas](../../NextIdeas/README.md) — an explicit idea proposal and stable identifier may be registered as the conceptual model matures.
+- [NextAgora ideas](../../ideas/README.md) — an explicit idea proposal and stable identifier may be registered as the conceptual model matures.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) — evidence-based contributor recognition and authorship distinction.
 
 ## Refined individual / collective evidence and human–AI learning model
@@ -72,7 +72,7 @@ Public findings remain behind the [privacy-preserving release safeguards](https:
 
 ## Human-centered outcome validation
 
-**Human-centered impact assessment is a required research dimension:** Distinguish system activity (feedback answered, votes collected, tasks closed or projects launched) from actual human outcomes. Use the separate [Human-Centered Impact Assessment discussion](../../NextDiscussion/human-centered-impact-assessment/README.md) and its [case template](../../NextDiscussion/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) to define baseline conditions, rights safeguards, affected people's perspectives, comparative evidence, potential harms and corrective decisions. This is a proposed evaluation protocol; **no real outcomes have yet been verified**.
+**Human-centered impact assessment is a required research dimension:** Distinguish system activity (feedback answered, votes collected, tasks closed or projects launched) from actual human outcomes. Use the separate [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md) and its [case template](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) to define baseline conditions, rights safeguards, affected people's perspectives, comparative evidence, potential harms and corrective decisions. This is a proposed evaluation protocol; **no real outcomes have yet been verified**.
 
 **Proposed evaluation module:** [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) is documented as the NextLife application for evidence-based verification of human outcomes. In this paper, it remains an architectural proposal, not a deployed or validated system.
 
@@ -82,4 +82,4 @@ Agree on the final title, one primary research question, research type (conceptu
 
 **Documentation standard:** Each new subfolder must contain a descriptive README and be linked here. Do not publish confidential feedback, identifiable personal data or ballots without appropriate authorization. Record material AI assistance according to the target journal's policies.
 
-[Back to article index](../README.md) · [Back to topic discussion](../../NextDiscussion/participatory-governance/README.md)
+[Back to article index](../README.md) · [Back to topic discussion](../../discussions/participatory-governance/README.md)

@@ -60,9 +60,9 @@ Her değerlendirmeyi aynı temel sorularla incelemek için [İnsan Merkezli Etki
 ## Diğer konular ve makalemizle ilişkisi
 
 - [Katılımcı Yönetişim](../participatory-governance/README.tr.md) — NextVoice ve NextVote aracılığıyla karar süreçlerine katılım ve geri bildirimden eyleme geçiş.
-- [Murat ve İbrahim'in ortak makalesi](../../NextArticle/participatory-governance-to-institutional-transformation/README.tr.md) — sonuçların **insana etkisinin doğrulanması**, bilimsel modelin temel değerlendirme boyutu olacaktır; henüz doğrulanmış bulgu yoktur.
+- [Murat ve İbrahim'in ortak makalesi](../../article/participatory-governance-to-institutional-transformation/README.tr.md) — sonuçların **insana etkisinin doğrulanması**, bilimsel modelin temel değerlendirme boyutu olacaktır; henüz doğrulanmış bulgu yoktur.
 - [NextProject](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextProject/README.tr.md) — uygulama projelerinin kalıcı sonuçlarının planlanması ve değerlendirilmesi.
-- [NextAgora fikirler](../../NextIdeas/README.tr.md), [makale](../../NextArticle/README.tr.md) ve [projeler](../../NextProject/README.tr.md) — tartışmanın olgunlaşmasıyla izlenecek bilimsel/uygulamalı süreç.
+- [NextAgora fikirler](../../ideas/README.tr.md), [makale](../../article/README.tr.md) ve [projeler](../../projects/README.tr.md) — tartışmanın olgunlaşmasıyla izlenecek bilimsel/uygulamalı süreç.
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — yalnızca düşünce deneyi. İlgili hikâye seçilirse kimliğiyle buraya eklenir; kurgu etki kanıtı değildir.
 - [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.tr.md) — değerlendirmeye gerçek emek verenlerin kanıta dayalı katkı kayıtları.
 

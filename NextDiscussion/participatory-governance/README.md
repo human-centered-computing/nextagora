@@ -55,9 +55,9 @@ The focused [Transparency–Confidentiality Paradox discussion](transparency-con
 ## Suggested research and design progression
 
 1. **Discuss here:** Record the question, stakeholder groups, alternatives, evidence, counterarguments, legal limitations and outstanding decisions. Keep this README as the maintained topic index, and add a separate descriptively named Markdown note only for a substantial discussion.
-2. **Distill an idea:** Once an approach is sufficiently clear, register it in [NextAgora/ideas](../../NextIdeas/README.md), linking back to this topic.
+2. **Distill an idea:** Once an approach is sufficiently clear, register it in [NextAgora/ideas](../../ideas/README.md), linking back to this topic.
 3. **Explore scenarios:** If useful, reference **specific** [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) story URLs here. Narrative scenarios can reveal risks but do not constitute empirical validation. No specific HCU story has been linked to this topic yet.
-4. **Develop outputs:** Place scientific manuscripts in [NextAgora/article](../../NextArticle/README.md) and research-origin project proposals in [NextAgora/projects](../../NextProject/README.md). Operational transformation projects belong to NextProject after the necessary authorization.
+4. **Develop outputs:** Place scientific manuscripts in [NextAgora/article](../../article/README.md) and research-origin project proposals in [NextAgora/projects](../../projects/README.md). Operational transformation projects belong to NextProject after the necessary authorization.
 5. **Review and return:** Track actual participation, decisions and results; preserve dissent and revise the original proposal when evidence changes. Broader GitHub Discussions may be opened after the topic matures; none has been opened for this topic.
 
 ## Planned joint scientific article
@@ -68,7 +68,7 @@ The focused [Transparency–Confidentiality Paradox discussion](transparency-con
 
 **Research focus:** Study how NextVoice-style participation through feedback and NextVote-style participation through consultation or voting could be connected with a transparent three-impact feedback model (reasoned response, institutional task, and structural transformation project). Examine participation rights, institutional decision authority, data protection, explainability, contestability, human oversight, accountability and measurable human benefit. Distinguish proposals from empirical evidence and non-binding consultation from legally binding voting.
 
-**Article workspace created:** [Joint article README](../../NextArticle/participatory-governance-to-institutional-transformation/README.md) · [Initial manuscript outline](../../NextArticle/participatory-governance-to-institutional-transformation/manuscript.md). The folder and early outline now exist; the research question, literature, method, evidence, authorship decisions and submission remain under joint development. Discussion and critical feedback continue here.
+**Article workspace created:** [Joint article README](../../article/participatory-governance-to-institutional-transformation/README.md) · [Initial manuscript outline](../../article/participatory-governance-to-institutional-transformation/manuscript.md). The folder and early outline now exist; the research question, literature, method, evidence, authorship decisions and submission remain under joint development. Discussion and critical feedback continue here.
 
 ## Verifying whether participation benefited people
 

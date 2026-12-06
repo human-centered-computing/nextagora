@@ -65,11 +65,11 @@ Conservar ID de idea/pregunta, referencias al debate y retroalimentación sin ex
 
 ## Ciclo de aprendizaje
 
-1. **Debatir:** comenzar con una necesidad o pregunta humana en [discusiones](NextDiscussion/README.md), registrando argumentos, objeciones, evidencia, incertidumbre y contribuciones.
-2. **Concretar una idea:** documentar el problema, enfoque, supuestos y cuestiones pendientes en [ideas](NextIdeas/README.md), enlazando el debate original.
+1. **Debatir:** comenzar con una necesidad o pregunta humana en [discusiones](discussions/README.md), registrando argumentos, objeciones, evidencia, incertidumbre y contribuciones.
+2. **Concretar una idea:** documentar el problema, enfoque, supuestos y cuestiones pendientes en [ideas](ideas/README.md), enlazando el debate original.
 3. **Imaginar:** cuando sea útil, explorar una historia o escenario HCU como experimento mental.
 4. **Reflexionar y revisar:** devolver las referencias a historias, supuestos e ideas al debate de origen.
-5. **Desarrollar resultados:** preparar manuscritos en [article](NextArticle/README.md) o proyectos técnicos u organizativos en [projects](NextProject/README.md), enlazando la idea y el debate.
+5. **Desarrollar resultados:** preparar manuscritos en [article](article/README.md) o proyectos técnicos u organizativos en [projects](projects/README.md), enlazando la idea y el debate.
 6. **Revisar hallazgos:** perfeccionar propuestas con evidencia, crítica y evaluación real; utilizar GitHub Discussions solo cuando el tema esté maduro y se haya revisado el acceso.
 
 Cuando una propuesta esté suficientemente definida, trasladar a [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) la conclusión delimitada, sus razones, estado y enlaces. Mantener visibles el desacuerdo y los puntos pendientes. Un plan documentado no autoriza su ejecución.
@@ -78,21 +78,21 @@ Cuando una propuesta esté suficientemente definida, trasladar a [NextRoadmap](h
 
 ## Mapa del espacio de trabajo
 
-- [Ideas](NextIdeas/README.md) — propuestas e hipótesis.
-- [Discusiones](NextDiscussion/README.md) — diálogo razonado, evidencia e historial de decisiones.
-- [Esfuerzo y contribución](NextDiscussion/effort-and-contribution/README.md) — visibilidad, verificación, aprobación, integridad y gobernanza.
-- [Gobernanza participativa](NextDiscussion/participatory-governance/README.md) — participación mediante NextVoice y NextVote y vías responsables de respuesta.
-- [Evaluación del impacto humano](NextDiscussion/human-centered-impact-assessment/README.md) — beneficios, derechos, daños y medidas correctivas, no meros recuentos de actividades.
-- [Artículos](NextArticle/README.md) — espacio canónico de manuscritos.
-- [Proyectos](NextProject/README.md) — propuestas, prototipos, planes y evaluación.
+- [Ideas](ideas/README.md) — propuestas e hipótesis.
+- [Discusiones](discussions/README.md) — diálogo razonado, evidencia e historial de decisiones.
+- [Esfuerzo y contribución](discussions/effort-and-contribution/README.md) — visibilidad, verificación, aprobación, integridad y gobernanza.
+- [Gobernanza participativa](discussions/participatory-governance/README.md) — participación mediante NextVoice y NextVote y vías responsables de respuesta.
+- [Evaluación del impacto humano](discussions/human-centered-impact-assessment/README.md) — beneficios, derechos, daños y medidas correctivas, no meros recuentos de actividades.
+- [Artículos](article/README.md) — espacio canónico de manuscritos.
+- [Proyectos](projects/README.md) — propuestas, prototipos, planes y evaluación.
 
 ## Norma de documentación de carpetas y proyectos
 
 Cada carpeta nueva debe tener un README.md que describa finalidad, contenido, uso y responsables; enlazarla desde el README de su carpeta superior. El inglés es canónico; incluir README.de.md, README.tr.md y README.ar.md. No dejar carpetas vacías o sin documentar.
 
-Cada proyecto tiene su propia carpeta `projects/<nombre-kebab-case>/` y un README basado en la [plantilla](NextArchive/legacy/projects/PROJECT_TEMPLATE.md) con objetivo, alcance, participantes, estado, referencias y contribuciones. Registrarlo en el [índice](NextProject/README.md). Enlazar los registros originales en lugar de duplicar sus historiales.
+Cada proyecto tiene su propia carpeta `projects/<nombre-kebab-case>/` y un README basado en la [plantilla](projects/PROJECT_TEMPLATE.md) con objetivo, alcance, participantes, estado, referencias y contribuciones. Registrarlo en el [índice](projects/README.md). Enlazar los registros originales en lugar de duplicar sus historiales.
 
-Cada manuscrito científico tiene una carpeta `article/<nombre>/` con README, manuscrito, referencias, autores y colaboradores identificados, y enlaces a los debates de origen. Registrarlo en el [índice de artículos](NextArticle/README.md), devolviendo los hallazgos al tema. La creación de carpetas y la actualización de documentación son operaciones manuales de GitHub.
+Cada manuscrito científico tiene una carpeta `article/<nombre>/` con README, manuscrito, referencias, autores y colaboradores identificados, y enlaces a los debates de origen. Registrarlo en el [índice de artículos](article/README.md), devolviendo los hallazgos al tema. La creación de carpetas y la actualización de documentación son operaciones manuales de GitHub.
 
 ## Reglas de trabajo
 

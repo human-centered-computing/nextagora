@@ -60,7 +60,7 @@ All three outcomes are assessed for each feedback, but **they need not all resul
 
 ### 4.5 NextResult — Human-centered outcomes and evidence verification (proposed)
 
-The proposed [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) component combines **lawfully collected NextVoice individual measurements**, **NextVote collective survey/decision records** (never identifiable secret ballot choices), and independently verifiable NextTask/NextProject evidence to evaluate whether actions **actually improved human outcomes** rather than merely meeting administrative milestones. It would link baseline evidence, affected people's experiences, rights/accessibility checks, unintended harms, human reviewer decisions, corrective measures and reassessment to their originating feedback, vote, task or project. NextResult **does not create a fourth mandatory feedback action**: it is a cross-cutting verification layer over the three assessed impact tracks. This module is currently a documentation proposal, and no empirical validation or production integration is claimed. Evaluation definitions and objections are developed in the [Human-Centered Impact Assessment discussion](../../NextDiscussion/human-centered-impact-assessment/README.md).
+The proposed [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) component combines **lawfully collected NextVoice individual measurements**, **NextVote collective survey/decision records** (never identifiable secret ballot choices), and independently verifiable NextTask/NextProject evidence to evaluate whether actions **actually improved human outcomes** rather than merely meeting administrative milestones. It would link baseline evidence, affected people's experiences, rights/accessibility checks, unintended harms, human reviewer decisions, corrective measures and reassessment to their originating feedback, vote, task or project. NextResult **does not create a fourth mandatory feedback action**: it is a cross-cutting verification layer over the three assessed impact tracks. This module is currently a documentation proposal, and no empirical validation or production integration is claimed. Evaluation definitions and objections are developed in the [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md).
 
 ### 4.6 Protected evidence versus public NextResult reports (proposed)
 
@@ -90,7 +90,7 @@ Report limitations, selection effects and alternative explanations. Do not equat
 
 ### 6.1 Human-centered impact validation and rights safeguards (proposed)
 
-For each study case, apply the [Human-Centered Impact Assessment framework](../../NextDiscussion/human-centered-impact-assessment/README.md) and the [case assessment template](../../NextDiscussion/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md): establish a baseline, define human outcomes and safeguards, seek the views of affected people, triangulate administrative and qualitative evidence, identify unintended harms and alternative explanations, and specify review or corrective action. Evaluate rights violations separately rather than hiding them in a composite score. **No evaluations have been executed or outcomes observed at this stage.**
+For each study case, apply the [Human-Centered Impact Assessment framework](../../discussions/human-centered-impact-assessment/README.md) and the [case assessment template](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md): establish a baseline, define human outcomes and safeguards, seek the views of affected people, triangulate administrative and qualitative evidence, identify unintended harms and alternative explanations, and specify review or corrective action. Evaluate rights violations separately rather than hiding them in a composite score. **No evaluations have been executed or outcomes observed at this stage.**
 
 ### 6.2 Proposed multi-dimensional evidence and publication evaluation
 
@@ -123,7 +123,7 @@ For the NextLife architecture, **NextVoice** must protect contributors and third
 
 The paradox is intentionally **not resolved** by a universal transparency score or a fixed hierarchy among rights. Further questions include: Who carries the burden of justifying secrecy? Who reviews an ethics board when it is conflicted? How is an accused person's procedural fairness preserved alongside source protection? Can independent verification of restricted evidence be sufficient to support public NextResult claims? When does privacy language become a pretext for institutional concealment? These questions must be studied within a defined jurisdiction using applicable law, case-based ethical review, design alternatives, and—only with authorization—empirical testing.
 
-The originating NextAgora [English discussion with an annotated 11-source reading list](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md) and [Turkish discussion and links](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.tr.md) preserve the dilemma, dissent, hypothetical case, legal sources and unresolved issues. The underlying framework remains conceptual: no observed outcomes, permissions, or implementation are claimed.
+The originating NextAgora [English discussion with an annotated 11-source reading list](../../discussions/participatory-governance/transparency-confidentiality-paradox.md) and [Turkish discussion and links](../../discussions/participatory-governance/transparency-confidentiality-paradox.tr.md) preserve the dilemma, dissent, hypothetical case, legal sources and unresolved issues. The underlying framework remains conceptual: no observed outcomes, permissions, or implementation are claimed.
 
 **Other discussion topics pending review or evidence:** transferability, costs and institutional capacity, performative participation, AI-induced bias, exclusion, resistance to change, and the visibility of minority dissent.
 
@@ -146,7 +146,7 @@ The originating NextAgora [English discussion with an annotated 11-source readin
 9. NIST. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0).* [Official report](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10).
 10. Council of Europe. (2024). *Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS 225).* [Treaty overview](https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence).
 
-See the [annotated discussion bibliography](../../NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md#reading-list-and-verified-links) for reading purposes and limitations.
+See the [annotated discussion bibliography](../../discussions/participatory-governance/transparency-confidentiality-paradox.md#reading-list-and-verified-links) for reading purposes and limitations.
 
 ## Author Contributions, Ethics and AI Assistance
 
@@ -154,4 +154,4 @@ To be jointly completed by Murat and İbrahim. Record actual research and writin
 
 ---
 
-[Manuscript workspace](README.md) · [Originating discussion](../../NextDiscussion/participatory-governance/README.md)
+[Manuscript workspace](README.md) · [Originating discussion](../../discussions/participatory-governance/README.md)

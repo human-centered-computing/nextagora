@@ -65,11 +65,11 @@ ID-ya pirs/ramanê, girêdanên nîqaş û agahiyên vegerandî bê eşkerekirin
 
 ## Çerxa fêrbûnê
 
-1. **Nîqaş:** li [discussions](NextDiscussion/README.md) ji pêdivî an pirseke mirovî dest pê bikin; arguman, rexne, delîl, nediyarî û beşdariyan tomar bikin.
-2. **Ramanê zelal bikin:** li [ideas](NextIdeas/README.md) pirsgirêk, rêbaza pêşniyarkirî, hîpotez û pirsên vekirî tomar bikin û bi nîqaşa çavkaniyê ve girêdin.
+1. **Nîqaş:** li [discussions](discussions/README.md) ji pêdivî an pirseke mirovî dest pê bikin; arguman, rexne, delîl, nediyarî û beşdariyan tomar bikin.
+2. **Ramanê zelal bikin:** li [ideas](ideas/README.md) pirsgirêk, rêbaza pêşniyarkirî, hîpotez û pirsên vekirî tomar bikin û bi nîqaşa çavkaniyê ve girêdin.
 3. **Xeyal û keşif:** ger guncaw be, çîrok an senaryoyeke HCU wek ceribandina ramanê bi kar bînin.
 4. **Bifikirin û pêş bixin:** girêdanên çîrokan, hîpotez û têgihiştinan vegerînin README ya mijara bingehîn an noteke nîqaşê.
-5. **Berhem çêkin:** gotarên zanistî li [article](NextArticle/README.md) û projeyên teknîkî an sazûmanî li [projects](NextProject/README.md) pêş bixin; girêdanên çavkaniyê biparêzin.
+5. **Berhem çêkin:** gotarên zanistî li [article](article/README.md) û projeyên teknîkî an sazûmanî li [projects](projects/README.md) pêş bixin; girêdanên çavkaniyê biparêzin.
 6. **Encaman ji nû ve binirxînin:** bi delîl, rexne û nirxandina rastîn pêşniyaran sererast bikin. Piştî amadekirina mijarê û kontrola gihîştinê, GitHub Discussions dikare bê bikaranîn.
 
 Gava pêşniyar têra xwe zelal be, encam, sedem, rewş û girêdana nîqaşê li analîza [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) tomar bikin. Pirsên vekirî û nêrînên dijber li NextAgora bimînin. Belgeya planê destûra pêkanînê nade.
@@ -78,21 +78,21 @@ Gava pêşniyar têra xwe zelal be, encam, sedem, rewş û girêdana nîqaşê l
 
 ## Nexşeya cihê xebatê
 
-- [Raman](NextIdeas/README.md) — pêşniyar û hîpotezên pêş dikevin.
-- [Nîqaş](NextDiscussion/README.md) — nîqaşa bi sedem, delîl û dîroka biryaran.
-- [Hewl û beşdarî](NextDiscussion/effort-and-contribution/README.md) — xuyabûn, piştrastkirin, pejirandin, yekparebûna tomaran û rêveberî.
-- [Rêveberiya beşdarî](NextDiscussion/participatory-governance/README.md) — beşdarî bi NextVoice û NextVote û rêyên bersivdana bi berpirsiyarî.
-- [Nirxandina bandora mirov-navendî](NextDiscussion/human-centered-impact-assessment/README.md) — sûd, maf, zirar û sererastkirin; ne tenê hejmartina çalakiyan.
-- [Gotar](NextArticle/README.md) — nivîsandin û nirxandina gotarên zanistî.
-- [Proje](NextProject/README.md) — pêşniyar, prototîp, plan û nirxandin.
+- [Raman](ideas/README.md) — pêşniyar û hîpotezên pêş dikevin.
+- [Nîqaş](discussions/README.md) — nîqaşa bi sedem, delîl û dîroka biryaran.
+- [Hewl û beşdarî](discussions/effort-and-contribution/README.md) — xuyabûn, piştrastkirin, pejirandin, yekparebûna tomaran û rêveberî.
+- [Rêveberiya beşdarî](discussions/participatory-governance/README.md) — beşdarî bi NextVoice û NextVote û rêyên bersivdana bi berpirsiyarî.
+- [Nirxandina bandora mirov-navendî](discussions/human-centered-impact-assessment/README.md) — sûd, maf, zirar û sererastkirin; ne tenê hejmartina çalakiyan.
+- [Gotar](article/README.md) — nivîsandin û nirxandina gotarên zanistî.
+- [Proje](projects/README.md) — pêşniyar, prototîp, plan û nirxandin.
 
 ## Standardê belgekirina peldank û projeyan
 
 Her peldanka nû divê README.md hebe ku armanc, naverok, bikaranîn û berpirsiyaran rave dike. Ji README ya peldanka jorîn ve girêdin. Îngilîzî bingehîn e; README.de.md, README.tr.md û README.ar.md lê zêde bikin. Peldankên vala an bê belge nehêlin.
 
-Ji bo her projeyê peldankeke cuda di `projects/<kebab-case-name>/` de ava bikin. Li gorî [şablona projeyê](NextArchive/legacy/projects/PROJECT_TEMPLATE.md) armanc, sînor, beşdar, rewş, girêdanên raman, nîqaş, lêkolîn, senaryo û dîroka beşdariyê tomar bikin. Li [lîsteya projeyan](NextProject/README.md) qeyd bikin. Dîrokan dubare nekin; bi tomarên bingehîn ve girêdin.
+Ji bo her projeyê peldankeke cuda di `projects/<kebab-case-name>/` de ava bikin. Li gorî [şablona projeyê](projects/PROJECT_TEMPLATE.md) armanc, sînor, beşdar, rewş, girêdanên raman, nîqaş, lêkolîn, senaryo û dîroka beşdariyê tomar bikin. Li [lîsteya projeyan](projects/README.md) qeyd bikin. Dîrokan dubare nekin; bi tomarên bingehîn ve girêdin.
 
-Her gotara zanistî li `article/<article-slug>/` peldankeke cuda hebe: README, pêşnivîs, çavkanî, navê beşdaran û girêdanên nîqaşa bingehîn. Li [lîsteya gotaran](NextArticle/README.md) qeyd bikin; encaman vegerînin mijara bingehîn. Peldank, README û lîste niha bi destan li GitHub tên rêvebirin.
+Her gotara zanistî li `article/<article-slug>/` peldankeke cuda hebe: README, pêşnivîs, çavkanî, navê beşdaran û girêdanên nîqaşa bingehîn. Li [lîsteya gotaran](article/README.md) qeyd bikin; encaman vegerînin mijara bingehîn. Peldank, README û lîste niha bi destan li GitHub tên rêvebirin.
 
 ## Rêgezên xebatê
 

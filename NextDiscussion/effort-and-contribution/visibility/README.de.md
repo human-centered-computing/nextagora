@@ -16,7 +16,7 @@ Arbeit und Beiträge unter Wahrung von Datenschutz sichtbar und nachvollziehbar 
 
 ## Arbeitsweise
 
-Hier Fragen, Quellen, Vorschläge, Einwände und offene Entscheidungen dokumentieren. Diese README bleibt die stabile Übersicht; für umfangreiche Fragen kann eine eigene beschreibend benannte Markdown-Datei mit Datum, Quellen und Beiträgen angelegt werden. Eine Verifizierung bewirkt nicht automatisch Anerkennung oder Rechtsansprüche. Reife Ideen nach [ideas](../../../NextIdeas/README.de.md), Manuskripte nach [article](../../../NextArticle/README.de.md) und Projekte nach [projects](../../../NextProject/README.de.md) verlinken. GitHub Discussions wird gegebenenfalls erst später genutzt.
+Hier Fragen, Quellen, Vorschläge, Einwände und offene Entscheidungen dokumentieren. Diese README bleibt die stabile Übersicht; für umfangreiche Fragen kann eine eigene beschreibend benannte Markdown-Datei mit Datum, Quellen und Beiträgen angelegt werden. Eine Verifizierung bewirkt nicht automatisch Anerkennung oder Rechtsansprüche. Reife Ideen nach [ideas](../../../ideas/README.de.md), Manuskripte nach [article](../../../article/README.de.md) und Projekte nach [projects](../../../projects/README.de.md) verlinken. GitHub Discussions wird gegebenenfalls erst später genutzt.
 
 ## Verantwortung und Verweise
 

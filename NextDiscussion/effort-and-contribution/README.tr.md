@@ -74,13 +74,13 @@ Bu konuyla ilişkili hikâyeler, emek ve katkının görünürlüğünü, anlam�
 
 **Dil ve kaynak notu:** `WRK-0001`–`WRK-0030` ile `HUM-0009` dahil bağlantılı tüm hikâyelerin Almanca metinleri Human-Centered Universe deposuna eklendi. Bunlar **makine çevirisi taslağıdır (`machine_draft`) ve henüz insan tarafından incelenmemiştir**. WRK hikâyelerinin Türkçesi özgün kaynaktır; İngilizce ve Almanca sürümlerin editoryal denetimi ayrıca gereklidir.
 
-**Tartışma yöntemi:** Hikâye, kimliği ve bağlantısıyla kaydedilir. Ortaya çıkardığı sorular ve itirazlar ilgili [alt konu](#alt-konular) altında tartışılır; README önemli sonuçların kısa özetini taşır. Hikâye kurgusu ampirik kanıt sayılmaz; olgunlaşan öneriler [fikir](../../NextIdeas/README.tr.md), [makale](../../NextArticle/README.tr.md) ve/veya [proje](../../NextProject/README.tr.md) alanına bağlanır.
+**Tartışma yöntemi:** Hikâye, kimliği ve bağlantısıyla kaydedilir. Ortaya çıkardığı sorular ve itirazlar ilgili [alt konu](#alt-konular) altında tartışılır; README önemli sonuçların kısa özetini taşır. Hikâye kurgusu ampirik kanıt sayılmaz; olgunlaşan öneriler [fikir](../../ideas/README.tr.md), [makale](../../article/README.tr.md) ve/veya [proje](../../projects/README.tr.md) alanına bağlanır.
 
 ## Kararlaştırılan çalışma akışı
 
 1. **Tartışma:** Soruları, önerileri, karşı görüşleri ve kanıtları ilgili alt konu altında ele alacağız. README kapsamı, soruları ve bulguları özetleyecek; kapsamlı tartışmalar gerektiğinde ayrıca açıklayıcı İngilizce adlandırılmış Markdown dosyalarında tutulacak. Her konuşmaya ayrı dosya açılmayacak.
-2. **Fikir:** Tartışma olgunlaştığında sorunu, çözüm önerisini ve dayanakları [NextAgora/ideas](../../NextIdeas/README.tr.md) altında belirgin bir fikre dönüştüreceğiz. İki alan karşılıklı bağlantılı kalacak; itirazlar silinmeyecek.
-3. **Çıktı:** Bilimsel makaleler ortak [NextAgora/article](../../NextArticle/README.tr.md), uygulama projeleri [NextAgora/projects](../../NextProject/README.tr.md) altında geliştirilecek. Bir fikirden makale, proje veya her ikisi çıkabilir.
+2. **Fikir:** Tartışma olgunlaştığında sorunu, çözüm önerisini ve dayanakları [NextAgora/ideas](../../ideas/README.tr.md) altında belirgin bir fikre dönüştüreceğiz. İki alan karşılıklı bağlantılı kalacak; itirazlar silinmeyecek.
+3. **Çıktı:** Bilimsel makaleler ortak [NextAgora/article](../../article/README.tr.md), uygulama projeleri [NextAgora/projects](../../projects/README.tr.md) altında geliştirilecek. Bir fikirden makale, proje veya her ikisi çıkabilir.
 4. **Geniş katılım:** İlk değerlendirme tamamlandığında gerektiğinde GitHub Discussions açılabilecek; konu README'sine bağlantı eklenecek. **Şimdilik GitHub Discussions etkinleştirilmedi veya bir tartışma açılmadı.**
 
 ## Belgelendirme standardı
