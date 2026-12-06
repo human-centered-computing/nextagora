@@ -1,8 +1,8 @@
 # İnsan Katkısının Ölçülmesi
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-**Durum:** Tartışma açık. Bir puanlama kuralı kabul edilmiş değil. İngilizce ana metindir; Türkçe ve Almanca çevirileri de sunulur.
+**Durum:** Tartışma açık. Bir puanlama kuralı kabul edilmiş değil. İngilizce ana metindir; Türkçe, Almanca ve Arapça çevirileri de sunulur.
 
 ## Ana soru
 

@@ -1,8 +1,8 @@
 # Measuring Human Contribution
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-**Status:** open discussion. No scoring policy has been adopted. English is the canonical text; Turkish and German are companion translations.
+**Status:** open discussion. No scoring policy has been adopted. English is the canonical text; Turkish, German and Arabic are companion translations.
 
 ## Core question
 

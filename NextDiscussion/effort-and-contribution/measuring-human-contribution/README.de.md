@@ -1,8 +1,8 @@
 # Menschliche Beiträge messen
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-**Status:** offene Diskussion. Es wurde kein Bewertungssystem beschlossen. Englisch ist die maßgebliche Fassung; Türkisch und Deutsch sind begleitende Übersetzungen.
+**Status:** offene Diskussion. Es wurde kein Bewertungssystem beschlossen. Englisch ist die maßgebliche Fassung; Türkisch, Deutsch und Arabisch sind begleitende Übersetzungen.
 
 ## Leitfrage
 
