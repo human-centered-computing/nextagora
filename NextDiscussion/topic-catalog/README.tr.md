@@ -2,6 +2,8 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
+**[Hikâye bağlantıları kataloğu](../story-links/README.tr.md)**
+
 Her konu bir kez listelenir; dosyalar ve çeviriler ayrı konu değildir. Koordinatörlük, başkanlık, bakanlık ve kurum yönergesi taslağı Kurumsal Yönetişim’in alt konuları olarak kalır. Next Archive kaynaktır, yedinci aktif çalışma alanı değildir.
 
 | # | Next Agora Konu Listesi | Tartışma |

@@ -2,6 +2,8 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
+**[Story catalogue](../story-links/README.md)**
+
 One entry per topic, not one per file or translation. Nested materials on institutional design (coordination office, presidency, ministry and the draft institutional text) remain subtopics of Institutional Governance. NextArchive is a source, not a seventh active topic workspace.
 
 | # | NextAgora Topic Index | Discussion |

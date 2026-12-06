@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**[فهرس روابط القصص](NextDiscussion/story-links/README.ar.md)**
+
 **القائمة الرئيسية:** [Next Discussion](NextDiscussion/README.ar.md) · [Next Research](NextResearch/README.ar.md) · [Next Ideas](NextIdeas/README.ar.md) · [Next Article](NextArticle/README.ar.md) · [Next Roadmap](NextRoadmap/README.ar.md) · [Next Project](NextProject/README.ar.md) · [Next Archive](NextArchive/README.ar.md)
 
 **[استكشف Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**

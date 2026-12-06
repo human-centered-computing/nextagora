@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**[Hikâye bağlantıları kataloğu](NextDiscussion/story-links/README.tr.md)**
+
 **Ana menü:** [Next Discussion](NextDiscussion/README.tr.md) · [Next Research](NextResearch/README.tr.md) · [Next Ideas](NextIdeas/README.tr.md) · [Next Article](NextArticle/README.tr.md) · [Next Roadmap](NextRoadmap/README.tr.md) · [Next Project](NextProject/README.tr.md) · [Next Archive](NextArchive/README.tr.md)
 
 **[Human-Centered Universe'ü keşfet](https://human-centered-computing.github.io/human-centered-universe/)**

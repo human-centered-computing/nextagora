@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**[Geschichtenkatalog](NextDiscussion/story-links/README.de.md)**
+
 **Hauptmenü:** [Next Discussion](NextDiscussion/README.de.md) · [Next Research](NextResearch/README.de.md) · [Next Ideas](NextIdeas/README.de.md) · [Next Article](NextArticle/README.de.md) · [Next Roadmap](NextRoadmap/README.de.md) · [Next Project](NextProject/README.de.md) · [Next Archive](NextArchive/README.de.md)
 
 **[Human-Centered Universe erkunden](https://human-centered-computing.github.io/human-centered-universe/)**

@@ -2,6 +2,8 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
+**[Geschichtenkatalog](../story-links/README.de.md)**
+
 Jedes Thema erscheint einmal, nicht jede Datei oder Übersetzung. Koordinationsstelle, Präsidentschaft, Ministerium und der Richtlinienentwurf bleiben Unterthemen der institutionellen Governance. Das Archiv ist eine Quelle, kein siebter aktiver Arbeitsbereich.
 
 | # | NextAgora-Themenliste | Diskussion |
