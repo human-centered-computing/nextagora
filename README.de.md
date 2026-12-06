@@ -72,11 +72,11 @@ Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerec
 
 ## Der iterative Lernkreislauf
 
-1. **Diskutieren:** Mit einer Frage oder einem menschlichen Bedarf in einem Themenordner unter [discussions](discussions/README.de.md) beginnen und Belege, Gegenargumente sowie offene Fragen erhalten.
+1. **Diskutieren:** Mit einer Frage oder einem menschlichen Bedarf in einem Themenordner unter [discussions](NextDiscussion/README.de.md) beginnen und Belege, Gegenargumente sowie offene Fragen erhalten.
 2. **Idee formulieren:** Ein ausreichend begründeter Vorschlag wird mit Annahmen und offenen Fragen unter [ideas](NextIdeas/README.de.md) dokumentiert und mit der Ursprungsdiskussion verknüpft.
 3. **Gedankenexperimente nutzen:** Bei Bedarf Szenarien im Human-Centered Universe erkunden, ohne Fiktion als empirischen Nachweis zu behandeln.
 4. **Auswerten und verbessern:** Links zu HCU-Geschichten, Annahmen und Erkenntnisse im README des jeweiligen Themas oder einer Diskussionsnotiz dokumentieren und zur Idee zurückführen.
-5. **Ergebnisse entwickeln:** Wissenschaftliche Texte unter [article](article/README.de.md) und/oder Umsetzungsprojekte unter [projects](projects/README.de.md) erstellen, mit Rückverweisen zur Diskussion.
+5. **Ergebnisse entwickeln:** Wissenschaftliche Texte unter [article](NextArticle/README.de.md) und/oder Umsetzungsprojekte unter [projects](NextProject/README.de.md) erstellen, mit Rückverweisen zur Diskussion.
 6. **Erneut prüfen:** Belege, Kritik und Tests berücksichtigen. Bei ausreichender Reife und geklärten Zugangsrechten kann GitHub Discussions für eine breitere Beteiligung genutzt werden.
 
 **Der Prozess ist ein Lernkreislauf und keine einmalige Abfolge.**
@@ -84,20 +84,20 @@ Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerec
 ## Arbeitsbereiche
 
 - [Next Ideas](NextIdeas/README.md)
-- [Diskussionen](discussions/README.md)
-- [Arbeit und Beiträge](discussions/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
-- [Partizipative Governance](discussions/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
-- [Menschenzentrierte Wirkungsbewertung](discussions/human-centered-impact-assessment/README.de.md) — drittes Thema zur tatsächlichen menschlichen Wirkung, zu Rechten, Schäden und erforderlichen Korrekturen.
-- [Artikelentwicklung](article/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
-- [Projekte](projects/README.md)
+- [Diskussionen](NextDiscussion/README.md)
+- [Arbeit und Beiträge](NextDiscussion/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
+- [Partizipative Governance](NextDiscussion/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
+- [Menschenzentrierte Wirkungsbewertung](NextDiscussion/human-centered-impact-assessment/README.de.md) — drittes Thema zur tatsächlichen menschlichen Wirkung, zu Rechten, Schäden und erforderlichen Korrekturen.
+- [Artikelentwicklung](NextArticle/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
+- [Projekte](NextProject/README.md)
 
 ## Standard für Ordner- und Projektdokumentation
 
 **Jeder neue Ordner unter NextAgora** muss eine eigene `README.md` enthalten. Sie beschreibt **Zweck**, Inhalte, Nutzung und Verantwortliche des Ordners. Jeder neue Ordner wird in der README seines übergeordneten Verzeichnisses verlinkt. Englisch ist die maßgebliche Dokumentationssprache; `README.de.md`, `README.tr.md` und `README.ar.md` werden als Übersetzungen ergänzt. Undokumentierte oder leere Ordner werden nicht angelegt.
 
-**Jedes Projekt** erhält einen eigenen Ordner unter [projects](projects/README.de.md) mit einem kurzen, eindeutigen Namen in Kleinbuchstaben und `kebab-case` (z. B. `projects/citizen-feedback/`). Eine `README.md` auf Basis der [Projektvorlage](projects/PROJECT_TEMPLATE.de.md) erläutert Ziel, Umfang, Verantwortliche, Status, verknüpfte Ideen, Diskussionen, Forschung und Szenarien sowie Beiträge. Neue Projekte werden im [Projektverzeichnis](projects/README.de.md) eingetragen. Ideen und Diskussionen bleiben in ihren jeweiligen Arbeitsbereichen und werden verlinkt statt dupliziert.
+**Jedes Projekt** erhält einen eigenen Ordner unter [projects](NextProject/README.de.md) mit einem kurzen, eindeutigen Namen in Kleinbuchstaben und `kebab-case` (z. B. `projects/citizen-feedback/`). Eine `README.md` auf Basis der [Projektvorlage](NextArchive/legacy/projects/PROJECT_TEMPLATE.de.md) erläutert Ziel, Umfang, Verantwortliche, Status, verknüpfte Ideen, Diskussionen, Forschung und Szenarien sowie Beiträge. Neue Projekte werden im [Projektverzeichnis](NextProject/README.de.md) eingetragen. Ideen und Diskussionen bleiben in ihren jeweiligen Arbeitsbereichen und werden verlinkt statt dupliziert.
 
-**Artikelstandard:** Jeder wissenschaftliche Artikel wird im eigenen Verzeichnis `article/<article-slug>/` mit erklärender README, Manuskript, Quellen, nachgewiesenen Beiträgen und Verweisen auf die Diskussionen seines Ursprungsthemas erarbeitet. Jeder Artikel wird im [Artikelverzeichnis](article/README.de.md) aufgeführt und relevante Ergebnisse werden beim Ursprungsthema verlinkt. Zuerst wird im Themenordner gearbeitet; eine breitere GitHub-Discussions-Runde ist erst bei hinreichender Reife vorgesehen.
+**Artikelstandard:** Jeder wissenschaftliche Artikel wird im eigenen Verzeichnis `article/<article-slug>/` mit erklärender README, Manuskript, Quellen, nachgewiesenen Beiträgen und Verweisen auf die Diskussionen seines Ursprungsthemas erarbeitet. Jeder Artikel wird im [Artikelverzeichnis](NextArticle/README.de.md) aufgeführt und relevante Ergebnisse werden beim Ursprungsthema verlinkt. Zuerst wird im Themenordner gearbeitet; eine breitere GitHub-Discussions-Runde ist erst bei hinreichender Reife vorgesehen.
 
 Ordner, README-Dateien und Verzeichniseinträge werden derzeit manuell in GitHub angelegt und gepflegt; eine automatische Synchronisierung ist nicht implementiert.
 

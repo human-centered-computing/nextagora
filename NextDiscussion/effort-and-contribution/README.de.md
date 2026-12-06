@@ -75,13 +75,13 @@ Diese Geschichten dienen als **Gedankenexperimente** zu Sichtbarkeit, Bedeutung,
 
 **Sprachhinweis:** Die deutschen Volltexte für alle hier verlinkten HCU-Geschichten, einschließlich `WRK-0001`–`WRK-0030` und `HUM-0009`, liegen jetzt vor. **Es handelt sich um maschinelle Übersetzungsentwürfe (`machine_draft`), die noch nicht von Menschen sprachlich geprüft wurden.** Die WRK-Texte wurden ursprünglich auf Türkisch verfasst; die englischen und deutschen Fassungen benötigen eine redaktionelle Prüfung.
 
-**Diskussionsweise:** Geschichten mit Kennung und URL erfassen; Fragen und Einwände im entsprechenden [Themenbereich](#themenbereiche) behandeln und Erkenntnisse hier zusammenfassen. Eine fiktive Geschichte ersetzt keine empirische Prüfung. Ausgereifte Vorschläge mit [Ideen](../../ideas/README.de.md), [Artikeln](../../article/README.de.md) und/oder [Projekten](../../projects/README.de.md) verknüpfen.
+**Diskussionsweise:** Geschichten mit Kennung und URL erfassen; Fragen und Einwände im entsprechenden [Themenbereich](#themenbereiche) behandeln und Erkenntnisse hier zusammenfassen. Eine fiktive Geschichte ersetzt keine empirische Prüfung. Ausgereifte Vorschläge mit [Ideen](../../NextIdeas/README.de.md), [Artikeln](../../NextArticle/README.de.md) und/oder [Projekten](../../NextProject/README.de.md) verknüpfen.
 
 ## Vereinbarter Ablauf
 
 1. **Diskussion:** Fragen, Vorschläge, Belege und Gegenpositionen im jeweiligen Themenordner behandeln. READMEs enthalten Zweck und aktuelle Erkenntnisse. Nur für umfangreiche Fragestellungen eigene, beschreibend benannte Markdown-Dokumente anlegen.
-2. **Idee:** Aus einer reiferen Diskussion einen klaren Vorschlag unter [NextAgora/ideas](../../ideas/README.de.md) formulieren und wechselseitig verlinken; abweichende Ansichten erhalten.
-3. **Ergebnisse:** Wissenschaftliche Manuskripte unter [NextAgora/article](../../article/README.de.md), Umsetzungsprojekte unter [NextAgora/projects](../../projects/README.de.md) entwickeln. Ein Vorschlag kann zu beiden Ergebnissen führen.
+2. **Idee:** Aus einer reiferen Diskussion einen klaren Vorschlag unter [NextAgora/ideas](../../NextIdeas/README.de.md) formulieren und wechselseitig verlinken; abweichende Ansichten erhalten.
+3. **Ergebnisse:** Wissenschaftliche Manuskripte unter [NextAgora/article](../../NextArticle/README.de.md), Umsetzungsprojekte unter [NextAgora/projects](../../NextProject/README.de.md) entwickeln. Ein Vorschlag kann zu beiden Ergebnissen führen.
 4. **Später breiter beteiligen:** GitHub Discussions erst nach Prüfung des Themas bei Bedarf eröffnen und verlinken. **Derzeit wurde keine GitHub Discussion eingerichtet.**
 
 ## Dokumentation

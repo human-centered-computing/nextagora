@@ -8,7 +8,7 @@ Turn a discussion into a project candidate when it identifies a recurring or str
 2. Record the intended outcome, alternatives, scope, owner, milestones, next action, evaluation measures and open risks. Track progress with **candidate → in preparation → ready for review**; candidates can also be deferred or withdrawn. These are Agora preparation states, not approvals.
 3. Keep the draft and its review here. Transfer to the separate Next Project only when an authorized person decides to proceed. Record the link then; no automatic creation, assignment or publication is enabled.
 
-For substantial new drafts use `NextProject/<project-slug>/README.md`; start from the [project brief template](../projects/PROJECT_TEMPLATE.md). Keep earlier projects at their [existing links](../projects/README.md).
+For substantial new drafts use `NextProject/<project-slug>/README.md`; start from the [project brief template](../NextArchive/legacy/projects/PROJECT_TEMPLATE.md). Find earlier workspace documentation at its [archived location](README.md).
 
 
 [Harran advising project candidate](HARRAN-ADVISING-CANDIDATE.md) · [Preliminary analysis](../NextRoadmap/README.md) · [Article research](../NextArticle/README.md)
