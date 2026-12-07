@@ -65,5 +65,6 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`transparency-confidentiality-paradox/`](../NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.md)
 
 [Back to the parent folder](../README.md)
+- [Human-Centered Lawyering / NextLawyer](human-centered-lawyering/README.md)
 
 - [NextHome — household sustainability and resilience](next-home/README.md)
