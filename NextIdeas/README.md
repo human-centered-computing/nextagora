@@ -33,3 +33,5 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`measuring-human-contribution/`](measuring-human-contribution/README.md)
 
 [Back to the parent folder](../README.md)
+
+- [NextHome — household sustainability and resilience](next-home/README.md)
