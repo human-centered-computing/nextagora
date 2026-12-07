@@ -4,4 +4,5 @@
 
 İnsanların haklarını anlayabilmesini, güvenilir yardıma erişmesini ve kararlara itiraz edebilmesini araştıralım. Süreci etkilenen kişiler ve hukukçularla tasarlayalım. Dil, engellilik, coğrafya ve dijital erişimi araştırma boyutu olarak ele alalım; kişilere risk puanı vermeyelim.
 
-[Adalete Erişim ve Anlaşılır Bildirimler](access-to-justice/README.tr.md) · [Üst konu](../README.tr.md)
+[Adalete Erişim ve Anlaşılır Bildirimler](access-to-justice/README.tr.md) · [Üst konu]
+ · [Üst konu](../README.tr.md)
