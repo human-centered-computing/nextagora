@@ -12,7 +12,7 @@ Build an inspectable core first. ChatGPT, Gemini, Claude and local models can as
 - [DARPA XAI](https://www.darpa.mil/attachments/DARPA-BAA-16-53.pdf): research programme, not a competition; relevant to evaluating explanations with human users.
 - [ERASER](https://aclanthology.org/2020.acl-main.408/): benchmark of textual rationales, not proof of factual claims or measured benefit.
 
-Open questions: Which tasks cannot safely be delegated? What independent evidence exposes errors shared by multiple models? [Build roadmap](https://github.com/human-centered-computing/nextroadmap/blob/analysis/human-ai-explainable-supervision/NextHumanAI/ANALYSIS.md). Discussion only; no deployment approval.
+Open questions: Which tasks cannot safely be delegated? What independent evidence exposes errors shared by multiple models? [Build roadmap](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/ANALYSIS.md). Discussion only; no deployment approval.
 
 ---
 
