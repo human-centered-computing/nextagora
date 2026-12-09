@@ -14,7 +14,7 @@ Human AI, yani insan merkezli yapay zekâ, insana ve insanlığa fayda sağlamay
 - [DARPA XAI](https://www.darpa.mil/attachments/DARPA-BAA-16-53.pdf): Açıklamanın insan tarafından nasıl değerlendirilebileceğine ilişkin araştırma programı; yarışma değil.
 - [ERASER](https://aclanthology.org/2020.acl-main.408/): Model gerekçeleri ve metinsel kanıt üzerine karşılaştırma ölçütü; bir kaynağın doğru olduğunu ya da bir işlemin fayda sağladığını kanıtlamaz.
 
-[Yapım yol haritası: Next Human AI](https://github.com/human-centered-computing/nextroadmap/blob/analysis/human-ai-explainable-supervision/NextHumanAI/ANALYSIS.tr.md). Bu metin tartışma önerisidir, uygulama kararı değildir.
+[Yapım yol haritası: Next Human AI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/ANALYSIS.tr.md). Bu metin tartışma önerisidir, uygulama kararı değildir.
 
 ---
 
