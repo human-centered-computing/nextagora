@@ -38,3 +38,7 @@ Sürekli onay istemek denetimi güçlendirmez; insanı okumadan onaylamaya itebi
 ## NextHuman’da tartışılacaklar
 
 Hangi riskte insan onayı gerekir? Karar verebilmek için gereken en az bilgi nedir? İlk denemede insan bir metin yazar; Human AI şüpheli bir iddiayı işaretler, ilgili çizelgeyi veya kaynağı gösterir. Cümleyi değiştirme kararını yazar verir. Kaç hatanın yakalandığını, kaçının gözden kaçtığını, kaç gereksiz bildirim çıktığını ve incelemenin ne kadar sürdüğünü ölçelim.
+
+## Ortak çalışma: İtiraz edebilmek ve fikir önermek
+
+Human AI yalnızca emirleri yerine getirmez. Önemli bir hata, kanıtsız varsayım veya daha iyi bir seçenek görürse kendiliğinden söyleyebilir. Neye itiraz ettiğini, kanıtını, belirsizliği ve varsa alternatifini açıklar. İnsan ve yapay zekâ önerileri aynı kanıt ölçütüyle tartılır; bir fikri kimin söylediği onu doğru veya değersiz yapmaz. Anlaşmazlık çözülmezse görünür kalır. Önemli eylemi onaylama yetkisi insandadır; bu, insanın görüşünün kendiliğinden doğru sayılması değildir. Kararı değiştirecek noktayı öne çıkar; diğer öneriler insanı bölmeden incelenebilsin. Araştırma için başlangıç: [Buçinca ve arkadaşları, yapay zekâya aşırı güven](https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml).
