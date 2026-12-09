@@ -1,4 +1,21 @@
-# Human AI: Evidence and informed human approval
+# What should Human AI be like?
+
+Human AI means human-centered AI. Its purpose is to benefit people and humanity, shown through measured outcomes, including who benefits and who bears new burdens. Completing a task is not evidence of benefit.
+
+## Can an opaque model help?
+
+Build an inspectable core first. ChatGPT, Gemini, Claude and local models can assist, but their compliance, evidence, approval requests and human impact cannot be assumed. Enforce authority outside the helper, verify claims against sources and actions against receipts or resulting state, and measure benefit separately. Ask for informed human approval without flooding the reviewer. The supervisor makes its own rules and decisions inspectable; it does not make helpers internally explainable.
+
+## Research and competitions
+
+- [FICO xML Challenge, 2018](https://investors.fico.com/news-releases/news-release-details/fico-announces-winners-inaugural-xml-challenge/): completed financial explainability competition, not an end-to-end test of human approval or social benefit.
+- [DARPA XAI](https://www.darpa.mil/attachments/DARPA-BAA-16-53.pdf): research programme, not a competition; relevant to evaluating explanations with human users.
+- [ERASER](https://aclanthology.org/2020.acl-main.408/): benchmark of textual rationales, not proof of factual claims or measured benefit.
+
+Open questions: Which tasks cannot safely be delegated? What independent evidence exposes errors shared by multiple models? [Build roadmap](https://github.com/human-centered-computing/nextroadmap/blob/analysis/human-ai-explainable-supervision/NextHumanAI/ANALYSIS.md). Discussion only; no deployment approval.
+
+---
+
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Parent topic](../README.md)
 
