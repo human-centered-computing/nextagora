@@ -1,4 +1,23 @@
-# Human AI: Kanıt ve bilinçli insan onayı
+# Nasıl bir Human AI olmalı?
+
+Human AI, yani insan merkezli yapay zekâ, insana ve insanlığa fayda sağlamayı amaçlar. Ölçütü görev sayısı değil, **kimin hayatında neyin iyileştiği ve bunu hangi sonuçla gösterebildiğimizdir.** Yeni yükler ve zararlar da değerlendirmeye dahildir.
+
+## Alt soru: Kapalı kutu yapay zekâları kullanabilir miyiz?
+
+Öncelik, işleyişi incelenebilir bir Human AI çekirdeği oluşturmaktır. ChatGPT, Gemini, Claude ve yerel modeller yardımcı olabilir. Ancak sınırlarına kendiliğinden uyacaklarını, geçerli kanıt sunacaklarını, bilinçli onay alacaklarını veya fayda üreteceklerini varsayamayız. Öneri: Yetkiyi yardımcı modelin dışında uygulayan, iddiayı kaynağa, işlemi doğrulama kaydına, faydayı ölçülen sonuca bağlayan açıklanabilir bir üst katman. İnsan, önemli bir işlemde karar için gerekli özeti görür; onaylar, reddeder, düzeltme ister veya erteler. Amaç onay almak değil, bilinçli kararı mümkün kılmaktır.
+
+Üst katman yardımcı modelin içini açıklamaz. Kendi kurallarını, dayanaklarını, belirsizliklerini ve niçin durduğunu denetlenebilir kılar. Hangi görevleri bu koşullarda bile yardımcı modele vermemeliyiz? Birden çok model aynı hatayı yaparsa hangi bağımsız kontrol bunu yakalar?
+
+## Literatür ve yarışma
+
+- [FICO xML Challenge, 2018](https://investors.fico.com/news-releases/news-release-details/fico-announces-winners-inaugural-xml-challenge/): Finans alanında model açıklanabilirliğine odaklanan tamamlanmış yarışma. Açıklanabilirlik için örnek; insan onayı ya da toplumsal faydayı tek başına kanıtlamıyor.
+- [DARPA XAI](https://www.darpa.mil/attachments/DARPA-BAA-16-53.pdf): Açıklamanın insan tarafından nasıl değerlendirilebileceğine ilişkin araştırma programı; yarışma değil.
+- [ERASER](https://aclanthology.org/2020.acl-main.408/): Model gerekçeleri ve metinsel kanıt üzerine karşılaştırma ölçütü; bir kaynağın doğru olduğunu ya da bir işlemin fayda sağladığını kanıtlamaz.
+
+[Yapım yol haritası: Next Human AI](https://github.com/human-centered-computing/nextroadmap/blob/analysis/human-ai-explainable-supervision/NextHumanAI/ANALYSIS.tr.md). Bu metin tartışma önerisidir, uygulama kararı değildir.
+
+---
+
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Üst konu](../README.md)
 
