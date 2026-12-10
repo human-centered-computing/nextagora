@@ -8,4 +8,4 @@ X’i yalnızca doğrulanmış önemli bir aşama veya kamu görüşüne hazır 
 
 Taslağı kopyalanabilir metin ve isteğe bağlı gönderi hazırlama bağlantısı olarak özel sohbette iletin. Bağlantı metni hazırlayabilir ama yayımlamaz. Telefonda açık hesabı ve metni kontrol edip Gönder’e kullanıcı basar. Metin otomatik dolmazsa taslağı elle yapıştırır. Otomatik paylaşım yok; şifre veya doğrulama kodu sohbette paylaşılmaz.
 
-[GitHub topic tags](DISCUSSION-TAGS.md) · [X mobile posting help](https://help.x.com/en/using-x/x-ios-app)
+[Konu etiketleri](DISCUSSION-TAGS.tr.md) · [X’in iOS paylaşım yardımı (İngilizce)](https://help.x.com/en/using-x/x-ios-app)
