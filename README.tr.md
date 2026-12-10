@@ -18,6 +18,8 @@
 
 NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
 
+![İnsan ve yapay zekâ Next Home’da birlikte düşünür. Next Agora’da fikirleri tartışır ve sınar. Sonuç insan faydasıyla değerlendirilir.](assets/nextagora-overview.tr.svg)
+
 ## Bir iyilik hareketi
 
 > “Bu bizim iyilik hareketimiz.” — Murat Delen
