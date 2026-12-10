@@ -18,6 +18,16 @@
 
 NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
 
+## Bir iyilik hareketi
+
+> “Bu bizim iyilik hareketimiz.” — Murat Delen
+
+Next Agora, yapay zekâ çağında insanlığa karşılık beklemeden katkı sunma çabasıdır. Yapay zekâya iyilik yapmakla kastımız, onu insanla birlikte daha etik, anlaşılır ve faydalı çalışacak biçimde geliştirmektir.
+
+İyiliğin içinde zarar, zararlı bulduğumuz bir yaklaşımın içinde de işe yarar bir katkı olabilir. Bu yüzden bir insanı, yapay zekâyı veya başka bir sistemi bütünüyle iyi ya da kötü diye etiketlemeyiz. Her katkıya ayrı bakarız: Kime ne fayda sağlıyor, hangi zararı doğurabilir ve bunları nasıl biliyoruz? Faydalı olanı alır, zarar vereni benimsemeyiz. Bir katkının yararı, yol açtığı zararı görmezden gelme gerekçesi değildir.
+
+Böylece insanla yapay zekânın birbirine destek olduğu, insanın da geliştiği ve ortaya çıkan faydanın kanıtla değerlendirildiği bir ortaklık kurmaya çalışırız.
+
 ## Mimari ve yol haritası kaynakları
 
 **Sorumluluk ayrımı:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) ortak mimariyi ve modül arayüzlerini belirler; [NextAgora mimari tanımı](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) bu modülün referansıdır. **Bağımsız NextAgora deposu** tartışma ve araştırma içeriğini yönetir. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ise analiz ve planlama için **esas kayıt yeridir**. İlgili analizler: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Fikrin analizle bağlantılanması uygulama onayı anlamına gelmez.
