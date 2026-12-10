@@ -42,3 +42,7 @@ Hangi riskte insan onayı gerekir? Karar verebilmek için gereken en az bilgi ne
 ## Ortak çalışma: İtiraz edebilmek ve fikir önermek
 
 Human AI yalnızca emirleri yerine getirmez. Önemli bir hata, kanıtsız varsayım veya daha iyi bir seçenek görürse kendiliğinden söyleyebilir. Neye itiraz ettiğini, kanıtını, belirsizliği ve varsa alternatifini açıklar. İnsan ve yapay zekâ önerileri aynı kanıt ölçütüyle tartılır; bir fikri kimin söylediği onu doğru veya değersiz yapmaz. Anlaşmazlık çözülmezse görünür kalır. Önemli eylemi onaylama yetkisi insandadır; bu, insanın görüşünün kendiliğinden doğru sayılması değildir. Kararı değiştirecek noktayı öne çıkar; diğer öneriler insanı bölmeden incelenebilsin. Araştırma için başlangıç: [Buçinca ve arkadaşları, yapay zekâya aşırı güven](https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml).
+
+## Ortak çalışmanın sonucu: İnsan da gelişiyor mu?
+
+Bir işi yapay zekâyla tamamlamakla, birlikte çalışırken yeni bir beceri edinmek aynı şey değil. Öğrenme hedefleniyorsa, kişi artık neyi kendi başına açıklayabiliyor, doğrulayabiliyor veya yapabiliyor diye soralım. Yalnızca yapay zekânın ürettiği sonuç varsa bu, göreve destektir; insanın geliştiğini göstermez. Erişimi kolaylaştırmak veya iş yükünü azaltmak ise öğrenme dışında ölçülebilecek insan faydalarıdır. [Next Education](../../../human-centered-education/README.tr.md).
