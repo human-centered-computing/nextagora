@@ -1,5 +1,7 @@
 # NextAgora
 
+[![Offene Fragen](assets/council-open-questions-de.svg)](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.de.md)
+
 **NextLife-Modul.**
 
 **Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
