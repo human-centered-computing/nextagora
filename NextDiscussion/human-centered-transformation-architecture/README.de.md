@@ -29,3 +29,5 @@ Die Berufsbezeichnung lautet **Architektinnen und Architekten für menschenzentr
 - [Menschenzentrierte Sozialdienste](human-centered-social-services/README.de.md)
 - [Menschenzentrierte Politik](human-centered-politics/README.de.md)
 - [Menschenzentriertes Recht](human-centered-law/README.de.md)
+
+[Nächste Arbeiten](FUTURE-WORK.de.md)

@@ -13,6 +13,14 @@
       "status": "registered-not-monitored"
     },
     {
+      "id": "access-to-support",
+      "title": "Access to Support",
+      "path": "NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/access-to-support/README.md",
+      "display_path": "Next Agora / Access to Support",
+      "hashtag": "#NextAgoraAccessToSupport",
+      "status": "registered-not-monitored"
+    },
+    {
       "id": "authority-and-accountability",
       "title": "Authority and Accountability — Yetki ve Hesap Verebilirlik",
       "path": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/authority-and-accountability.md",

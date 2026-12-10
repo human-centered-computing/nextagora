@@ -66,5 +66,6 @@ Use **Next Agora / Topic** as a readable navigation path; use **#NextAgoraTopic*
 | [Emotion, Relationship and Human Meaning](../../NextDiscussion/story-based-inquiry/emotion-and-relationship/README.md) | `#NextAgoraEmotionRelationshipAndHumanMeaning` | registered-not-monitored |
 | [Finite Time and Human Agency](../../NextDiscussion/story-based-inquiry/finite-time-and-human-agency/README.md) | `#NextAgoraFiniteTimeAndHumanAgency` | registered-not-monitored |
 | [Memory, Identity and Uncertainty](../../NextDiscussion/story-based-inquiry/memory-identity-uncertainty/README.md) | `#NextAgoraMemoryIdentityAndUncertainty` | registered-not-monitored |
+| [Access to Support](../../NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/access-to-support/README.md) | `#NextAgoraAccessToSupport` | registered-not-monitored |
 
 For reporting, see the [social feedback report template](SOCIAL-FEEDBACK-REPORT-TEMPLATE.md).
