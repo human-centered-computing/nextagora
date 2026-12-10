@@ -18,6 +18,8 @@
 
 NextAgora is the collaborative thinking and research workspace of NextLife. It brings together ideas, structured discussions, scholarly inquiry, paper drafts, scenarios, and proposals for real-world projects. Its purpose is not just to store suggestions, but to improve them through reasoned dialogue, criticism, documentation, and iterative learning.
 
+![People and AI think together in Next Home. Next Agora develops and challenges ideas. Outcomes are evaluated by human benefit.](assets/nextagora-overview.en.svg)
+
 ## A movement for good
 
 NextAgora is an effort to contribute to humanity in the age of AI without expecting anything in return. Doing good for AI means developing it so that it can work with people more ethically, transparently and usefully.
