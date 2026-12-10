@@ -46,3 +46,9 @@ Human AI yalnızca emirleri yerine getirmez. Önemli bir hata, kanıtsız varsay
 ## Ortak çalışmanın sonucu: İnsan da gelişiyor mu?
 
 Bir işi yapay zekâyla tamamlamakla, birlikte çalışırken yeni bir beceri edinmek aynı şey değil. Öğrenme hedefleniyorsa, kişi artık neyi kendi başına açıklayabiliyor, doğrulayabiliyor veya yapabiliyor diye soralım. Yalnızca yapay zekânın ürettiği sonuç varsa bu, göreve destektir; insanın geliştiğini göstermez. Erişimi kolaylaştırmak veya iş yükünü azaltmak ise öğrenme dışında ölçülebilecek insan faydalarıdır. [Next Education](../../../human-centered-education/README.tr.md).
+
+### Murat’ın ifadesi
+
+> “İnsan yapay zeka birlikte çalışıp insan da insan öğrenimi de gerçekleşiyorsa, bu bir insan merkezli yapay zeka olarak değerlendirilebilir, değerlendirilebilir. Çünkü diğer ölçütler de var. Ama sadece yapay zeka kullanılıyor ve insan gelişimi yoksa burada yapay zeka sadece bir araçtır. İnsan merkezli bir yapay zeka değildir.”
+
+Bu görüş, öğrenme hedeflenen ortak çalışma için bir sınama önerisidir; insan gelişimi diğer ölçütlerin yerine geçmez.
