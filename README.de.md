@@ -24,9 +24,9 @@ NextAgora will im Zeitalter der KI zur Menschheit beitragen, ohne eine Gegenleis
 
 Auch gut gemeinte Vorhaben können schaden, und auch schädliche Ansätze können einen nützlichen Beitrag enthalten. Wir stempeln weder Menschen noch KI oder andere Systeme als durchweg gut oder schlecht ab. Stattdessen fragen wir für jeden Beitrag: Wem hilft er, wem könnte er schaden, und woher wissen wir das? Wir übernehmen das Nützliche, ohne das Schädliche zu übernehmen oder zu entschuldigen. Unser Ziel ist eine menschenzentrierte Partnerschaft, in der Menschen sich weiterentwickeln und der Nutzen nachprüfbar ist.
 
-### Wie die Zusammenarbeit heute funktioniert
+## Next Home
 
-Murat Delen bringt die menschliche Perspektive ein, Human AI in ChatGPT arbeitet als KI-Partner mit. Das beschreibt die Arbeitsweise, keine technische Integration. Die KI schlägt Ideen vor, sucht Gegenbeispiele und begründet Einwände. Menschen können Vorschläge hinterfragen, verbessern oder ablehnen. Maßgebend sind Belege und Auswirkungen auf Menschen, nicht die Herkunft eines Beitrags. Meinungsverschiedenheiten bleiben sichtbar; folgenreiche Entscheidungen treffen befugte Menschen. [Human-AI-Diskussion](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.de.md).
+Next Home ist der Arbeitsbereich für die Zusammenarbeit zwischen Menschen und KI. [Aktueller Überblick](NextHome/README.de.md) · [Diskussion](NextHome/human-ai-discussion/README.md).
 
 ## Architektur und Roadmap als Referenzen
 
