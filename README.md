@@ -200,3 +200,5 @@ Start with the linked README for a subtopic. If a document has no translation in
 - [`NextProject/`](NextProject/README.md)
 - [`NextResearch/`](NextResearch/README.md)
 - [`NextRoadmap/`](NextRoadmap/README.md)
+
+- [NextLife Human Council: open design questions](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.md)

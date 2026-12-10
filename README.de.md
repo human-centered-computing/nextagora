@@ -175,3 +175,5 @@ Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung
 - [`NextProject/`](NextProject/README.de.md)
 - [`NextResearch/`](NextResearch/README.de.md)
 - [`NextRoadmap/`](NextRoadmap/README.de.md)
+
+- [Der Menschenrat von NextLife: offene Entwurfsfragen](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.de.md)

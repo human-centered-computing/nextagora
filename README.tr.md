@@ -183,3 +183,5 @@ Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çe
 - [`NextProject/`](NextProject/README.tr.md)
 - [`NextResearch/`](NextResearch/README.tr.md)
 - [`NextRoadmap/`](NextRoadmap/README.tr.md)
+
+- [NextLife’ın İnsan Konseyi: açık tasarım soruları](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.tr.md)
