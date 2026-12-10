@@ -1,5 +1,9 @@
 # NextAgora
 
+![Açık taş meydanın merkezinde insanlar tartışıyor; karanlıktan gelen ışıklı iplikler açık bir çembere dönüşüyor.](assets/nextagora-open-circle.webp)
+
+*Karanlıkta bir soru doğar. İnsanlar fikirlerini ve emeklerini dokumaya katar; ipliklerin içindeki mavi ışık yapay zekânın katkısıdır. Çember açık kalır, yeni bir ses her zaman katılabilir.*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[Hikâye bağlantıları kataloğu](NextDiscussion/story-links/README.tr.md)**

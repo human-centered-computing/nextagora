@@ -1,5 +1,9 @@
 # NextAgora
 
+![人们在开放的石砌广场中央讨论；从暗处延伸的发光丝线织成一个敞开的圆环。](assets/nextagora-open-circle.webp)
+
+*一个问题从暗处萌生。人们将想法和付出织在一起；丝线中的蓝光代表人工智能的贡献。圆环始终敞开，欢迎新的声音。*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[探索 Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**

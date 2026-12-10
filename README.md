@@ -1,5 +1,9 @@
 # NextAgora
 
+![People discuss ideas in the center of an open stone square; illuminated threads run from the dark into a woven circle.](assets/nextagora-open-circle.webp)
+
+*One question starts in the dark. People bring their ideas and work to the weave; the blue light in the threads is AI’s contribution. The circle stays open for anyone who wants to speak.*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[Story catalogue](NextDiscussion/story-links/README.md)**

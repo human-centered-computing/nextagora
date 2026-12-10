@@ -1,5 +1,9 @@
 # NextAgora
 
+![يتناقش الناس في وسط ساحة حجرية مفتوحة، وتتحول الخيوط المضيئة إلى دائرة منسوجة مفتوحة.](assets/nextagora-open-circle.webp)
+
+*يولد سؤال في العتمة. ينسج الناس أفكارهم وجهدهم معًا، ويمثّل الضوء الأزرق في الخيوط مساهمة الذكاء الاصطناعي. وتبقى الدائرة مفتوحة لأصوات جديدة.*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[فهرس روابط القصص](NextDiscussion/story-links/README.ar.md)**

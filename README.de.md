@@ -1,5 +1,9 @@
 # NextAgora
 
+![Menschen diskutieren im Zentrum eines offenen Steinplatzes; leuchtende Fäden bilden einen offenen gewebten Kreis.](assets/nextagora-open-circle.webp)
+
+*Im Dunkeln entsteht eine Frage. Menschen bringen ihre Ideen und ihre Arbeit ein; das blaue Licht im Gewebe steht für den Beitrag der KI. Der Kreis bleibt offen für neue Stimmen.*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[Geschichtenkatalog](NextDiscussion/story-links/README.de.md)**

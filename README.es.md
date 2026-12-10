@@ -1,5 +1,9 @@
 # NextAgora
 
+![Varias personas conversan en el centro de una plaza abierta; hilos luminosos forman un círculo tejido abierto.](assets/nextagora-open-circle.webp)
+
+*En la oscuridad nace una pregunta. Las personas tejen sus ideas y su trabajo; la luz azul en los hilos representa el aporte de la IA. El círculo queda abierto a nuevas voces.*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[Explorar Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**

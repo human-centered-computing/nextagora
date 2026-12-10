@@ -1,5 +1,9 @@
 # NextAgora
 
+![開かれた石畳の広場の中心で人々が語り合い、暗がりから伸びる光る糸が開いた輪を織りなしている。](assets/nextagora-open-circle.webp)
+
+*暗がりから一つの問いが生まれます。人々の考えと努力が織り込まれ、糸の青い光がAIの貢献を表します。輪は新しい声を迎えるために開かれています。*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[Human-Centered Universe を探索する](https://human-centered-computing.github.io/human-centered-universe/)**

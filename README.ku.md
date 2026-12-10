@@ -1,5 +1,9 @@
 # NextAgora
 
+![Mirov li navenda meydaneke vekirî nîqaş dikin; têlên ronî ji tariyê tên û çemberek vekirî diafirînin.](assets/nextagora-open-circle.webp)
+
+*Di tariyê de pirsek çêdibe. Mirov raman û keda xwe dixin tevnê; ronahiya şîn beşdariya AI nîşan dide. Çember ji bo dengên nû vekirî dimîne.*
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 **[Human-Centered Universe keşif bike](https://human-centered-computing.github.io/human-centered-universe/)**
