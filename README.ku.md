@@ -6,6 +6,10 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**Xebatên têkildar:** [Pîvanên hevkariyê](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*Dibe ku ji bo hin belgeyên teknîk destûra gihîştinê pêwîst be.*
+
 **[Human-Centered Universe keşif bike](https://human-centered-computing.github.io/human-centered-universe/)**
 
 > Lêkolîn, gotar, nîqaş, şablon û pêşniyar ji Framework hatine veguhestin; dîroka çavkaniyê li wir tê parastin. Pêşnivîsên lêkolînê encamên piştrastkirî nînin.

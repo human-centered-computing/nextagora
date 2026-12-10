@@ -2,6 +2,10 @@
 
 Human AI, yani insan merkezli yapay zekâ, insana ve insanlığa fayda sağlamayı amaçlar. Ölçütü görev sayısı değil, **kimin hayatında neyin iyileştiği ve bunu hangi sonuçla gösterebildiğimizdir.** Yeni yükler ve zararlar da değerlendirmeye dahildir.
 
+**İlgili çalışmalar:** [İş birliği ölçütleri](NEXT-HUMAN-CRITERIA.tr.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.tr.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.tr.md)
+
+*Bazı teknik belgeler depo erişimi gerektirebilir.*
+
 ## NextHuman ortaklık ölçütleri
 
 **İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Ölçütler NextHuman’a aittir; modelin yanı sıra insan rollerini, kararları ve insana etkisini de değerlendirir. NextHumanAI bu ortaklığa destek veren tasarımdır. [Çalışma ve değerlendirme tablosu](NEXT-HUMAN-CRITERIA.tr.md).

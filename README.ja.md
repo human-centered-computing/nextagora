@@ -6,6 +6,10 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**関連資料:** [協働の評価基準](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*技術文書によってはリポジトリへのアクセス権が必要です。*
+
 **[Human-Centered Universe を探索する](https://human-centered-computing.github.io/human-centered-universe/)**
 
 > 研究資料、記事、議論、テンプレート、提案は Framework から移され、元の履歴は Framework に保持されています。研究草稿は検証済みの知見ではありません。

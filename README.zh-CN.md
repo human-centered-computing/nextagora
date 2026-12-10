@@ -6,6 +6,10 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**相关工作:** [协作标准](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*部分技术文档可能需要仓库访问权限。*
+
 **[探索 Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
 > 研究资料、文章、讨论、模板和提案来自 Framework，原始历史在 Framework 中保留。研究草稿不是经过验证的研究结论。

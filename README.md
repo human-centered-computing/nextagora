@@ -6,6 +6,10 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**Related work:** [Collaboration criteria](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*Some technical documents may require repository access.*
+
 **[Story catalogue](NextDiscussion/story-links/README.md)**
 
 **Main menu:** [Next Discussion](NextDiscussion/README.md) · [Next Research](NextResearch/README.md) · [Next Ideas](NextIdeas/README.md) · [Next Article](NextArticle/README.md) · [Next Roadmap](NextRoadmap/README.md) · [Next Project](NextProject/README.md) · [Next Archive](NextArchive/README.md)

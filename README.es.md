@@ -6,6 +6,10 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+**Trabajos relacionados:** [Criterios de colaboración](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*Algunos documentos técnicos pueden requerir acceso al repositorio.*
+
 **[Explorar Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
 > Los documentos de investigación, artículos, debates, plantillas y propuestas proceden del Framework, donde se conserva su historial original. Los borradores de investigación no son hallazgos validados.

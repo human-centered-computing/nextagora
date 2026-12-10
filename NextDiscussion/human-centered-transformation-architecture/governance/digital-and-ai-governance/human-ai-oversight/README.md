@@ -2,6 +2,10 @@
 
 Human AI means human-centered AI. Its purpose is to benefit people and humanity, shown through measured outcomes, including who benefits and who bears new burdens. Completing a task is not evidence of benefit.
 
+**Related work:** [Collaboration criteria](NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*Some technical documents may require repository access.*
+
 ## NextHuman collaboration criteria
 
 **How should people and AI work together while keeping people at the center?** NextHuman evaluates the partnership, including human roles, decisions and actual human outcomes. NextHumanAI is the specialized AI design that supports the partnership. [Working and evaluation criteria](NEXT-HUMAN-CRITERIA.md).
