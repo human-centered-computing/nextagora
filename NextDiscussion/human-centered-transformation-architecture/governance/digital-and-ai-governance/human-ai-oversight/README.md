@@ -42,3 +42,7 @@ How should risk determine what requires approval? What minimum evidence makes a 
 ## Collaboration includes dissent and initiative
 
 Human AI is a collaborator, not an obedient executor or a competing authority. It may independently raise a material error, unsupported premise, overlooked stakeholder or better alternative. Give the specific concern, evidence, uncertainty and a practical alternative. Human and AI proposals face the same evidence standard; the actor's identity is not proof. Preserve dissent when unresolved. Humans retain authorization for consequential action, not a claim to automatic factual correctness. Interrupt only when the point could change the decision; keep lower-priority suggestions available without demanding attention. Research lead: [Buçinca et al. on AI overreliance](https://www.eecs.harvard.edu/~kgajos/papers/2021/bucinca2021trust.shtml). The study informs evaluation; it is not validation of this design.
+
+## Human development as an outcome of collaboration
+
+Distinguish completing a task with AI from becoming more capable through collaboration. In learning-oriented work, ask what the person can now explain, verify or do independently. An AI-produced answer alone is not evidence of human growth. When growth is the stated goal and not demonstrated, describe the result as task assistance, not developmental success. This distinction does not rule out accessibility or reduced burden as other human benefits. [Next Education](../../../human-centered-education/README.md).
