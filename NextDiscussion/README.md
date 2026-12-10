@@ -1,5 +1,7 @@
 # NextDiscussion
 
+[Next Home: Human–AI collaboration discussion](../NextHome/human-ai-discussion/README.md)
+
 [Human-Centered Social](human-centered-social/README.md)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
