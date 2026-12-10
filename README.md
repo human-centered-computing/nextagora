@@ -26,6 +26,12 @@ A well-intended effort can cause harm, and a harmful approach can contain someth
 
 The aim is a human-centered partnership in which people and AI support each other, people grow, and the benefits can be evaluated with evidence.
 
+### How the partnership works today
+
+Murat Delen brings the human perspective; Human AI in ChatGPT contributes as an AI collaborator. This is a working practice, not a claim of live integration with NextAgora. Other people and AI assistants may contribute later.
+
+The person brings goals and lived experience; the AI does more than take notes. It proposes ideas, looks for counterexamples, and challenges inconsistencies with reasons. The person can question, improve, or reject its proposals. Judge contributions by evidence and effects on people, not by who made them. Keep disagreements visible; consequential decisions remain with authorized people. [Human AI discussion](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.md).
+
 ## Architecture and planning sources
 
 **Source-of-truth boundaries:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) defines shared module responsibilities and integration conventions; its [NextAgora specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) defines this module architecturally. **This independent NextAgora repository** owns discussion and research content. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) is the canonical **analysis and planning** workspace, with [NextAgora plan NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) and [Human-Centered Universe plan HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). A linked idea is neither a decision nor implementation authorization.
