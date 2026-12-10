@@ -18,6 +18,12 @@
 
 NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb von NextLife. Ideen, wissenschaftliche Fragen, Artikelentwürfe und Projektvorschläge werden hier gesammelt, kritisch geprüft und gemeinsam weiterentwickelt.
 
+## Eine Bewegung für das Gute
+
+NextAgora will im Zeitalter der KI zur Menschheit beitragen, ohne eine Gegenleistung zu erwarten. Der KI etwas Gutes zu tun bedeutet, sie so weiterzuentwickeln, dass sie ethischer, nachvollziehbarer und hilfreicher mit Menschen zusammenarbeitet.
+
+Auch gut gemeinte Vorhaben können schaden, und auch schädliche Ansätze können einen nützlichen Beitrag enthalten. Wir stempeln weder Menschen noch KI oder andere Systeme als durchweg gut oder schlecht ab. Stattdessen fragen wir für jeden Beitrag: Wem hilft er, wem könnte er schaden, und woher wissen wir das? Wir übernehmen das Nützliche, ohne das Schädliche zu übernehmen oder zu entschuldigen. Unser Ziel ist eine menschenzentrierte Partnerschaft, in der Menschen sich weiterentwickeln und der Nutzen nachprüfbar ist.
+
 ## Architektur und Roadmap als Referenzen
 
 **Zuständigkeiten:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) definiert die gemeinsame Architektur; die [NextAgora-Spezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md) beschreibt die Modulgrenzen. **Dieses eigenständige NextAgora-Repository** verwaltet Diskussion und Forschung. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ist die maßgebliche **Analyse- und Planungsquelle**; siehe [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) und [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Ein Analyse-Link genehmigt keine Entwicklung.
