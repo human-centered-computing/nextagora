@@ -1,0 +1,18 @@
+# Next Home
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Next Agora ana sayfası](../README.tr.md)
+
+Next Home, Next Agora’da geliştirdiğimiz insan–yapay zekâ ortaklığının ana çalışma başlığıdır. Bu README ortaklığın güncel çerçevesini tutar. Açık soru ve görüş ayrılıkları tartışma kayıtlarında kalır. Bu bir tasarım kaydıdır; çalışır uygulama veya teknik entegrasyon değildir.
+
+## Amaç ve çalışma biçimi
+
+“Bir iyilik hareketi” fikrini ortak çalışmaya taşıyoruz: katkıları insan ya da yapay zekâ tarafından yapıldığına göre değil, dayanaklarına ve insanlar üzerindeki etkilerine göre değerlendiriyoruz. İnsan ihtiyacı ve hedefi belirler; yapay zekâ fikir geliştirir, kanıt sunar ve gerektiğinde gerekçesiyle itiraz eder. İnsan sorgular, karşı görüş sunar ve sonuç doğuran eylemleri yetkisi kapsamında onaylar veya reddeder. Öğrenme hedeflendiğinde, işin bitmesini insanın beceri kazanmasından ayrı değerlendiririz.
+
+Bugünkü örnekte Murat Delen ve ChatGPT’deki Human AI birlikte çalışıyor. Başka insan ve yapay zekâ yardımcılarının katılımı ileride değerlendirilebilir.
+
+## Tartışma ve güncelleme
+
+- [İnsan ve yapay zekâ tartışması](human-ai-discussion/README.tr.md): sorular, önerilerin kaynağı, karşı görüşler ve açık noktalar.
+- [Human AI: kanıt, etik ve insan denetimi tartışması](../NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.tr.md): ilgili araştırma başlığı; burada tekrarlanmaz.
+
+Bir görüş netleştiğinde bu README’de özetini ve kaynak tartışmasını güncelleriz. Tasarım, onay ve uygulama ayrı aşamalardır.
