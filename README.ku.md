@@ -37,7 +37,7 @@ Ciheke vekirî ye ji bo ku berî plansaziyê raman werin nîqaşkirin, ceribandi
 
 > Lêkolîn, gotar, nîqaş, şablon û pêşniyar ji Framework hatine veguhestin; dîroka çavkaniyê li wir tê parastin. Pêşnivîsên lêkolînê encamên piştrastkirî nînin.
 >
-> [Taybetmendiyên çavkaniyê](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [Analîz û plansazî](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
+> [Taybetmendiyên çavkaniyê](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ku.md) · [Analîz û plansazî](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
 > **[Standardê ziman](LANGUAGE-STANDARD.ku.md)**: Îngilîzî zimanê sereke, standard û cîgir e. Her belgeya nû bi îngilîzî, tirkî û almanî dest pê dike. Wergerên din ên heyî tên parastin û di gavên paşîn de temam dibin. Ger rûpela armanc wergerandî be, girêdan bi zimanê xwendevan dimîne.
 
@@ -47,7 +47,7 @@ NextAgora cihê ramana hevpar û lêkolînê ya NextLife ye. Raman, nîqaşên b
 
 ## Mîmarî û plansazî
 
-[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) mîmariya hevpar, berpirsiyariyên modulan û rêgezên entegrasyonê diyar dike; [belgeya NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) vê modulê rave dike. [Depoya NextAgora](https://github.com/human-centered-computing/nextagora) tomarên lêkolîn û nîqaşê serbixwe diparêze. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) çavkaniya bingehîn a analîz û plansaziyê ye: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) û [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Tomarkirina ramanekê ne biryar e û destûra pêkanînê nade.
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) mîmariya hevpar, berpirsiyariyên modulan û rêgezên entegrasyonê diyar dike; [belgeya NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ku.md) vê modulê rave dike. [Depoya NextAgora](https://github.com/human-centered-computing/nextagora) tomarên lêkolîn û nîqaşê serbixwe diparêze. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) çavkaniya bingehîn a analîz û plansaziyê ye: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) û [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Tomarkirina ramanekê ne biryar e û destûra pêkanînê nade.
 
 [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) (HCU) projeyek serbixwe, giştî, afirîner û lêkolînî ye ku bi NextAgora re têkildar e; **ne modulek sepanê ya Framework e.** Nîqaş, çîrok, planên pejirandî û encamên piştrastkirî nasname û dîrokên cuda diparêzin. Girêdanên di navbera depoyan de entegrasyona otomatîk a pêkanînê piştrast nakin.
 

@@ -63,7 +63,7 @@ Next Home ist der Arbeitsbereich für die Zusammenarbeit zwischen Menschen und K
 
 **Zuständigkeiten:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) definiert die gemeinsame Architektur; die [NextAgora-Spezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md) beschreibt die Modulgrenzen. **Dieses eigenständige NextAgora-Repository** verwaltet Diskussion und Forschung. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ist die maßgebliche **Analyse- und Planungsquelle**; siehe [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) und [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Ein Analyse-Link genehmigt keine Entwicklung.
 
-Im Framework sind [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) für individuelles Feedback, [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) für Gruppeninformation und autorisierte Abstimmungen sowie [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) für belegte menschliche Auswirkungen vorgesehen. **Human-Centered Universe ist ein verbundenes unabhängiges Erzählprojekt und kein Framework-Anwendungsmodul.** Diskussion, Geschichte, Plan und Belege müssen getrennt und nachvollziehbar bleiben. **Keine dokumentierte Verbindung beweist eine laufende automatische Integration.**
+Im Framework sind [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.de.md) für individuelles Feedback, [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.de.md) für Gruppeninformation und autorisierte Abstimmungen sowie [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.de.md) für belegte menschliche Auswirkungen vorgesehen. **Human-Centered Universe ist ein verbundenes unabhängiges Erzählprojekt und kein Framework-Anwendungsmodul.** Diskussion, Geschichte, Plan und Belege müssen getrennt und nachvollziehbar bleiben. **Keine dokumentierte Verbindung beweist eine laufende automatische Integration.**
 
 ## Architekturverantwortung und maßgebliche Analysen
 
@@ -90,7 +90,7 @@ In antiken griechischen Städten war die **Agora** ein öffentlicher Treffpunkt 
 
 **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) – narratives Gedankenlabor.** Ausgewählte Ideen lassen sich als Geschichten, alternative Szenarien, verknüpfte Erzählknoten und Entscheidungen von Beobachtenden erkunden. Die dortigen Zentren HUMAN, LIGHT und DARK ermöglichen unterschiedliche Blickwinkel auf denkbare Konsequenzen.
 
-[**Human-Centered Universe online erkunden**](https://human-centered-computing.github.io/human-centered-universe/) · [Projektbeschreibung lesen](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
+[**Human-Centered Universe online erkunden**](https://human-centered-computing.github.io/human-centered-universe/) · [Projektbeschreibung lesen](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.de.md)
 
 Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen hervorgehen. **Eine fiktive Entwicklung beweist jedoch nicht, dass eine Idee in der Wirklichkeit funktioniert oder scheitert.** Dafür sind Forschung, Prototypen, geeignete Prüfverfahren und empirische Evaluation erforderlich.
 
@@ -126,13 +126,13 @@ Dokumentiert werden sollen **Frage/Ideen-ID**, Quelldiskussion, datenschutzgerec
 
 ## Arbeitsbereiche
 
-- [Next Ideas](NextIdeas/README.md)
-- [Diskussionen](NextDiscussion/README.md)
+- [Next Ideas](NextIdeas/README.de.md)
+- [Diskussionen](NextDiscussion/README.de.md)
 - [Arbeit und Beiträge](NextDiscussion/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
 - [Partizipative Governance](NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
 - [Menschenzentrierte Wirkungsbewertung](NextDiscussion/human-centered-impact-assessment/README.de.md) — drittes Thema zur tatsächlichen menschlichen Wirkung, zu Rechten, Schäden und erforderlichen Korrekturen.
 - [Artikelentwicklung](NextArticle/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
-- [Projekte](NextProject/README.md)
+- [Projekte](NextProject/README.de.md)
 
 ## Standard für Ordner- und Projektdokumentation
 
@@ -147,11 +147,11 @@ Ordner, README-Dateien und Verzeichniseinträge werden derzeit manuell in GitHub
 ## Grundsätze
 
 - Jede wichtige Idee erhält eine stabile Kennung und Links zu Diskussionen, Geschichten, Artikeln und Projekten.
-- Ursprung und spätere Beiträge werden getrennt dokumentiert; siehe [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md).
+- Ursprung und spätere Beiträge werden getrennt dokumentiert; siehe [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.de.md).
 - Abweichende Ansichten, Unsicherheit und Entscheidungen bleiben nachvollziehbar.
 - Narrative Überlegungen werden von empirisch überprüften Ergebnissen getrennt.
 - Vertrauliche Inhalte werden ohne entsprechende Freigaben nicht in öffentlich zugänglichen HCU-Geschichten veröffentlicht.
-- Freigegebene Umsetzungsaufgaben können später über [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) verfolgt werden.
+- Freigegebene Umsetzungsaufgaben können später über [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.de.md) verfolgt werden.
 
 **Status:** Dokumentations- und Verzeichnisstruktur vorhanden; automatische HCU-Synchronisierung, Veröffentlichung und Projektübertragung sind noch nicht implementiert.
 
@@ -164,7 +164,7 @@ Englisch ist maßgeblich. Türkische, deutsche und arabische Fassungen bleiben i
 ### Dateien und Unterordner
 
 - [`ARCHIVE-REUSE-ANALYSIS.md`](ARCHIVE-REUSE-ANALYSIS.md): Dokumentation geprüfter und wiederverwendeter Archivmaterialien
-- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.md): Englische Referenzfassung und Übersetzungsregeln
+- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.de.md): Englische Referenzfassung und Übersetzungsregeln
 - [`LICENSE`](LICENSE): Lizenzbedingungen des Repositorys
 - [`NEXTAGORA-STANDARDS.md`](NEXTAGORA-STANDARDS.md): Arbeitsbereichs-, Archiv- und Beitragsregeln
 

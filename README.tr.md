@@ -71,7 +71,7 @@ Next Home, bu iyilik hareketinin insan–yapay zekâ ortaklığına nasıl dön�
 
 **Sorumluluk ayrımı:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) ortak mimariyi ve modül arayüzlerini belirler; [NextAgora mimari tanımı](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) bu modülün referansıdır. **Bağımsız NextAgora deposu** tartışma ve araştırma içeriğini yönetir. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ise analiz ve planlama için **esas kayıt yeridir**. İlgili analizler: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Fikrin analizle bağlantılanması uygulama onayı anlamına gelmez.
 
-Framework'te [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.md) bireysel geri bildirim; [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.md) toplu bilgi ve yetkili karar; [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) gerçek insan etkisinin kanıta dayalı değerlendirilmesi için tanımlanmıştır. **Human-Centered Universe ilişkili bağımsız bir hikâye projesidir; Framework uygulama modülü değildir.** Hikâye, tartışma, analiz ve kanıtları ayrı kimlikleriyle ilişkilendir. Bağlantılar **çalışan otomatik entegrasyonun kanıtı değildir**.
+Framework'te [NextVoice](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVoice/README.tr.md) bireysel geri bildirim; [NextVote](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextVote/README.tr.md) toplu bilgi ve yetkili karar; [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.tr.md) gerçek insan etkisinin kanıta dayalı değerlendirilmesi için tanımlanmıştır. **Human-Centered Universe ilişkili bağımsız bir hikâye projesidir; Framework uygulama modülü değildir.** Hikâye, tartışma, analiz ve kanıtları ayrı kimlikleriyle ilişkilendir. Bağlantılar **çalışan otomatik entegrasyonun kanıtı değildir**.
 
 ## Mimari sorumluluklar ve esas analizler
 
@@ -98,7 +98,7 @@ Framework'te [NextVoice](https://github.com/human-centered-computing/nextlife-fr
 
 **[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) — hikâye temelli düşünce laboratuvarı.** Uygun fikirler burada alternatif durumlara, bağlantılı hikâyelere ve okuyucu seçimlerine dönüştürülebilir. Evrenin HUMAN, LIGHT ve DARK merkezleriyle kurduğu ilişki, farklı bakış açılarından olası sonuçları düşünmemizi sağlar.
 
-[**Human-Centered Universe canlı uygulaması**](https://human-centered-computing.github.io/human-centered-universe/) · [Projenin ana açıklaması](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
+[**Human-Centered Universe canlı uygulaması**](https://human-centered-computing.github.io/human-centered-universe/) · [Projenin ana açıklaması](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.tr.md)
 
 Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayımlar NextAgora'ya geri taşınır. **Bir hikâyenin sonucu, fikrin gerçekte doğru ya da yanlış olduğunun bilimsel kanıtı değildir.** Gerçek uygulanabilirlik için araştırma, prototip, etik değerlendirme ve saha testleri gereklidir.
 
@@ -134,13 +134,13 @@ Her konuda **fikir/soru kimliği**, kaynak tartışma ve mahremiyeti korunan ger
 
 ## Çalışma alanları
 
-- [Next Ideas](NextIdeas/README.md)
-- [Tartışmalar](NextDiscussion/README.md)
+- [Next Ideas](NextIdeas/README.tr.md)
+- [Tartışmalar](NextDiscussion/README.tr.md)
 - [Emek ve Katkı](NextDiscussion/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
 - [Katılımcı Yönetişim](NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.
 - [İnsan Merkezli Etki Değerlendirmesi](NextDiscussion/human-centered-impact-assessment/README.tr.md) — üçüncü tartışma konusu; çalışmaların insan üzerindeki gerçek sonuçlarını, hakları, zararları ve iyileştirme kararlarını değerlendirme.
 - [Makale geliştirme](NextArticle/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
-- [Projelendirme](NextProject/README.md)
+- [Projelendirme](NextProject/README.tr.md)
 
 ## Klasör ve proje belgelendirme standardı
 
@@ -155,11 +155,11 @@ Klasör oluşturma, README yazma ve dizin güncelleme işlemleri şimdilik GitHu
 ## İlkeler
 
 - Her fikrin tanımlayıcı numarası, gerekçesi, sürümleri ve bağlantılı hikâye, araştırma veya proje kayıtları olmalıdır.
-- İlk fikir sahibi ve sonraki katkı sahipleri ayrı kaydedilir; [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md) ilkeleri esas alınır.
+- İlk fikir sahibi ve sonraki katkı sahipleri ayrı kaydedilir; [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.tr.md) ilkeleri esas alınır.
 - Farklı görüşler, belirsizlikler ve karar gerekçeleri korunur.
 - Kurgu yoluyla ortaya çıkan çıkarımlarla bilimsel olarak doğrulanan sonuçlar açıkça ayrılır.
 - Gizli çalışmalar, izin ve hak değerlendirmesi yapılmadan kamuya açık hikâyelerde paylaşılmaz.
-- Uygulamaya alınacak işler [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.md) üzerinden takip edilebilir.
+- Uygulamaya alınacak işler [NextTask](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextTask/README.tr.md) üzerinden takip edilebilir.
 
 **Durum:** Klasörler ve açıklamalar hazırdır. HCU ile otomatik eşitleme, yayın, görev aktarımı ve otomatik inceleme henüz geliştirilmedi.
 
@@ -172,7 +172,7 @@ Next Agora, bir fikir resmî çalışmaya dönüşmeden önce onu geliştirdiği
 ### Dosyalar ve alt klasörler
 
 - [`ARCHIVE-REUSE-ANALYSIS.md`](ARCHIVE-REUSE-ANALYSIS.md): İncelenen ve yeniden kullanılan arşiv kayıtları
-- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.md): İngilizce ana metin ve çeviri kuralları
+- [`LANGUAGE-STANDARD.md`](LANGUAGE-STANDARD.tr.md): İngilizce ana metin ve çeviri kuralları
 - [`LICENSE`](LICENSE): Depo kullanım koşulları
 - [`NEXTAGORA-STANDARDS.md`](NEXTAGORA-STANDARDS.md): Çalışma alanı, arşiv ve katkı kuralları
 

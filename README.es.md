@@ -37,7 +37,7 @@ Espacio abierto para debatir, poner a prueba y mejorar ideas antes de planificar
 
 > Los documentos de investigación, artículos, debates, plantillas y propuestas proceden del Framework, donde se conserva su historial original. Los borradores de investigación no son hallazgos validados.
 >
-> [Especificación de origen](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [Análisis y planificación](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
+> [Especificación de origen](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.es.md) · [Análisis y planificación](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
 > **[Norma lingüística](LANGUAGE-STANDARD.es.md)**: El inglés es el idioma de referencia, predeterminado y de respaldo. Los documentos nuevos comienzan en inglés, turco y alemán. Se conservan las versiones existentes y se completan en rondas posteriores. Si la página de destino está traducida, el enlace debe mantener el idioma del lector.
 
@@ -47,7 +47,7 @@ NextAgora es el espacio colaborativo de pensamiento e investigación de NextLife
 
 ## Arquitectura y planificación
 
-[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) define la arquitectura compartida, las responsabilidades de los módulos y sus convenciones de integración; la [especificación de NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) describe este módulo. El [repositorio de NextAgora](https://github.com/human-centered-computing/nextagora) conserva sus propios registros de investigación y debate. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) es la fuente canónica de análisis y planificación: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) y [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Una idea documentada no constituye una decisión ni autoriza la implementación.
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) define la arquitectura compartida, las responsabilidades de los módulos y sus convenciones de integración; la [especificación de NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.es.md) describe este módulo. El [repositorio de NextAgora](https://github.com/human-centered-computing/nextagora) conserva sus propios registros de investigación y debate. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) es la fuente canónica de análisis y planificación: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) y [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Una idea documentada no constituye una decisión ni autoriza la implementación.
 
 [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) (HCU) es un proyecto público e independiente de creación e investigación relacionado con NextAgora, **no un módulo de aplicación del Framework**. Los debates, las historias, los planes aprobados y los resultados verificados mantienen identidades e historiales separados. Los enlaces entre repositorios no demuestran integración operativa automática.
 

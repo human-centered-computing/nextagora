@@ -37,7 +37,7 @@
 
 > 研究資料、記事、議論、テンプレート、提案は Framework から移され、元の履歴は Framework に保持されています。研究草稿は検証済みの知見ではありません。
 >
-> [元の仕様](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [分析と計画](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
+> [元の仕様](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ja.md) · [分析と計画](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
 > **[言語標準](LANGUAGE-STANDARD.ja.md)**: 英語は正本・既定・代替の言語です。新規文書は英語、トルコ語、ドイツ語から始めます。既存の他言語版は維持し、後続の翻訳で補います。対象ページに翻訳がある場合は、読者と同じ言語へリンクします。
 
@@ -47,7 +47,7 @@ NextAgora は NextLife の共同思考・研究空間です。アイデア、構
 
 ## アーキテクチャと計画
 
-[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) は共通アーキテクチャ、モジュールの責務、連携の規約を定義し、[NextAgora 仕様](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) が本モジュールを記述します。[NextAgora リポジトリ](https://github.com/human-centered-computing/nextagora) は独自に研究・議論の記録を管理します。[NextRoadmap](https://github.com/human-centered-computing/nextroadmap) は分析と計画の正規情報源であり、[NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) と [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) を参照してください。アイデアの記録は意思決定や実装の承認ではありません。
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) は共通アーキテクチャ、モジュールの責務、連携の規約を定義し、[NextAgora 仕様](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ja.md) が本モジュールを記述します。[NextAgora リポジトリ](https://github.com/human-centered-computing/nextagora) は独自に研究・議論の記録を管理します。[NextRoadmap](https://github.com/human-centered-computing/nextroadmap) は分析と計画の正規情報源であり、[NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) と [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) を参照してください。アイデアの記録は意思決定や実装の承認ではありません。
 
 [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)（HCU）は関連する独立した公開の創作・研究プロジェクトであり、**Framework のアプリケーションモジュールではありません**。議論、物語、承認済みの計画、検証済みの成果はそれぞれ独立した記録と履歴を保持します。リポジトリ間のリンクは自動連携の実装を証明しません。
 

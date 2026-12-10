@@ -37,7 +37,7 @@
 
 > 研究资料、文章、讨论、模板和提案来自 Framework，原始历史在 Framework 中保留。研究草稿不是经过验证的研究结论。
 >
-> [原始规范](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [分析与规划](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
+> [原始规范](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.zh-CN.md) · [分析与规划](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
 > **[语言规范](LANGUAGE-STANDARD.zh-CN.md)**: 英语是权威、默认和回退语言。新文档从英语、土耳其语和德语开始。保留现有其他语言版本，并在后续翻译中补齐。如果目标文档已有译本，链接应保持读者所用语言。
 
@@ -47,7 +47,7 @@ NextAgora 是 NextLife 的协作思考和研究空间，汇集创意、结构化
 
 ## 架构与规划
 
-[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) 定义共享架构、模块职责及集成约定；[NextAgora 规范](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) 描述本模块。[NextAgora 仓库](https://github.com/human-centered-computing/nextagora) 独立维护讨论和研究记录。[NextRoadmap](https://github.com/human-centered-computing/nextroadmap) 是规范的分析和规划来源，参见 [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) 和 [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md)。记录创意并不等于作出决策或授权实施。
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) 定义共享架构、模块职责及集成约定；[NextAgora 规范](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.zh-CN.md) 描述本模块。[NextAgora 仓库](https://github.com/human-centered-computing/nextagora) 独立维护讨论和研究记录。[NextRoadmap](https://github.com/human-centered-computing/nextroadmap) 是规范的分析和规划来源，参见 [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) 和 [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md)。记录创意并不等于作出决策或授权实施。
 
 [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)（HCU）是与 NextAgora 相关的独立公开创作与研究项目，**不是 Framework 的应用模块**。讨论、故事、已批准的方案和已验证的结果各有独立标识和历史。跨仓库链接不代表已实现自动集成。
 
