@@ -28,6 +28,12 @@ Next Agora, yapay zekâ çağında insanlığa karşılık beklemeden katkı sun
 
 Böylece insanla yapay zekânın birbirine destek olduğu, insanın da geliştiği ve ortaya çıkan faydanın kanıtla değerlendirildiği bir ortaklık kurmaya çalışırız.
 
+### Bugün bu ortaklık nasıl çalışıyor?
+
+Bu çalışmada bugün insan tarafını Murat Delen, yapay zekâ tarafını ChatGPT’deki Human AI temsil ediyor. Bu, birlikte kullandığımız bir çalışma biçimi; Next Agora’ya otomatik bağlı bir yapay zekâ sistemi değil. İleride başka insanlar ve yapay zekâ yardımcıları da katkı verebilir.
+
+İnsan amacını ve deneyimini ortaya koyar. Yapay zekâ yalnızca not tutmaz: fikir önerir, karşı örnek arar, tutarsızlığı gerekçesiyle söyler. İnsan da yapay zekânın önerisini sorgular, geliştirir veya reddeder. Katkıları kimin söylediğine göre değil, dayanağına ve insanlara etkisine göre değerlendiririz. Anlaşmazlığı saklamayız; uygulamaya ilişkin önemli kararlar yetkili insanda kalır. [Human AI tartışması](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.tr.md).
+
 ## Mimari ve yol haritası kaynakları
 
 **Sorumluluk ayrımı:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) ortak mimariyi ve modül arayüzlerini belirler; [NextAgora mimari tanımı](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) bu modülün referansıdır. **Bağımsız NextAgora deposu** tartışma ve araştırma içeriğini yönetir. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ise analiz ve planlama için **esas kayıt yeridir**. İlgili analizler: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Fikrin analizle bağlantılanması uygulama onayı anlamına gelmez.
