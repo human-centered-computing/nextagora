@@ -24,6 +24,10 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 
 قد يسبب العمل حسن النية ضرراً، وقد يتضمن نهج ضار جانباً مفيداً. لا نصنّف الأشخاص أو أنظمة الذكاء الاصطناعي أو غيرها من الأنظمة على أنها خيّرة أو سيئة بالكامل. بل نسأل عن كل مساهمة: من ينتفع، ومن قد يتضرر، وما الدليل؟ نأخذ ما ينفع من دون تبنّي ما يضر أو تبريره. هدفنا شراكة محورها الإنسان، ينمو فيها الناس ويمكن التحقق من الفائدة بالأدلة.
 
+### كيف تعمل الشراكة اليوم؟
+
+يمثّل مراد ديلن الجانب البشري، ويشارك Human AI في ChatGPT بصفته مساعداً في التفكير. هذه طريقة عمل وليست تكاملاً تقنياً. لا يكتفي المساعد بالتدوين؛ بل يطرح الأفكار ويبحث عن الأمثلة المضادة ويبيّن اعتراضاته وأسبابها. يستطيع الإنسان مراجعة المقترحات وتحسينها أو رفضها. نقوّم المساهمات بأدلتها وأثرها على الناس، لا بمصدرها، ونُبقي الخلاف ظاهراً. تبقى القرارات ذات العواقب بيد الأشخاص المخوّلين. [نقاش Human AI](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.ar.md).
+
 ## المسؤوليات المعمارية ومراجع التحليل
 
 يحدد [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) البنية المشتركة و[مواصفات وحدة NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ar.md)، بينما يدير هذا المستودع المستقل النقاشات والأفكار والمقالات والمشاريع. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) هو **المرجع الأساسي للتحليل والتخطيط**: [NextAgora NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) و[Human-Centered Universe HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). HCU **مشروع إبداعي وبحثي مستقل مرتبط وليس وحدة تطبيق في Framework**. تتولى NextVoice المدخلات الفردية وNextVote المشاركة الجماعية، ويهدف NextResult إلى تقييم الأثر الإنساني الحقيقي. تبقى سجلات النقاش والقصة والخطة والأدلة منفصلة. **هذه المراجع لا تثبت تكاملاً آلياً عاملاً ولا تمنح الإذن بالتنفيذ.**
