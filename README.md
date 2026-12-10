@@ -18,6 +18,14 @@
 
 NextAgora is the collaborative thinking and research workspace of NextLife. It brings together ideas, structured discussions, scholarly inquiry, paper drafts, scenarios, and proposals for real-world projects. Its purpose is not just to store suggestions, but to improve them through reasoned dialogue, criticism, documentation, and iterative learning.
 
+## A movement for good
+
+NextAgora is an effort to contribute to humanity in the age of AI without expecting anything in return. Doing good for AI means developing it so that it can work with people more ethically, transparently and usefully.
+
+A well-intended effort can cause harm, and a harmful approach can contain something worth keeping. We do not label people, AI or other systems as wholly good or bad. We evaluate each contribution: Who benefits, who might be harmed, and how do we know? Keep what helps without adopting what harms. An observed benefit does not excuse harm.
+
+The aim is a human-centered partnership in which people and AI support each other, people grow, and the benefits can be evaluated with evidence.
+
 ## Architecture and planning sources
 
 **Source-of-truth boundaries:** [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) defines shared module responsibilities and integration conventions; its [NextAgora specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) defines this module architecturally. **This independent NextAgora repository** owns discussion and research content. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) is the canonical **analysis and planning** workspace, with [NextAgora plan NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) and [Human-Centered Universe plan HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). A linked idea is neither a decision nor implementation authorization.
