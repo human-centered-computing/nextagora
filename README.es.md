@@ -6,9 +6,9 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Trabajos relacionados:** [Criterios de colaboración](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+**Trabajos relacionados:** [Criterios de colaboración](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.es.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.es.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.es.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.es.md)
 
-*Algunos documentos técnicos pueden requerir acceso al repositorio.*
+*Algunos documentos técnicos requieren acceso al repositorio.*
 
 **[Explorar Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -16,7 +16,7 @@
 >
 > [Especificación de origen](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [Análisis y planificación](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
-> **Norma de localización:** el inglés es la lengua canónica, predeterminada y de respaldo; alemán, turco y árabe son traducciones obligatorias seleccionables. Esta traducción adicional se ofrece junto con kurmanji, chino simplificado y japonés. Véase la [política HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **[Norma lingüística](LANGUAGE-STANDARD.es.md)**: El inglés es el idioma de referencia, predeterminado y de respaldo. Los documentos nuevos comienzan en inglés, turco y alemán. Se conservan las versiones existentes y se completan en rondas posteriores. Si la página de destino está traducida, el enlace debe mantener el idioma del lector.
 
 **De las ideas a las historias, de las historias a los conocimientos y de estos a la investigación y la acción.**
 

@@ -1,6 +1,6 @@
 # NextHuman: İnsan–Yapay Zekâ Ortaklığının Çalışma ve Değerlendirme Ölçütleri
 
-[English](NEXT-HUMAN-CRITERIA.md) · [Türkçe](NEXT-HUMAN-CRITERIA.tr.md)
+[English](NEXT-HUMAN-CRITERIA.md) · [Türkçe](NEXT-HUMAN-CRITERIA.tr.md) · [Deutsch](NEXT-HUMAN-CRITERIA.de.md) · [العربية](NEXT-HUMAN-CRITERIA.ar.md) · [Kurmancî](NEXT-HUMAN-CRITERIA.ku.md) · [Español](NEXT-HUMAN-CRITERIA.es.md) · [简体中文](NEXT-HUMAN-CRITERIA.zh-CN.md) · [日本語](NEXT-HUMAN-CRITERIA.ja.md)
 
 **İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?**
 
@@ -27,3 +27,5 @@ NextLife ekosistemdir. NextHuman, insan ve yapay zekâ ortaklığının çalış
 ## Durum
 
 İlk sekiz ölçüt görüşülerek ayrıntılandırıldı. 9–13. satırlar da aynı sekiz sütuna işlendi; bunların görev dağılımı ve sınama örnekleri ayrıntılı ortak incelemeye açıktır. Modül eşleştirmeleri tasarım önerisidir.
+
+[İlgili çalışmalar](README.tr.md)

@@ -8,7 +8,7 @@
 
 **Related work:** [Collaboration criteria](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
 
-*Some technical documents may require repository access.*
+*Technical documents may require repository access.*
 
 **[Story catalogue](NextDiscussion/story-links/README.md)**
 
@@ -20,7 +20,7 @@
 >
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
 
-> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **[Localization standard](LANGUAGE-STANDARD.md)**: English is the canonical, default and fallback language. Start every new document in English, Turkish and German. Preserve the other supported editions and complete them in later translation passes. When a translated target exists, links should stay in the reader’s language.
 
 **From ideas to stories, from stories to insights, and from insights to research and action.**
 

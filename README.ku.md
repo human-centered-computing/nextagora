@@ -6,9 +6,9 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**Xebatên têkildar:** [Pîvanên hevkariyê](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+**Xebatên têkildar:** [Pîvanên hevkariyê](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ku.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ku.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ku.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ku.md)
 
-*Dibe ku ji bo hin belgeyên teknîk destûra gihîştinê pêwîst be.*
+*Dibe ku hin belgeyên teknîk destûra gihîştinê bixwazin.*
 
 **[Human-Centered Universe keşif bike](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -16,7 +16,7 @@
 >
 > [Taybetmendiyên çavkaniyê](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [Analîz û plansazî](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
-> **Standardê herêmîkirinê:** Îngilîzî zimanê bingehîn, standard û yê cîgir e; Almanî, Tirkî û Erebî wergerên pêwîst û hilbijartbar in. Kurmancî, Spanî, Çîniya hêsankirî û Japonî wergerên zêde ne. Binêre [polîtîkaya HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **[Standardê ziman](LANGUAGE-STANDARD.ku.md)**: Îngilîzî zimanê sereke, standard û cîgir e. Her belgeya nû bi îngilîzî, tirkî û almanî dest pê dike. Wergerên din ên heyî tên parastin û di gavên paşîn de temam dibin. Ger rûpela armanc wergerandî be, girêdan bi zimanê xwendevan dimîne.
 
 **Ji ramanan ber bi çîrokan, ji çîrokan ber bi têgihiştinê, ji têgihiştinê ber bi lêkolîn û çalakiyê.**
 

@@ -20,7 +20,7 @@
 >
 > [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
 
-> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **[Dil standardı](LANGUAGE-STANDARD.tr.md)**: İngilizce kaynak, ana ve varsayılan dildir; çeviri yoksa İngilizceye dönülür. Her yeni belgeyi İngilizce, Türkçe ve Almanca ile başlatın. Mevcut diğer dil sürümlerini koruyun ve sonraki çeviri turunda tamamlayın. Hedef belgenin çevirisi varsa bağlantı okurun dilinde kalmalıdır.
 
 **Fikirden hikâyeye, hikâyeden çıkarıma; çıkarımdan araştırmaya ve uygulamaya.**
 

@@ -1,6 +1,6 @@
 # NextHuman: Principles and evaluation criteria for human–AI collaboration
 
-[English](NEXT-HUMAN-CRITERIA.md) · [Türkçe](NEXT-HUMAN-CRITERIA.tr.md)
+[English](NEXT-HUMAN-CRITERIA.md) · [Türkçe](NEXT-HUMAN-CRITERIA.tr.md) · [Deutsch](NEXT-HUMAN-CRITERIA.de.md) · [العربية](NEXT-HUMAN-CRITERIA.ar.md) · [Kurmancî](NEXT-HUMAN-CRITERIA.ku.md) · [Español](NEXT-HUMAN-CRITERIA.es.md) · [简体中文](NEXT-HUMAN-CRITERIA.zh-CN.md) · [日本語](NEXT-HUMAN-CRITERIA.ja.md)
 
 **How should people and AI work together while keeping people at the center?**
 
@@ -27,3 +27,5 @@ NextLife is the ecosystem. NextHuman frames how human–AI collaboration works a
 ## Status
 
 The first eight criteria have been discussed in detail. Rows 9–13 now use the same eight columns, but their role assignments and test examples remain open for detailed joint review. Module mappings are design proposals.
+
+[Related work](README.md)

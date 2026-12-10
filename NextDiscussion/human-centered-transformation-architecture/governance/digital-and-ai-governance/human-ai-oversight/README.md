@@ -2,9 +2,11 @@
 
 Human AI means human-centered AI. Its purpose is to benefit people and humanity, shown through measured outcomes, including who benefits and who bears new burdens. Completing a task is not evidence of benefit.
 
-**Related work:** [Collaboration criteria](NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+## Related work · NextHuman / NextHumanAI / NextAI
 
-*Some technical documents may require repository access.*
+[Collaboration criteria](NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+
+*Technical documents may require repository access.*
 
 ## NextHuman collaboration criteria
 
@@ -25,7 +27,7 @@ Open questions: Which tasks cannot safely be delegated? What independent evidenc
 ---
 
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Parent topic](../README.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Parent topic](../README.md)
 
 **Status:** Open NextAgora discussion for NextHuman. Proposed safeguards, not deployed functionality or implementation approval.
 

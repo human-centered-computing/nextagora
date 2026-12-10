@@ -6,9 +6,9 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**أعمال ذات صلة:** [معايير التعاون](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+**أعمال ذات صلة:** [معايير التعاون](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ar.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ar.md)
 
-*قد تتطلب بعض الوثائق التقنية صلاحية الوصول.*
+*قد تتطلب بعض الوثائق التقنية صلاحية الوصول إلى المستودع.*
 
 **[فهرس روابط القصص](NextDiscussion/story-links/README.ar.md)**
 
@@ -20,7 +20,7 @@
 >
 > [المواصفات المصدرية](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ar.md) · [التخطيط والتحليل](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAgora)
 
-> **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **[معيار اللغة](LANGUAGE-STANDARD.ar.md)**: الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية. تبدأ الوثائق الجديدة بالإنجليزية والتركية والألمانية. تُحفظ النسخ الأخرى وتُستكمل في جولات الترجمة اللاحقة. إذا كانت الصفحة المقصودة مترجمة، يظل الرابط بلغة القارئ.
 
 **من الأفكار إلى القصص، ومن القصص إلى الرؤى، ومن الرؤى إلى البحث والعمل.**
 

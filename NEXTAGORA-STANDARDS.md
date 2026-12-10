@@ -1,6 +1,6 @@
 # NextAgora Standards
 
-- [Language standard](LANGUAGE-STANDARD.md): English names and default text; Turkish, German and Arabic translations in the same topic folder.
+- [Language standard](LANGUAGE-STANDARD.md): English is canonical and default; start with English, Turkish and German. Maintain other supported editions in later translation passes and keep links in the same language when available.
 - Use the same stable English topic slug when a topic has records in more than one workspace. Existing nested paths are preserved. Connect all records with relative links; do not duplicate their contents.
 - **Next Discussion:** the question, debate and objections; link to the recorded claim. **Next Research:** reviews and evidence that support or challenge claims. **[Next Ideas](NextIdeas/README.md):** proposals, philosophical positions and claims with or without evidence. Keep type and evidence status distinct.
 - **Next Article, Next Roadmap, Next Project:** real article preparation, preliminary analysis or a project candidate respectively. Create a topic folder there only if that output exists. An empty folder, transfer, or decision is not required.

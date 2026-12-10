@@ -2,7 +2,9 @@
 
 Human AI, yani insan merkezli yapay zekâ, insana ve insanlığa fayda sağlamayı amaçlar. Ölçütü görev sayısı değil, **kimin hayatında neyin iyileştiği ve bunu hangi sonuçla gösterebildiğimizdir.** Yeni yükler ve zararlar da değerlendirmeye dahildir.
 
-**İlgili çalışmalar:** [İş birliği ölçütleri](NEXT-HUMAN-CRITERIA.tr.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.tr.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.tr.md)
+## İlgili çalışmalar · NextHuman / NextHumanAI / NextAI
+
+[İş birliği ölçütleri](NEXT-HUMAN-CRITERIA.tr.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.tr.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.tr.md)
 
 *Bazı teknik belgeler depo erişimi gerektirebilir.*
 
@@ -27,7 +29,7 @@ Human AI, yani insan merkezli yapay zekâ, insana ve insanlığa fayda sağlamay
 ---
 
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Üst konu](../README.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Üst konu](../README.md)
 
 **Durum:** NextHuman için açık NextAgora tartışması. Bu bir tasarım önerisidir; devreye alınmış bir özellik veya uygulama onayı değildir.
 

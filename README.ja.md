@@ -6,7 +6,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**関連資料:** [協働の評価基準](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+**関連資料:** [協働の評価基準](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ja.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ja.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ja.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ja.md)
 
 *技術文書によってはリポジトリへのアクセス権が必要です。*
 
@@ -16,7 +16,7 @@
 >
 > [元の仕様](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [分析と計画](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
-> **ローカライズ基準：** 英語は正規・既定・フォールバック言語です。ドイツ語、トルコ語、アラビア語は必須の選択可能な翻訳です。日本語はクルマンジー語、スペイン語、簡体字中国語とともに追加翻訳として提供されます。[HCC ポリシー](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design) を参照してください。
+> **[言語標準](LANGUAGE-STANDARD.ja.md)**: 英語は正本・既定・代替の言語です。新規文書は英語、トルコ語、ドイツ語から始めます。既存の他言語版は維持し、後続の翻訳で補います。対象ページに翻訳がある場合は、読者と同じ言語へリンクします。
 
 **アイデアから物語へ、物語から洞察へ、洞察から研究と行動へ。**
 

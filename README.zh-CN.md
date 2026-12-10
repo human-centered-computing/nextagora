@@ -6,9 +6,9 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**相关工作:** [协作标准](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
+**相关工作:** [协作标准](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.zh-CN.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.zh-CN.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.zh-CN.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.zh-CN.md)
 
-*部分技术文档可能需要仓库访问权限。*
+*技术文档可能需要仓库访问权限。*
 
 **[探索 Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/)**
 
@@ -16,7 +16,7 @@
 >
 > [原始规范](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) · [分析与规划](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md)
 
-> **本地化标准：** 英语是规范、默认和后备语言；德语、土耳其语和阿拉伯语是必需的可选译本。本简体中文译本与库尔德语（库尔曼吉）、西班牙语和日语译本共同作为补充。参见 [HCC 政策](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design)。
+> **[语言规范](LANGUAGE-STANDARD.zh-CN.md)**: 英语是权威、默认和回退语言。新文档从英语、土耳其语和德语开始。保留现有其他语言版本，并在后续翻译中补齐。如果目标文档已有译本，链接应保持读者所用语言。
 
 **从创意到故事，从故事到洞见，从洞见到研究和行动。**
 

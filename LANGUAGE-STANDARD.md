@@ -1,14 +1,18 @@
-# NextAgora language standard
+# Next Agora · Localization standard
 
-English is the default, canonical and fallback language. Use English for folder names, file base names, stable topic IDs and slugs, and default navigation labels and headings. Preserve established module paths and existing links. For new topics use a short, stable English slug such as `measuring-human-contribution`. Do not create separate folders for translations.
+[English](LANGUAGE-STANDARD.md) · [Türkçe](LANGUAGE-STANDARD.tr.md) · [Deutsch](LANGUAGE-STANDARD.de.md) · [العربية](LANGUAGE-STANDARD.ar.md) · [Kurmancî](LANGUAGE-STANDARD.ku.md) · [Español](LANGUAGE-STANDARD.es.md) · [简体中文](LANGUAGE-STANDARD.zh-CN.md) · [日本語](LANGUAGE-STANDARD.ja.md)
 
-| Language | Topic entry file | Role |
-| --- | --- | --- |
-| English | `README.md` | Canonical source and default |
-| Turkish | `README.tr.md` | Translation |
-| German | `README.de.md` | Translation |
-| Arabic | `README.ar.md` | Translation |
+English is the canonical, default and fallback language. Start every new document in English, Turkish and German. Preserve the other supported editions and complete them in later translation passes. When a translated target exists, links should stay in the reader’s language.
 
-Keep the four files side by side; each links to the other versions. Translate descriptions, headings and discussion summaries without translating paths or IDs. Readers may contribute in any supported language; link translated summaries to the same topic and retain the original contribution. Update or flag stale translations when the English source changes; if a translation is not available yet, link to English rather than creating an independent record. Existing additional languages may remain.
+| Language | Role |
+| --- | --- |
+| English | Canonical source, default and fallback |
+| Turkish | Required for first publication |
+| German | Required for first publication |
+| Arabic, Kurmanji, Spanish, Simplified Chinese, Japanese | Preserved; complete in subsequent translation passes |
 
-Before merging a new topic, check the English source, the three translations, the language links and the matching topic status. For future rendered views support right-to-left reading for Arabic without mirroring GitHub paths.
+Keep stable English topic slugs and file base names; use language suffixes beside the canonical file, not separate topic folders. When the English source changes, keep existing translations, update them or mark them as stale. If a same-language target does not exist yet, clearly label any English fallback. These are documentation and publishing defaults; existing application-language settings are not changed.
+
+[NextLife](https://github.com/human-centered-computing/nextlife/blob/main/docs/LOCALIZATION.md)
+
+Contributors may submit ideas in any supported language. Keep the original contribution and link translated summaries to the same topic. Before merging a new topic, check all three initial versions, their navigation, and topic status. Preserve established paths and support right-to-left reading for Arabic without changing repository paths.
