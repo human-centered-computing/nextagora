@@ -8,4 +8,4 @@ Den bisherigen Informationsweg mit einem verständlichen Leitfaden vergleichen, 
 
 Richtige Erstvermittlung, Zeit bis zu hilfreicher Beratung, unnötige Weiterleitungen, Abbrüche und Zugangsbarrieren messen. Fehlende Angebote separat dokumentieren. KI darf geprüfte Hinweise erklären, aber nicht über Ansprüche entscheiden, Personen bewerten oder Zugang sperren. Keine Zusage für einen Pilotversuch.
 
-[Quellenübersicht (Englisch)](SOURCE-REVIEW.md) · [Übergeordnetes Thema](../README.de.md)
+[Quellenübersicht](SOURCE-REVIEW.de.md) · [Übergeordnetes Thema](../README.de.md)

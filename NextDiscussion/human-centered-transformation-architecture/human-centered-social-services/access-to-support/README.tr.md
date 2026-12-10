@@ -8,4 +8,4 @@ Mevcut bilgi arama yolunu, telefonla ve yüz yüze seçenekleri de gösteren sad
 
 İlk yönlendirmenin doğruluğunu, işe yarayan insan desteğine ulaşma süresini, gereksiz aktarmaları ve vazgeçme noktalarını ölçelim. Erişim engeli yaşayanların sonuçlarını ayrıca değerlendirelim. Rehberin çözemediği hizmet eksiklerini ayrı kaydedelim. Yapay zekâ doğrulanmış rehberi açıklasın veya belirsiz yönlendirmeyi işaretlesin; hak sahipliği kararı vermesin, kişileri puanlamasın, erişimi engellemesin. Henüz hizmet, yer veya kurumla pilot taahhüdü yok.
 
-[Kaynak incelemesi (İngilizce)](SOURCE-REVIEW.md) · [Üst konu](../README.tr.md)
+[Kaynak incelemesi](SOURCE-REVIEW.tr.md) · [Üst konu](../README.tr.md)
