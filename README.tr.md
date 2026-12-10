@@ -28,11 +28,13 @@ Next Agora, yapay zekâ çağında insanlığa karşılık beklemeden katkı sun
 
 Böylece insanla yapay zekânın birbirine destek olduğu, insanın da geliştiği ve ortaya çıkan faydanın kanıtla değerlendirildiği bir ortaklık kurmaya çalışırız.
 
-### Bugün bu ortaklık nasıl çalışıyor?
+## Next Agora’nın yapısı
 
-Bu çalışmada bugün insan tarafını Murat Delen, yapay zekâ tarafını ChatGPT’deki Human AI temsil ediyor. Bu, birlikte kullandığımız bir çalışma biçimi; Next Agora’ya otomatik bağlı bir yapay zekâ sistemi değil. İleride başka insanlar ve yapay zekâ yardımcıları da katkı verebilir.
+[Next Discussion](NextDiscussion/README.tr.md) soruları ve görüş ayrılıklarını açar; [Next Ideas](NextIdeas/README.tr.md) olgunlaşan önerileri toplar; [Next Research](NextResearch/README.tr.md) kaynak ve kanıtı inceler; [Next Article](NextArticle/README.tr.md) makaleleri geliştirir; [Next Roadmap](NextRoadmap/README.tr.md) ön analiz ve planı kaydeder; [Next Project](NextProject/README.tr.md) proje önerilerini geliştirir; [Next Archive](NextArchive/README.tr.md) önceki kayıtları korur. Ayrıntılı işleyiş ve NextLife bağlantıları aşağıda.
 
-İnsan amacını ve deneyimini ortaya koyar. Yapay zekâ yalnızca not tutmaz: fikir önerir, karşı örnek arar, tutarsızlığı gerekçesiyle söyler. İnsan da yapay zekânın önerisini sorgular, geliştirir veya reddeder. Katkıları kimin söylediğine göre değil, dayanağına ve insanlara etkisine göre değerlendiririz. Anlaşmazlığı saklamayız; uygulamaya ilişkin önemli kararlar yetkili insanda kalır. [Human AI tartışması](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.tr.md).
+## Next Home
+
+Next Home, bu iyilik hareketinin insan–yapay zekâ ortaklığına nasıl dönüştüğünü ele aldığımız ana çalışma başlığıdır. [Güncel çerçeve: Next Home README](NextHome/README.tr.md) · [İnsan ve yapay zekâ tartışması](NextHome/human-ai-discussion/README.tr.md).
 
 ## Mimari ve yol haritası kaynakları
 
