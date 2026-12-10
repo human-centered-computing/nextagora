@@ -1,10 +1,29 @@
 # NextAgora
 
+**وحدة NextLife.**
+
+**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![يتناقش الناس في وسط ساحة حجرية مفتوحة، وتتحول الخيوط المضيئة إلى دائرة منسوجة مفتوحة.](assets/nextagora-open-circle.webp)
 
 *يولد سؤال في العتمة. ينسج الناس أفكارهم وجهدهم معًا، ويمثّل الضوء الأزرق في الخيوط مساهمة الذكاء الاصطناعي. وتبقى الدائرة مفتوحة لأصوات جديدة.*
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## الدور في NextLife
+
+مساحة مفتوحة لمناقشة الأفكار واختبارها وتحسينها قبل التخطيط.
+
+## الوحدات ذات الصلة
+
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.ar.md) · يحدد معايير التعاون بين الإنسان والذكاء الاصطناعي ومعايير تقييمه.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.ar.md) · يجمع الملاحظات الفردية والتجارب المعيشة ويتابعها.
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.ar.md) · يوثّق القواعد الأخلاقية وتدابير الحماية التي يحددها أشخاص مخوّلون.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.ar.md) · يعرض النتائج المعتمدة مع حماية التفاصيل الخاصة.
+
+## الوثائق الحالية
+
+
+
+
 
 **أعمال ذات صلة:** [معايير التعاون](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ar.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ar.md)
 

@@ -1,10 +1,29 @@
 # NextAgora
 
+**NextLife-Modul.**
+
+**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![Menschen diskutieren im Zentrum eines offenen Steinplatzes; leuchtende Fäden bilden einen offenen gewebten Kreis.](assets/nextagora-open-circle.webp)
 
 *Im Dunkeln entsteht eine Frage. Menschen bringen ihre Ideen und ihre Arbeit ein; das blaue Licht im Gewebe steht für den Beitrag der KI. Der Kreis bleibt offen für neue Stimmen.*
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## Rolle in NextLife
+
+Offener Raum, um Ideen vor der Planung zu diskutieren, zu prüfen und zu verbessern.
+
+## Zugehörige Module
+
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.de.md) · Legt die Kriterien für die Zusammenarbeit zwischen Mensch und KI und für deren Bewertung fest.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.de.md) · Sammelt individuelle Rückmeldungen und persönliche Erfahrungen und verfolgt sie weiter.
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) · Dokumentiert die von befugten Personen festgelegten ethischen Regeln und Schutzmaßnahmen.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.de.md) · Berichtet über freigegebene Erkenntnisse, ohne vertrauliche Details offenzulegen.
+
+## Vorhandene Dokumentation
+
+
+
+
 
 **Verwandte Arbeiten:** [Kriterien für die Zusammenarbeit](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.de.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.de.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.de.md)
 

@@ -1,10 +1,29 @@
 # NextAgora
 
+**NextLife module.**
+
+**Read in:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![People discuss ideas in the center of an open stone square; illuminated threads run from the dark into a woven circle.](assets/nextagora-open-circle.webp)
 
 *One question starts in the dark. People bring their ideas and work to the weave; the blue light in the threads is AI’s contribution. The circle stays open for anyone who wants to speak.*
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## Role in NextLife
+
+Open place to debate, test and improve ideas before planning.
+
+## Related modules
+
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.md) · Defines human–AI collaboration and its evaluation criteria.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.md) · Collects individual feedback and lived experience and tracks follow-up.
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · Documents ethical rules and safeguards set by authorized people.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.md) · Reports approved findings while protecting private details.
+
+## Existing documentation
+
+
+
+
 
 **Related work:** [Collaboration criteria](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.md)
 

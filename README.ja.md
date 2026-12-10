@@ -1,10 +1,33 @@
 # NextAgora
 
+**NextLifeモジュール.**
+
+**言語を選ぶ:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![開かれた石畳の広場の中心で人々が語り合い、暗がりから伸びる光る糸が開いた輪を織りなしている。](assets/nextagora-open-circle.webp)
 
 *暗がりから一つの問いが生まれます。人々の考えと努力が織り込まれ、糸の青い光がAIの貢献を表します。輪は新しい声を迎えるために開かれています。*
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## NextLifeにおける役割
+
+計画を立てる前に、アイデアを議論し、検証し、改善するための開かれた場。
+
+![NextAgora · モジュール関連図](assets/module-relationships.shared.svg)
+
+*図は設計上の関係を示すもので、連携の稼働を示すものではありません。*
+
+## 関連モジュール
+
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.ja.md) · 人とAIの協働のあり方と、その評価基準を定める。
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.ja.md) · 一人ひとりの意見や実体験を集め、その後も対応を追う。
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.ja.md) · 権限を持つ人が定めた倫理規則と保護措置を文書化する。
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.ja.md) · 非公開の詳細を保護しながら、承認された調査結果を報告する。
+
+## 既存の文書
+
+
+
+
 
 **関連資料:** [協働の評価基準](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ja.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ja.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ja.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ja.md)
 

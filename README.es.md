@@ -1,10 +1,33 @@
 # NextAgora
 
+**Módulo de NextLife.**
+
+**Elegir idioma:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![Varias personas conversan en el centro de una plaza abierta; hilos luminosos forman un círculo tejido abierto.](assets/nextagora-open-circle.webp)
 
 *En la oscuridad nace una pregunta. Las personas tejen sus ideas y su trabajo; la luz azul en los hilos representa el aporte de la IA. El círculo queda abierto a nuevas voces.*
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+## Función en NextLife
+
+Espacio abierto para debatir, poner a prueba y mejorar ideas antes de planificar.
+
+![NextAgora · Diagrama de relaciones del módulo](assets/module-relationships.shared.svg)
+
+*El diagrama muestra relaciones de diseño, no una integración operativa.*
+
+## Módulos relacionados
+
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.es.md) · Define la colaboración entre las personas y la IA y los criterios para evaluarla.
+- [NextVoice](https://github.com/human-centered-computing/nextvoice/blob/main/README.es.md) · Recoge y da seguimiento a las opiniones individuales y las experiencias vividas.
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.es.md) · Documenta las normas éticas y las salvaguardas establecidas por las personas autorizadas.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.es.md) · Comunica los hallazgos aprobados y protege los detalles privados.
+
+## Documentación existente
+
+
+
+
 
 **Trabajos relacionados:** [Criterios de colaboración](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.es.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.es.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.es.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.es.md)
 
