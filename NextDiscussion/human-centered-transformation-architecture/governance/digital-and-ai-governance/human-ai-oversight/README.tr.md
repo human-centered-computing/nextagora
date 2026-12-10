@@ -2,6 +2,10 @@
 
 Human AI, yani insan merkezli yapay zekâ, insana ve insanlığa fayda sağlamayı amaçlar. Ölçütü görev sayısı değil, **kimin hayatında neyin iyileştiği ve bunu hangi sonuçla gösterebildiğimizdir.** Yeni yükler ve zararlar da değerlendirmeye dahildir.
 
+## NextHuman ortaklık ölçütleri
+
+**İnsan ve yapay zekâ, insanı merkeze alarak nasıl birlikte çalışmalı?** Ölçütler NextHuman’a aittir; modelin yanı sıra insan rollerini, kararları ve insana etkisini de değerlendirir. NextHumanAI bu ortaklığa destek veren tasarımdır. [Çalışma ve değerlendirme tablosu](NEXT-HUMAN-CRITERIA.tr.md).
+
 ## Alt soru: Kapalı kutu yapay zekâları kullanabilir miyiz?
 
 Öncelik, işleyişi incelenebilir bir Human AI çekirdeği oluşturmaktır. ChatGPT, Gemini, Claude ve yerel modeller yardımcı olabilir. Ancak sınırlarına kendiliğinden uyacaklarını, geçerli kanıt sunacaklarını, bilinçli onay alacaklarını veya fayda üreteceklerini varsayamayız. Öneri: Yetkiyi yardımcı modelin dışında uygulayan, iddiayı kaynağa, işlemi doğrulama kaydına, faydayı ölçülen sonuca bağlayan açıklanabilir bir üst katman. İnsan, önemli bir işlemde karar için gerekli özeti görür; onaylar, reddeder, düzeltme ister veya erteler. Amaç onay almak değil, bilinçli kararı mümkün kılmaktır.

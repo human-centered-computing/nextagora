@@ -2,6 +2,10 @@
 
 Human AI means human-centered AI. Its purpose is to benefit people and humanity, shown through measured outcomes, including who benefits and who bears new burdens. Completing a task is not evidence of benefit.
 
+## NextHuman collaboration criteria
+
+**How should people and AI work together while keeping people at the center?** NextHuman evaluates the partnership, including human roles, decisions and actual human outcomes. NextHumanAI is the specialized AI design that supports the partnership. [Working and evaluation criteria](NEXT-HUMAN-CRITERIA.md).
+
 ## Can an opaque model help?
 
 Build an inspectable core first. ChatGPT, Gemini, Claude and local models can assist, but their compliance, evidence, approval requests and human impact cannot be assumed. Enforce authority outside the helper, verify claims against sources and actions against receipts or resulting state, and measure benefit separately. Ask for informed human approval without flooding the reviewer. The supervisor makes its own rules and decisions inspectable; it does not make helpers internally explainable.
