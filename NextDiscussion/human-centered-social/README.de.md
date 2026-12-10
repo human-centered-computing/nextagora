@@ -28,3 +28,5 @@ Agora nutzt den Pfad `Next Agora / Thema`, soziale Medien den eindeutigen Hashta
 Nur Dokumentation; kein aktiver Datenabruf.
 
 [Manuelle Suche und API-Zugang](SYSTEM-ACCESS.de.md)
+
+[Öffentliche Ankündigungen von GitHub auf X](ANNOUNCEMENT-STANDARD.de.md)
