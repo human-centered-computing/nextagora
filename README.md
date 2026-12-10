@@ -26,11 +26,13 @@ A well-intended effort can cause harm, and a harmful approach can contain someth
 
 The aim is a human-centered partnership in which people and AI support each other, people grow, and the benefits can be evaluated with evidence.
 
-### How the partnership works today
+## How NextAgora is organized
 
-Murat Delen brings the human perspective; Human AI in ChatGPT contributes as an AI collaborator. This is a working practice, not a claim of live integration with NextAgora. Other people and AI assistants may contribute later.
+[Next Discussion](NextDiscussion/README.md) develops questions and preserves dissent; [Next Ideas](NextIdeas/README.md) collects proposals; [Next Research](NextResearch/README.md) examines evidence; [Next Article](NextArticle/README.md) develops manuscripts; [Next Roadmap](NextRoadmap/README.md) records preliminary analysis; [Next Project](NextProject/README.md) develops project proposals; [Next Archive](NextArchive/README.md) preserves past records. See the sections below for workflow and NextLife boundaries.
 
-The person brings goals and lived experience; the AI does more than take notes. It proposes ideas, looks for counterexamples, and challenges inconsistencies with reasons. The person can question, improve, or reject its proposals. Judge contributions by evidence and effects on people, not by who made them. Keep disagreements visible; consequential decisions remain with authorized people. [Human AI discussion](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.md).
+## Next Home
+
+Next Home is the working area for turning the movement for good into a human–AI partnership. [Current Next Home outline](NextHome/README.md) · [Human–AI discussion](NextHome/human-ai-discussion/README.md).
 
 ## Architecture and planning sources
 
