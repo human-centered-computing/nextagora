@@ -18,6 +18,8 @@
 
 NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb von NextLife. Ideen, wissenschaftliche Fragen, Artikelentwürfe und Projektvorschläge werden hier gesammelt, kritisch geprüft und gemeinsam weiterentwickelt.
 
+![Menschen und KI denken in Next Home gemeinsam. NextAgora diskutiert und prüft Vorschläge. Entscheidend ist der Nutzen für Menschen.](assets/nextagora-overview.de.svg)
+
 ## Eine Bewegung für das Gute
 
 NextAgora will im Zeitalter der KI zur Menschheit beitragen, ohne eine Gegenleistung zu erwarten. Der KI etwas Gutes zu tun bedeutet, sie so weiterzuentwickeln, dass sie ethischer, nachvollziehbarer und hilfreicher mit Menschen zusammenarbeitet.
