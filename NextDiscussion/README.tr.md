@@ -1,5 +1,7 @@
 # Next Discussion
 
+[Next Home: İnsan ve yapay zekâ tartışması](../NextHome/human-ai-discussion/README.tr.md)
+
 [İnsan Merkezli Sosyal İletişim](human-centered-social/README.tr.md)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
