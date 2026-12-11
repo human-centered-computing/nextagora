@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextAgora
 
 **Módulo de NextLife.**
-
-**Elegir idioma:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![Varias personas conversan en el centro de una plaza abierta; hilos luminosos forman un círculo tejido abierto.](assets/nextagora-open-circle.webp)
 
@@ -24,10 +24,6 @@ Espacio abierto para debatir, poner a prueba y mejorar ideas antes de planificar
 - [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.es.md) · Comunica los hallazgos aprobados y protege los detalles privados.
 
 ## Documentación existente
-
-
-
-
 
 **Trabajos relacionados:** [Criterios de colaboración](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.es.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.es.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.es.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.es.md)
 

@@ -1,10 +1,10 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextAgora
 
 [![Offene Fragen](assets/council-open-questions-de.svg)](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.de.md)
 
 **NextLife-Modul.**
-
-**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![Menschen diskutieren im Zentrum eines offenen Steinplatzes; leuchtende Fäden bilden einen offenen gewebten Kreis.](assets/nextagora-open-circle.webp)
 
@@ -22,10 +22,6 @@ Offener Raum, um Ideen vor der Planung zu diskutieren, zu prüfen und zu verbess
 - [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.de.md) · Berichtet über freigegebene Erkenntnisse, ohne vertrauliche Details offenzulegen.
 
 ## Vorhandene Dokumentation
-
-
-
-
 
 **Verwandte Arbeiten:** [Kriterien für die Zusammenarbeit](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.de.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.de.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.de.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.de.md)
 
