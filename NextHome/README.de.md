@@ -11,3 +11,5 @@ Next Home ist der Arbeitsbereich von NextAgora für die Zusammenarbeit von Mensc
 [Diskussionsprotokolle](DiscussionRecord/README.de.md) hält Erstbeiträge, Erwiderungen, Belege und Änderungen fest; das Thema bleibt ein eigener Eintrag.
 
 - [NH-001 · Menschenzentrierte Transformationsarchitektur im KI-Zeitalter: Ein Diskussionsmodell mit drei Zentren für die Mensch-KI-Zusammenarbeit](Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.de.md)
+
+- [NextHumanAI · NextAgora-Rollenkarte](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.de.md)

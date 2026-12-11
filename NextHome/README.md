@@ -28,3 +28,5 @@ Update this overview when the discussion changes the agreed framing; preserve th
 [Discussion records](DiscussionRecord/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
 
 - [NH-001 · Human-Centered Transformation Architecture in the Age of AI: A Three-Center Deliberation Model for Human–AI Collaboration](Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.md)
+
+- [NextHumanAI · NextAgora role card](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)

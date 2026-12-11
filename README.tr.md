@@ -187,3 +187,5 @@ Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çe
 - [`NextRoadmap/`](NextRoadmap/README.tr.md)
 
 - [NextLife’ın İnsan Konseyi: açık tasarım soruları](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.tr.md)
+
+- [NextHumanAI · NextAgora görev kartı](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.tr.md)

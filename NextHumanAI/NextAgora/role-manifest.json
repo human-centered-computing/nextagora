@@ -1,0 +1,26 @@
+{
+  "id": "NextHumanAI/NextAgora",
+  "revision": "1.0",
+  "canonicalLanguage": "en",
+  "languages": [
+    "en",
+    "tr",
+    "de"
+  ],
+  "roleCard": "README.md",
+  "availableCenters": [
+    "LightCenter",
+    "DarkCenter",
+    "HumanCenter"
+  ],
+  "topicIndex": "../../NextHome/Topics/README.md",
+  "discussionProtocol": "../../NextHome/DISCUSSION-PROTOCOL.md",
+  "contributionSchema": "../../NextHome/Topics/contribution.schema.json",
+  "readinessRules": "../../NextHome/DiscussionRecord/READINESS.md",
+  "defaultMode": "draft_only",
+  "accessRequiredForWrites": true,
+  "requiresHumanDecisionOnExactRevision": true,
+  "allowsAutomaticPublication": false,
+  "roundLimit": 100,
+  "acceptanceFixture": "AcceptanceTests/fixture.json"
+}

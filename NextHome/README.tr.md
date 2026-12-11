@@ -32,3 +32,5 @@ Bir görüş netleştiğinde bu README’de özetini ve kaynak tartışmasını 
 [Tartışma kayıtları](DiscussionRecord/README.tr.md) ilk görüşleri, karşılıklı yanıtları, kanıtları ve görüş değişikliklerini tutar. Konu kaydı ayrı kalır.
 
 - [NH-001 · Yapay Zekâ Çağında İnsan Merkezli Dönüşüm Mimarlığı: İnsan–Yapay Zekâ Ortaklığı İçin Üç Merkezli Bir Tartışma Modeli](Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.tr.md)
+
+- [NextHumanAI · NextAgora görev kartı](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.tr.md)
