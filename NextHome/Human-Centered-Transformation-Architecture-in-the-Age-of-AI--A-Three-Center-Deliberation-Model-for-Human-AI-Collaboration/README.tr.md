@@ -12,3 +12,5 @@
 - **İki çıkış:** Henüz hikâye veya araştırma dosyası yok. Hikâye aynı soruyu bir seçim üzerinden anlatabilir; makale dosyasını insan araştırmacı yönetir.
 
 [Tartışma Kaydı](DiscussionRecord/README.tr.md) · [001](DiscussionRecord/001/README.tr.md)
+
+- [002](DiscussionRecord/002/README.tr.md) · [003](DiscussionRecord/003/README.tr.md)

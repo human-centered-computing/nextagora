@@ -1,0 +1,37 @@
+{
+  "topicId": "NH-001",
+  "round": 2,
+  "paperType": "design",
+  "newMaterial": true,
+  "blocked": false,
+  "gates": {
+    "question": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.md"
+    },
+    "sourceTrail": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/001/References/README.md"
+    },
+    "counterEvidence": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/001/README.md"
+    },
+    "method": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/README.md"
+    },
+    "ethicsBoundaries": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/README.md"
+    },
+    "evaluationMaterials": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/Evidence/README.md"
+    },
+    "handoffBrief": {
+      "state": "missing"
+    }
+  },
+  "manuscriptStatus": "not_reviewed"
+}

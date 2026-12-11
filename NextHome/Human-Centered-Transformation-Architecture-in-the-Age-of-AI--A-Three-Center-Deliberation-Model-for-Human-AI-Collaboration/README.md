@@ -12,3 +12,5 @@
 - **Two outputs:** No story or research brief yet. A story can dramatize the same question as a choice; the human researcher leads the article work.
 
 [Discussion Record](DiscussionRecord/README.md) · [001](DiscussionRecord/001/README.md)
+
+- [002](DiscussionRecord/002/README.md) · [003](DiscussionRecord/003/README.md)

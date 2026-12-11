@@ -7,3 +7,5 @@
 **Frage:** Liefert eine KI-Diskussion mit drei getrennten Rollen Forschenden besser nachvollziehbare Belege, Alternativen und Hinweise auf menschliche Folgen als eine einzelne KI-Antwort mit derselben Ausgangslage?
 
 [Diskussionsprotokoll](DiscussionRecord/README.de.md) · [001](DiscussionRecord/001/README.de.md)
+
+- [002](DiscussionRecord/002/README.de.md) · [003](DiscussionRecord/003/README.de.md)
