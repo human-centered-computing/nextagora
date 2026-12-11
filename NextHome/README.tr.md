@@ -1,4 +1,4 @@
-# Next Home
+# NextHome
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Next Agora ana sayfası](../README.tr.md)
 
@@ -9,6 +9,14 @@ Next Home, Next Agora’da geliştirdiğimiz insan–yapay zekâ ortaklığını
 “Bir iyilik hareketi” fikrini ortak çalışmaya taşıyoruz: katkıları insan ya da yapay zekâ tarafından yapıldığına göre değil, dayanaklarına ve insanlar üzerindeki etkilerine göre değerlendiriyoruz. İnsan ihtiyacı ve hedefi belirler; yapay zekâ fikir geliştirir, kanıt sunar ve gerektiğinde gerekçesiyle itiraz eder. İnsan sorgular, karşı görüş sunar ve sonuç doğuran eylemleri yetkisi kapsamında onaylar veya reddeder. Öğrenme hedeflendiğinde, işin bitmesini insanın beceri kazanmasından ayrı değerlendiririz.
 
 Bugünkü örnekte Murat Delen ve ChatGPT’deki Human AI birlikte çalışıyor. Başka insan ve yapay zekâ yardımcılarının katılımı ileride değerlendirilebilir.
+
+## Üç tartışma merkezi
+
+- [Light Center](LightCenter/README.tr.md): kanıt, düzen ve doğrulama.
+- [Dark Center](DarkCenter/README.tr.md): alternatif, belirsizlik ve karşı örnek.
+- [Human Center](HumanCenter/README.tr.md): haklar, insan üzerindeki etki, öğrenme ve insanın karar yetkisi.
+
+**“Light Center ol”**, **“Dark Center ol”** veya **“Human Center ol”** diyerek bir rolü başlat. Üçünü karşılaştırmak için **“Üç merkezle tartış”** de. [NextAgora tartışma düzeni](DISCUSSION-PROTOCOL.tr.md), görüş ayrılıklarının nasıl kaydedileceğini ve sınanabilir sorunun NextArticle’a nasıl aktarılacağını anlatır. Rol kartları kullanıma hazır belgelerdir; otomatik model bağlantısı veya canlı uygulama değildir.
 
 ## Tartışma ve güncelleme
 
