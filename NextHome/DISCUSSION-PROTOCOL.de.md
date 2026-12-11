@@ -24,3 +24,5 @@ Leite eine prüfbare Frage mit ethisch umsetzbarer Methode und verlinktem Diskus
 - **Eingabe und Nachvollziehbarkeit:** Eine Themen-ID und Revision, eine klare Frage und dieselben Ausgangsbelege für alle Rollen. Erfasse die Herkunft des Beitrags (Mensch/KI), die Rolle und die Version der Rollenkarte. Drei Rollen desselben Modells sind keine unabhängige Prüfung.
 - **Belege und Ausgabe:** Eine zentrale Aussage, Quelle und genaue Fundstelle mit Aussagebezug, stärkster Einwand, offene Punkte und ein Test oder eine Anschlussfrage. Kennzeichne geprüfte Belege, Schlussfolgerungen, Hypothesen, KI-Vorschläge und offene Fragen getrennt. Erfinde keine Quellen und stelle Belege nicht stärker dar, als sie sind.
 - **Rundenabschluss:** Beantworte den stärksten Einwand. Halte Dissens und mögliche Gründe für eine Revision fest. Eine prüfbare Frage kann zur menschlich geleiteten Forschung an NextArticle übergeben werden. Keine automatische Veröffentlichung, Freigabe oder Abgabe.
+
+[Diskussionsprotokolle](DiscussionRecords/README.de.md) hält Erstbeiträge, Erwiderungen, Belege und Änderungen fest; das Thema bleibt ein eigener Eintrag.
