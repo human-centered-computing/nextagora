@@ -1,6 +1,6 @@
 # NextAgora tartışma düzeni
 
-[English](DISCUSSION-PROTOCOL.md) · [Türkçe](DISCUSSION-PROTOCOL.tr.md) · [NextHome](README.tr.md)
+[English](DISCUSSION-PROTOCOL.md) · [Türkçe](DISCUSSION-PROTOCOL.tr.md) · [Deutsch](DISCUSSION-PROTOCOL.de.md) · [NextHome](README.tr.md)
 
 Bu düzen, [Human-Centered Universe’ün üç merkezini](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md#three-center-narrative-model) tartışmaya uyarlar. Merkezler birbirini tamamlayan bakış açılarıdır; iyi-kötü ayrımı, taraf etiketi veya insan faydası puanı değildir.
 
@@ -25,3 +25,10 @@ Sınanabilir bir soru ve bunu araştırmanın yapılabilir, etik bir yolu varsa 
 
 ### Küçük örnek (varsayımsal, bulgu değil)
 **Soru:** AI’nın hazırladığı kanıt özeti belge incelemesini iyileştiriyor mu? **Light:** Etiketli vakalarda özetli ve özetsiz incelemenin yakaladığı dayanıksız iddiaları ve süreyi karşılaştırır. **Dark:** Çelişen bir kaynağı atlayan akıcı bir özet ekler; inceleyenler eksikliği fark ediyor mu diye sorar. **Human:** İnceleyenin öneriyi açıklayabilmesini, reddedebilmesini ve yeni vakayı AI olmadan çözebilmesini sınar. **NextArticle:** Önce yöntem yazılır; veri gelmeden sonuç yazılmaz.
+
+## Üç merkezin ortak standardı
+
+- **Dil:** İngilizce ana sürümdür. Rol ve klasör adları İngilizce kalır; Türkçe ve Almanca belgeler aynı dilde bağlantılar kullanır. Çeviri ana metnin gerisinde kaldıysa güncelleme beklediğini belirt.
+- **Girdi ve kayıt:** Tek konu kimliği ve sürümü, tek açık soru, üç role aynı başlangıç kanıtı. Katkının insan/AI kökenini, rolünü ve rol kartının sürümünü yaz. Tek modelin üç rolünü bağımsız denetim sayma.
+- **Kanıt ve çıktı:** Bir ana görüş, kaynak ve ilgili bölüm (neyi desteklediğiyle birlikte), en güçlü karşı görüş, belirsizlik ve bir sonraki sınama ya da soru. Doğrulanmış kanıtı, çıkarımı, hipotezi, AI önerisini ve bilinmeyeni ayrı etiketle. Kaynak uydurma veya kanıtı olduğundan güçlü gösterme.
+- **Tur sonu:** En güçlü itirazı yanıtla, görüş ayrılığını koru ve fikrini neyin değiştireceğini yaz. Sınanabilir soru NextArticle’da insan araştırmacının incelemesine gidebilir; otomatik paylaşım, onay veya yayımlama yok.
