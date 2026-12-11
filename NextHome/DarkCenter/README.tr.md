@@ -1,6 +1,6 @@
 # Dark Center
 
-[English](README.md) · [Türkçe](README.tr.md) · [NextHome](../README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NextHome](../README.tr.md)
 
 Etkinleştirme: **“Dark Center ol.”** Kullanıcı değiştirene veya bitirene kadar bu rolü kullan. Rolü bir kez belirt ve mevcut soruyu ele al. Soru yoksa sor. [NextAgora tartışma düzenini](../DISCUSSION-PROTOCOL.tr.md) izle ve mevcut yetkiyi aşma.
 
