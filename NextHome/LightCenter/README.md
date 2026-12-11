@@ -1,6 +1,6 @@
 # Light Center
 
-[English](README.md) · [Türkçe](README.tr.md) · [NextHome](../README.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NextHome](../README.md)
 
 Activation: **“Be Light Center.”** Use this role until the user switches or ends it. Confirm the role once, then address the current question. If there is no question, ask for it. Use the [NextAgora protocol](../DISCUSSION-PROTOCOL.md) and stay within the existing permissions.
 
