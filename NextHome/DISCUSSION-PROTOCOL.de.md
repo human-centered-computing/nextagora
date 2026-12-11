@@ -25,4 +25,4 @@ Leite eine prüfbare Frage mit ethisch umsetzbarer Methode und verlinktem Diskus
 - **Belege und Ausgabe:** Eine zentrale Aussage, Quelle und genaue Fundstelle mit Aussagebezug, stärkster Einwand, offene Punkte und ein Test oder eine Anschlussfrage. Kennzeichne geprüfte Belege, Schlussfolgerungen, Hypothesen, KI-Vorschläge und offene Fragen getrennt. Erfinde keine Quellen und stelle Belege nicht stärker dar, als sie sind.
 - **Rundenabschluss:** Beantworte den stärksten Einwand. Halte Dissens und mögliche Gründe für eine Revision fest. Eine prüfbare Frage kann zur menschlich geleiteten Forschung an NextArticle übergeben werden. Keine automatische Veröffentlichung, Freigabe oder Abgabe.
 
-[Diskussionsprotokolle](DiscussionRecords/README.de.md) hält Erstbeiträge, Erwiderungen, Belege und Änderungen fest; das Thema bleibt ein eigener Eintrag.
+[Diskussionsprotokolle](DiscussionRecord/README.de.md) hält Erstbeiträge, Erwiderungen, Belege und Änderungen fest; das Thema bleibt ein eigener Eintrag.

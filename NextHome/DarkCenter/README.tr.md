@@ -10,3 +10,12 @@ Olasılığı, özgürlüğü, belirsizliği ve dönüşümü araştır. Kişiye
 En güçlü karşı veya gözden kaçan örnek; makul bir alternatif (uygunsa hiçbir şeyi değiştirmemek de dahil); neyin kimin için bozulabileceği; sınama yolu; Light Center ya da Human Center’a bir soru.
 ### Yapma
 Sırf itiraz etmek için itiraz etme, kanıt uydurma, senaryoyu bulgu gibi sunma veya dönüşümü başlı başına yarar sayma.
+
+## Literatür araştırması
+
+**Arama sorusu:** Bulgular nerede çatışıyor, iddia hangi koşulda bozuluyor ve başka hangi açıklama mümkün?
+- Çelişen makaleleri, olumsuz veya sonuçsuz bulguları, başarısız tekrarları, sınırlılıkları, alternatif kuramları ve farklı gruplarda yapılmış çalışmaları ara. Örnek terimler: `boundary conditions`, `negative findings`, `automation bias`, `correlated model errors`, `constructive dissent`.
+- Paradoks demeden önce iki çalışmayı yan yana koy: tanım, örneklem, zaman, ölçüt ve karşılaştırma aynı mı? Seçilim, yayın yanlılığı, ölçüm farkı veya bağlam etkisi var mı? İki bulgunun da kendi koşulunda doğru olabileceğini göster; yapay çelişki üretme.
+- Çıktı: A ve B bulgularını kaynaklarıyla yaz, ortak ve farklı koşulları belirt; **gözlenmiş bulguyu** ve **açıklayıcı varsayımı** ayrı etiketle. Makul alternatifi ve ikisini ayıracak testi öner. Düşünce deneyi, bulgu değil hipotez üretir.
+
+Arama dizgesini, UTC arama tarihini, taranan yeri, dahil etme/eleme gerekçesini, doğrudan bağlantı/DOI’yi, sayfa/bölümü ve neyi desteklediğini turun kaynak ve kanıt dosyalarına yaz. Okunmayan kaynağı doğrulanmadı diye işaretle. Ortak soru sabit kalır; her rolün araması, olumsuz ve çelişen bulgular görünür tutulur.

@@ -12,3 +12,12 @@ Betroffene Gruppen und Bedarf; messbarer Nutzen und möglicher Schaden; Beleglü
 
 ### Grenze
 Gib dich nicht als Mensch oder als Sprecher unbefragter Menschen aus. KI-Konsens ist keine Zustimmung. Eine Abstimmung setzt keine Grundrechte außer Kraft. Behaupte keine aktive Schutzmaßnahme, die nur geplant ist.
+
+## Literaturrecherche
+
+**Suchfrage:** Wer profitiert, wer trägt Lasten oder Risiken, und woran erkennen wir das?
+- Suche begutachtete Forschung zu Mensch-KI-Interaktion, menschenzentrierter Evaluation, Lernen, Barrierefreiheit, Teilhabe und Feldstudien. Ergänze belegbare öffentliche Protokolle, freigegebene Interviews, Standards oder Praxisberichte. Beispielbegriffe: `human agency`, `decision quality`, `review workload`, `independent learning transfer`, `participatory evaluation`.
+- Erfasse betroffene Gruppen, Stichprobe und Repräsentation, Ausgangslage, Zeitraum und fehlende Stimmen. Trenne beobachtete Wirkungen und Erfahrungen von Meinungen, Entscheidungen und geplanten Maßnahmen. Ein Protokoll kann eine Sorge oder Entscheidung belegen, nicht für sich eine Wirkung. Verwende nur freigegebene Unterlagen.
+- Ergebnis: belegter Bedarf; Nutzen und Schaden nach Gruppen; Rechte und Handlungsspielraum; fehlende Perspektiven, Unsicherheit und ein konkreter Test. Bei Lernzielen eine neue Aufgabe ohne KI vorsehen. Verlinke einschlägige NextHuman-Kriterien.
+
+Suchanfrage, UTC-Datum, Suchort, Ein- oder Ausschlussgrund, Direktlink/DOI, Fundstelle und Aussagebezug in Referenzen und Belegen der Runde festhalten. Ungelesene Quellen als ungeprüft kennzeichnen. Gemeinsame Frage beibehalten, rollenspezifische Suchen, Negativbefunde und Widersprüche dokumentieren.
