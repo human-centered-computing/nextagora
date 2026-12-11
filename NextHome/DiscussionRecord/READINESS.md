@@ -1,0 +1,5 @@
+# Discussion readiness and author decision
+
+[English](READINESS.md) · [Türkçe](READINESS.tr.md) · [Deutsch](READINESS.de.md)
+
+A completed research packet is not a decision. **CONTINUE** (or **CONTINUE_WITH_NEW_ANGLE** when two rounds add nothing) proposes a specific missing item for the next authorized round. **HOLD** reports a real blocker. **AWAIT_AUTHOR_DECISION** means the versioned report goes to the named author; await **sufficient** or **continue**. **HANDOFF_APPROVED** requires an explicit sufficient decision for the exact packet recorded by an authorized human. At **100 rounds** there is no further round: **CAP_REACHED** if there are gaps or the author requests more work; **AWAIT_AUTHOR_DECISION_AT_CAP** if a complete packet awaits the author. A properly approved packet may still be handed off at the cap. Do not open round 101. The check only reads logged decisions, cannot authenticate authors, confirm science/ethics or approve a manuscript; no unattended discussion agent or automatic publication is installed.

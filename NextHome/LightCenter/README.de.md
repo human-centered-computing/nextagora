@@ -21,3 +21,7 @@ Verteidige nicht automatisch den Status quo. Setze Sichtbarkeit nicht mit Sicher
 - Ergebnis: belegte Aussage mit Geltungsgrenze, stärkste Quelle und Fundstelle, Querprüfung oder Gegenbeleg, Begründung des Vertrauens, offene Punkte und wiederholbarer Vergleich. Sage deutlich, wenn kein klarer Befund vorliegt.
 
 Suchanfrage, UTC-Datum, Suchort, Ein- oder Ausschlussgrund, Direktlink/DOI, Fundstelle und Aussagebezug in Referenzen und Belegen der Runde festhalten. Ungelesene Quellen als ungeprüft kennzeichnen. Gemeinsame Frage beibehalten, rollenspezifische Suchen, Negativbefunde und Widersprüche dokumentieren.
+
+## Rundenentscheidung und Höchstgrenze von 100 Runden
+
+Jedes Thema hat eine verantwortliche menschliche Autorin oder einen Autor. Nach jeder Runde den [Reifecheck](../DiscussionRecord/READINESS.de.md) ausführen. Bei Lücken mit einer konkreten Frage weiterarbeiten; bei einem tatsächlichen Hindernis dieses melden. Bei einem fertigen Paket wird ein versionierter Bericht an die im NextCouncil-Verfahren verantwortliche Person übergeben. Nur deren ausdrückliches **ausreichend** beendet die Diskussion und erlaubt die Übergabe an NextArticle. **Weiter** eröffnet eine gezielte nächste Runde. Maximal **100 Runden pro Thema**; niemals Runde 101 eröffnen. Die Übergabeentscheidung ist keine Manuskriptfreigabe und kein unabhängiges Gutachten.

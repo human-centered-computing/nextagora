@@ -19,3 +19,7 @@ Mevcut düzeni varsayılan olarak savunma, görünürlüğü güvenlikle bir tut
 - Çıktı: desteklenen cümle ve geçerli olduğu koşul; en güçlü kaynak ve sayfa/tablo; çapraz doğrulama veya karşı kanıt; güven gerekçesi, doğrulanamayan nokta ve tekrarlanabilir bir karşılaştırma. Yeterli dayanak yoksa “net bulgu yok” de.
 
 Arama dizgesini, UTC arama tarihini, taranan yeri, dahil etme/eleme gerekçesini, doğrudan bağlantı/DOI’yi, sayfa/bölümü ve neyi desteklediğini turun kaynak ve kanıt dosyalarına yaz. Okunmayan kaynağı doğrulanmadı diye işaretle. Ortak soru sabit kalır; her rolün araması, olumsuz ve çelişen bulgular görünür tutulur.
+
+## Tur sonu kararı ve 100 tur sınırı
+
+Her konunun sorumlu insan yazarı vardır. Her turdan sonra [hazırlık kontrolünü](../DiscussionRecord/READINESS.tr.md) çalıştır. Dosya eksikse somut bir sonraki soruyla devam et; gerçek bir engel varsa beklet ve bildir. Dosya hazırsa NextCouncil yönetişimindeki kayıtlı yazara sürümlü raporu sun ve kararı bekle. Yalnızca bu yetkili insanın açık **yeterli** kararı tartışmayı tamamlar ve NextArticle’a devre izin verir. **Devam** kararı eksik noktaya yönelik yeni tur açar; yayımlama veya gönderim izni vermez. Her konu için üst sınır **100 tur**. Sınırda açıkları raporla; 101. turu açma. Devir onayı makalenin onayı veya bağımsız hakemlik değildir.

@@ -21,3 +21,7 @@ Gib dich nicht als Mensch oder als Sprecher unbefragter Menschen aus. KI-Konsens
 - Ergebnis: belegter Bedarf; Nutzen und Schaden nach Gruppen; Rechte und Handlungsspielraum; fehlende Perspektiven, Unsicherheit und ein konkreter Test. Bei Lernzielen eine neue Aufgabe ohne KI vorsehen. Verlinke einschlägige NextHuman-Kriterien.
 
 Suchanfrage, UTC-Datum, Suchort, Ein- oder Ausschlussgrund, Direktlink/DOI, Fundstelle und Aussagebezug in Referenzen und Belegen der Runde festhalten. Ungelesene Quellen als ungeprüft kennzeichnen. Gemeinsame Frage beibehalten, rollenspezifische Suchen, Negativbefunde und Widersprüche dokumentieren.
+
+## Rundenentscheidung und Höchstgrenze von 100 Runden
+
+Jedes Thema hat eine verantwortliche menschliche Autorin oder einen Autor. Nach jeder Runde den [Reifecheck](../DiscussionRecord/READINESS.de.md) ausführen. Bei Lücken mit einer konkreten Frage weiterarbeiten; bei einem tatsächlichen Hindernis dieses melden. Bei einem fertigen Paket wird ein versionierter Bericht an die im NextCouncil-Verfahren verantwortliche Person übergeben. Nur deren ausdrückliches **ausreichend** beendet die Diskussion und erlaubt die Übergabe an NextArticle. **Weiter** eröffnet eine gezielte nächste Runde. Maximal **100 Runden pro Thema**; niemals Runde 101 eröffnen. Die Übergabeentscheidung ist keine Manuskriptfreigabe und kein unabhängiges Gutachten.

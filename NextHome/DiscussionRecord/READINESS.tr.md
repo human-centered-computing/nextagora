@@ -1,0 +1,5 @@
+# Tartışma ve yazar kararı kontrolü
+
+[English](READINESS.md) · [Türkçe](READINESS.tr.md) · [Deutsch](READINESS.de.md)
+
+Hazır araştırma paketi karar değildir. **CONTINUE**, eksik bir maddeye yönelik sonraki turu açmayı önerir; iki tur yeni katkı yoksa **CONTINUE_WITH_NEW_ANGLE** farklı bir soru veya kaynak isteyerek tekrarı önler. **HOLD** gerçek engeli bildirir. **AWAIT_AUTHOR_DECISION** sürümlü raporu kayıtlı yazara sun ve **yeterli** veya **devam** yanıtını bekle demektir. **HANDOFF_APPROVED** yalnızca yetkili insanın tam paket sürümüne verdiği ve kaydedilen açık yeterli kararıyla çıkar. **100 turda** daha fazla tur yoktur: eksik varsa ya da yazar devam isterse **CAP_REACHED**; tamamlanmış paket karar bekliyorsa **AWAIT_AUTHOR_DECISION_AT_CAP**. Sınırda da geçerli yazar kararı verilirse devir yapılabilir. 101. tur açılmaz. Kontrol yalnızca kaydedilmiş bilgiyi okur; kimliği, bilimsel doğruluğu veya etik onayı kendi başına doğrulamaz, makaleyi onaylamaz. Gözetimsiz çalışan tartışma ajanı veya otomatik yayımlama kurulmadı.

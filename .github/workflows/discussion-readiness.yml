@@ -1,0 +1,25 @@
+name: Discussion readiness
+on:
+  pull_request:
+    paths:
+      - 'NextHome/**/DiscussionRecord/**'
+      - 'scripts/check-discussion-readiness.mjs'
+      - '.github/workflows/discussion-readiness.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'NextHome/**/DiscussionRecord/**'
+      - 'scripts/check-discussion-readiness.mjs'
+      - '.github/workflows/discussion-readiness.yml'
+permissions:
+  contents: read
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check discussion records and decision fixtures
+        run: node scripts/check-discussion-readiness.mjs --test
