@@ -3,13 +3,13 @@ const maxRounds = 100;
 const keys = ["question","sourceTrail","counterEvidence","method","evaluationMaterials","ethicsBoundaries","handoffBrief"];
 const hasLocal = (ref, exists) => typeof ref === "string" && ref.startsWith("NextHome/") && !ref.includes("..") && exists(ref);
 function classify(current, previous, exists) {
-  const { topicId, round, paperType, newMaterial, blocked, author, packetRevision, authorDecision: decision } = current;
+  const { topicId, round, paperType, newMaterial, blocked, author, authorLogin, packetRevision, authorDecision: decision } = current;
   if (!topicId || !Number.isInteger(round) || round < 1 || round > maxRounds ||
       !["design","empirical"].includes(paperType) || typeof newMaterial !== "boolean" ||
       typeof blocked !== "boolean" || typeof author !== "string" || !author.trim() ||
-      typeof packetRevision !== "string" || !packetRevision.trim()) throw new Error("invalid readiness metadata or round above cap");
+      !/^[a-z0-9][a-z0-9-]{0,38}$/.test(authorLogin ?? "") || typeof packetRevision !== "string" || !packetRevision.trim()) throw new Error("invalid readiness metadata or round above cap");
   const missing = keys.filter(k => current.gates?.[k]?.state !== "documented" || !hasLocal(current.gates[k].ref, exists));
-  if (decision != null && (!["sufficient","continue"].includes(decision.value) || decision.author !== author ||
+  if (decision != null && (!["sufficient","continue"].includes(decision.value) || decision.author !== author || decision.authorLogin !== authorLogin ||
       decision.packetRevision !== packetRevision || !hasLocal(decision.ref, exists))) throw new Error("author decision does not match the recorded author or packet");
   const cap = round === maxRounds;
   if (blocked) return {status:cap?"CAP_REACHED":"HOLD", missing};
@@ -44,10 +44,10 @@ for (const topic of readdirSync("NextHome", {withFileTypes:true}).filter(d=>d.is
 if (!checked) throw new Error("No round manifests checked");
 
 if (test) {
-  const a={topicId:"TEST",round:1,paperType:"design",newMaterial:true,blocked:false,author:"Example",
+  const a={topicId:"TEST",round:1,paperType:"design",newMaterial:true,blocked:false,author:"Example",authorLogin:"example",
       packetRevision:"TEST/001/v1",gates:Object.fromEntries(keys.map(k=>[k,{state:"documented",ref:"NextHome/example.md"}]))};
   const ok=()=>true, missing=()=>false;
-  const approve={value:"sufficient",author:a.author,packetRevision:a.packetRevision,ref:"NextHome/decision.md"};
+  const approve={value:"sufficient",author:a.author,authorLogin:a.authorLogin,packetRevision:a.packetRevision,ref:"NextHome/decision.md"};
   const expect=(value, expected)=>{if(value.status!==expected)throw new Error("Expected "+expected+", got "+value.status);};
   expect(classify(a,null,ok),"AWAIT_AUTHOR_DECISION");
   expect(classify(a,null,missing),"CONTINUE");
@@ -57,7 +57,7 @@ if (test) {
   expect(classify({...a,round:100},null,missing),"CAP_REACHED");
   expect(classify({...a,authorDecision:approve},null,ok),"HANDOFF_APPROVED");
   expect(classify({...a,authorDecision:{...approve,value:"continue"}},null,ok),"CONTINUE");
-  for (const broken of [{...a,round:101},{...a,authorDecision:{...approve,packetRevision:"wrong"}},{...a,authorDecision:{...approve,author:"wrong"}}]) {
+  for (const broken of [{...a,round:101},{...a,authorDecision:{...approve,packetRevision:"wrong"}},{...a,authorDecision:{...approve,author:"wrong"}},{...a,authorDecision:{...approve,authorLogin:"wrong"}}]) {
     let denied=false;try { classify(broken,null,ok); } catch { denied=true; } if (!denied) throw new Error("unguarded limit or author decision");
   }
   console.log("Readiness decision tests passed");
