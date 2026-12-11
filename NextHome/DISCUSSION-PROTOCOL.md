@@ -32,3 +32,5 @@ Put a new research brief in [NextArticle](../NextArticle/README.md) only when th
 - **Input and accountability:** One topic ID and revision, one explicit question, the same starting evidence for all roles, and each contribution’s human/AI origin, role and role-card revision. Do not present a multi-role run by one model as independent review.
 - **Evidence and output:** Record one main claim or position, source and exact locator (and what it supports), strongest counterpoint, unknowns, and a proposed test or next question. Clearly label verified evidence, inference, hypothesis, AI proposal and unknown. Do not invent or silently upgrade a citation.
 - **Close:** Answer the strongest challenge, keep dissent and note what would change the view. Transfer a testable candidate to NextArticle only for researcher-led review; no automatic posting, approval or publication.
+
+[Discussion records](DiscussionRecords/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
