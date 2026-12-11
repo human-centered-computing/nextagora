@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextAgora
 
 **NextLife 模块.**
-
-**选择语言:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![人们在开放的石砌广场中央讨论；从暗处延伸的发光丝线织成一个敞开的圆环。](assets/nextagora-open-circle.webp)
 
@@ -24,10 +24,6 @@
 - [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.zh-CN.md) · 报告获准发布的发现，同时保护不宜公开的细节。
 
 ## 现有文档
-
-
-
-
 
 **相关工作:** [协作标准](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.zh-CN.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.zh-CN.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.zh-CN.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.zh-CN.md)
 

@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextAgora
 
 **وحدة NextLife.**
-
-**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![يتناقش الناس في وسط ساحة حجرية مفتوحة، وتتحول الخيوط المضيئة إلى دائرة منسوجة مفتوحة.](assets/nextagora-open-circle.webp)
 
@@ -20,10 +20,6 @@
 - [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.ar.md) · يعرض النتائج المعتمدة مع حماية التفاصيل الخاصة.
 
 ## الوثائق الحالية
-
-
-
-
 
 **أعمال ذات صلة:** [معايير التعاون](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ar.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ar.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ar.md)
 

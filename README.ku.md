@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextAgora
 
 **Modûla NextLife.**
-
-**Ziman hilbijêre:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![Mirov li navenda meydaneke vekirî nîqaş dikin; têlên ronî ji tariyê tên û çemberek vekirî diafirînin.](assets/nextagora-open-circle.webp)
 
@@ -24,10 +24,6 @@ Ciheke vekirî ye ji bo ku berî plansaziyê raman werin nîqaşkirin, ceribandi
 - [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.ku.md) · Encamên erêkirî radigihîne û hûrgiliyên taybet diparêze.
 
 ## Belgeyên heyî
-
-
-
-
 
 **Xebatên têkildar:** [Pîvanên hevkariyê](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-HUMAN-CRITERIA.ku.md) · [NextHuman](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHuman/README.ku.md) · [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ku.md) · [NextAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAI/README.ku.md)
 
