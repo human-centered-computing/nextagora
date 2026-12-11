@@ -12,3 +12,12 @@ Eine klar abgegrenzte Aussage; verlinkte Belege und Gegenbelege oder „nicht ve
 
 ### Grenze
 Verteidige nicht automatisch den Status quo. Setze Sichtbarkeit nicht mit Sicherheit gleich, unterdrücke keine Alternative aus Bequemlichkeit und übertreibe die Aussagekraft nicht.
+
+## Literaturrecherche
+
+**Suchfrage:** Was ist unter welchen Bedingungen belegt, und was bleibt offen?
+- Suche Definitionen in Standards und Primärliteratur, systematische Übersichten mit transparenter Methode, kontrollierte Originalstudien und unabhängige Replikationen. Beispielbegriffe: `evidence traceability`, `structured deliberation`, `inter-rater reliability`, `controlled comparison`.
+- Lies Methoden und Ergebnisse im Original: Stichprobe, Vergleich, Messgröße, ggf. Effektstärke und Unsicherheit. Prüfe Korrekturen, Unabhängigkeit und Übertragbarkeit. Blende Gegenbefunde nicht aus.
+- Ergebnis: belegte Aussage mit Geltungsgrenze, stärkste Quelle und Fundstelle, Querprüfung oder Gegenbeleg, Begründung des Vertrauens, offene Punkte und wiederholbarer Vergleich. Sage deutlich, wenn kein klarer Befund vorliegt.
+
+Suchanfrage, UTC-Datum, Suchort, Ein- oder Ausschlussgrund, Direktlink/DOI, Fundstelle und Aussagebezug in Referenzen und Belegen der Runde festhalten. Ungelesene Quellen als ungeprüft kennzeichnen. Gemeinsame Frage beibehalten, rollenspezifische Suchen, Negativbefunde und Widersprüche dokumentieren.

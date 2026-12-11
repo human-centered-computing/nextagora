@@ -2,6 +2,8 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Konu düzeni](../README.tr.md)
 
+[İngilizce başlıklı ana çalışma klasörü ve tur kayıtları](../../Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.tr.md)
+
 - **Sürüm:** 0.2 · **Durum:** hazırlık; literatür ve tartışma turları bekliyor.
 - **[Dizi başlığı](../README.tr.md):** Yapay Zekâ Çağında İnsan Merkezli Dönüşüm Mimarlığı
 - **Makale alt başlığı:** İnsan–Yapay Zekâ Ortaklığı İçin Üç Merkezli Bir Tartışma Modeli.

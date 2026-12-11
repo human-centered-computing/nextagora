@@ -33,4 +33,4 @@ Put a new research brief in [NextArticle](../NextArticle/README.md) only when th
 - **Evidence and output:** Record one main claim or position, source and exact locator (and what it supports), strongest counterpoint, unknowns, and a proposed test or next question. Clearly label verified evidence, inference, hypothesis, AI proposal and unknown. Do not invent or silently upgrade a citation.
 - **Close:** Answer the strongest challenge, keep dissent and note what would change the view. Transfer a testable candidate to NextArticle only for researcher-led review; no automatic posting, approval or publication.
 
-[Discussion records](DiscussionRecords/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
+[Discussion records](DiscussionRecord/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.

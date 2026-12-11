@@ -2,6 +2,8 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Topic workflow](../README.md)
 
+[Named research folder and canonical round records](../../Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.md)
+
 - **Revision:** 0.2 · **Status:** setup; literature review and debate rounds pending.
 - **[Series title](../README.md):** Human-Centered Transformation Architecture in the Age of AI.
 - **Article subtitle:** A Three-Center Deliberation Model for Human–AI Collaboration.

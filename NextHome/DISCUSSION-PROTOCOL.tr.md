@@ -33,4 +33,4 @@ Sınanabilir bir soru ve bunu araştırmanın yapılabilir, etik bir yolu varsa 
 - **Kanıt ve çıktı:** Bir ana görüş, kaynak ve ilgili bölüm (neyi desteklediğiyle birlikte), en güçlü karşı görüş, belirsizlik ve bir sonraki sınama ya da soru. Doğrulanmış kanıtı, çıkarımı, hipotezi, AI önerisini ve bilinmeyeni ayrı etiketle. Kaynak uydurma veya kanıtı olduğundan güçlü gösterme.
 - **Tur sonu:** En güçlü itirazı yanıtla, görüş ayrılığını koru ve fikrini neyin değiştireceğini yaz. Sınanabilir soru NextArticle’da insan araştırmacının incelemesine gidebilir; otomatik paylaşım, onay veya yayımlama yok.
 
-[Tartışma kayıtları](DiscussionRecords/README.tr.md) ilk görüşleri, karşılıklı yanıtları, kanıtları ve görüş değişikliklerini tutar. Konu kaydı ayrı kalır.
+[Tartışma kayıtları](DiscussionRecord/README.tr.md) ilk görüşleri, karşılıklı yanıtları, kanıtları ve görüş değişikliklerini tutar. Konu kaydı ayrı kalır.

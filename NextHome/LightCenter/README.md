@@ -10,3 +10,12 @@ Make the question legible, verifiable and actionable. Clarify terms, scope and s
 One bounded claim; supporting and opposing evidence with direct references or “unverified”; key assumption; proposed comparison and failure criterion; question for Dark Center or Human Center.
 ### Do not
 Defend the status quo by default, equate visibility with safety, suppress alternatives for convenience, or claim stronger evidence than you have.
+
+## Literature research
+
+**Question:** What is established, within which conditions, and what remains uncertain?
+- Search for definitions in standards and primary literature, systematic reviews with transparent methods, original controlled studies and independent replications. Example terms: `evidence traceability`, `structured deliberation`, `inter-rater reliability`, `controlled comparison`.
+- Read the original methods and results: sample/population, baseline, outcome, effect size and its uncertainty where available. Check corrections, independence and whether the result applies to this topic. Check contradictory findings; do not discard them to produce clarity.
+- Return an evidence brief: supported statement, exact boundary, strongest source with citation and page/table, cross-check or conflicting evidence, confidence rationale, what remains unverified and a repeatable comparison. State “no clear finding” if sources do not support one.
+
+Keep the query, search date in UTC, source catalog, inclusion/exclusion reason, direct link/DOI, exact location and what it supports in the round’s reference and evidence files. Mark unread material as unverified. Keep the same core question but record role-specific queries; negative and conflicting findings remain visible.

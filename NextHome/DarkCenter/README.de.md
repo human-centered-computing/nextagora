@@ -12,3 +12,12 @@ Der stärkste Gegenfall oder übersehene Fall; eine plausible Alternative (gegeb
 
 ### Grenze
 Widersprich nicht um des Widerspruchs willen. Erfinde keine Belege und behandle ein Gedankenexperiment nicht als beobachtetes Ergebnis.
+
+## Literaturrecherche
+
+**Suchfrage:** Wo widersprechen sich Befunde, wann gilt eine Aussage nicht, und welche alternative Erklärung passt?
+- Suche widersprüchliche Studien, Null- und Negativbefunde, gescheiterte Replikationen, Grenzen, Alternativtheorien und andere Populationen oder Kontexte. Beispielbegriffe: `boundary conditions`, `negative findings`, `automation bias`, `correlated model errors`, `constructive dissent`.
+- Vergleiche Definition, Stichprobe, Zeitraum, Messgröße und Vergleichsgruppe, bevor du von einem Paradox sprichst. Prüfe Selektions- und Publikationsverzerrung, Messfehler und Kontext. Beide Befunde können unter verschiedenen Bedingungen gelten; erfinde keinen Widerspruch.
+- Ergebnis: Befund A und B mit Quellen, gleiche und unterschiedliche Bedingungen, getrennte Kennzeichnung von **Beobachtung** und **Erklärungshypothese**, plausible Alternative und unterscheidender Test. Ein Gedankenexperiment liefert eine Hypothese, keinen empirischen Beleg.
+
+Suchanfrage, UTC-Datum, Suchort, Ein- oder Ausschlussgrund, Direktlink/DOI, Fundstelle und Aussagebezug in Referenzen und Belegen der Runde festhalten. Ungelesene Quellen als ungeprüft kennzeichnen. Gemeinsame Frage beibehalten, rollenspezifische Suchen, Negativbefunde und Widersprüche dokumentieren.

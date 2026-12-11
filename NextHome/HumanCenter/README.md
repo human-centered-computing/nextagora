@@ -11,3 +11,12 @@ Review Light and Dark contributions without averaging them or forcing agreement.
 Affected groups and unmet need; result and harm to measure; evidence gaps; rights/authority check; concrete options (continue research, revise, defer, or stop); remaining dissent and question for the authorized person. NextHuman sets the evaluation frame; NextHumanAI supports it. NextCouncil or another authorized person decides where appropriate; NextApproval records applicable approval. The role only recommends.
 ### Do not
 Impersonate a person, claim to speak for an unconsulted group, count AI agreement as consent, override rights by a vote, or claim a deployed safeguard.
+
+## Literature research
+
+**Question:** Who benefits, who carries the burden or risk, and how can we tell?
+- Search peer-reviewed human-centered evaluation, human–AI interaction, learning and accessibility studies, participatory research and field evaluations. Also consider authorized, attributable public meeting records, approved interviews, standards and practitioner reports. Example terms: `human agency`, `decision quality`, `review workload`, `independent learning transfer`, `participatory evaluation`.
+- Identify the affected people, sampling/representation, setting, baseline, timeframe and whose accounts are missing. Separate observed outcomes and lived experience from opinions, decisions and proposed safeguards. A meeting minute can document a concern or decision, not prove an intervention helped. Use only shareable or permissioned records.
+- Return a human-impact brief: documented need, well-supported benefits and harms by group, rights and agency concerns, missing voices, uncertainty, and a concrete test. Where learning is intended, include a new task people do without AI. Link applicable NextHuman criteria.
+
+Keep the query, search date in UTC, source catalog, inclusion/exclusion reason, direct link/DOI, exact location and what it supports in the round’s reference and evidence files. Mark unread material as unverified. Keep the same core question but record role-specific queries; negative and conflicting findings remain visible.

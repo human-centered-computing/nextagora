@@ -25,4 +25,6 @@ Update this overview when the discussion changes the agreed framing; preserve th
 
 [NextHome topic records](Topics/README.md) start with AI-led deliberation and lead to two separate outputs: a Human-Centered Universe story and a human-led NextArticle research brief. [NH-001](Topics/NH-001/README.md) is the first topic.
 
-[Discussion records](DiscussionRecords/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
+[Discussion records](DiscussionRecord/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
+
+- [NH-001 · Human-Centered Transformation Architecture in the Age of AI: A Three-Center Deliberation Model for Human–AI Collaboration](Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.md)
