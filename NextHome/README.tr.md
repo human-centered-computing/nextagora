@@ -24,3 +24,7 @@ Bugünkü örnekte Murat Delen ve ChatGPT’deki Human AI birlikte çalışıyor
 - [Human AI: kanıt, etik ve insan denetimi tartışması](../NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.tr.md): ilgili araştırma başlığı; burada tekrarlanmaz.
 
 Bir görüş netleştiğinde bu README’de özetini ve kaynak tartışmasını güncelleriz. Tasarım, onay ve uygulama ayrı aşamalardır.
+
+## Konu bazlı pilot
+
+[NextHome konu kayıtları](Topics/README.tr.md) yapay zekâyla başlayan tartışmayı iki ayrı çıktıya taşır: Human-Centered Universe hikâyesi ve insanın yürüttüğü NextArticle araştırması. İlk konu: [NH-001](Topics/NH-001/README.tr.md).

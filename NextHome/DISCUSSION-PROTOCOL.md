@@ -4,6 +4,8 @@
 
 This protocol adapts the [Human-Centered Universe centers](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md#three-center-narrative-model) to structured inquiry. The centers are complementary lenses, not good and evil, parties, or human-benefit scores.
 
+For the [NextHome topic pilot](Topics/README.md), open the source record in NextHome/Topics. The NextDiscussion convention below applies outside the pilot; link any related discussion rather than duplicating it.
+
 ## Activate a role
 - Say **“Be Light Center”**, **“Be Dark Center”**, or **“Be Human Center”** (or “Light Center ol”, “Dark Center ol”, “Human Center ol”). Load the corresponding role card from NextHome; if the assistant cannot access it, provide the card text. The role stays active for the discussion until switched or ended: **“End the role.”**
 - Say **“Discuss with three centers”** for separately labeled rounds. The same model may simulate all three roles; record this explicitly and never treat it as independent review. A human may contribute at any stage. A role grants no approval or permission to post or publish.

@@ -20,3 +20,7 @@ Say **“Be Light Center”**, **“Be Dark Center”**, or **“Be Human Center
 - [Related Human AI oversight discussion](../NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/README.md)
 
 Update this overview when the discussion changes the agreed framing; preserve the origin and status of each decision.
+
+## Topic-based pilot
+
+[NextHome topic records](Topics/README.md) start with AI-led deliberation and lead to two separate outputs: a Human-Centered Universe story and a human-led NextArticle research brief. [NH-001](Topics/NH-001/README.md) is the first topic.
