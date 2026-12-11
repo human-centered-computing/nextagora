@@ -12,3 +12,5 @@
 
 - [004 · Kaynak ve yöntem eksikleri için yeniden açıldı](004/README.tr.md)
 - [005 · En yakın çalışmalar ve denk karşılaştırma](005/README.tr.md)
+- [006 · Kör pilot tasarımı](006/README.tr.md) — DEVAM; sentetik plan, deney veya devir yok.
+- [007 · En yakın çalışmalar matrisi, tuzak itiraz testi ve yardımsız aktarım](007/README.tr.md) — DEVAM; sentetik plan, deney veya devir yok.
