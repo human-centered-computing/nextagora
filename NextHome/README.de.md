@@ -7,3 +7,5 @@ Next Home ist der Arbeitsbereich von NextAgora für die Zusammenarbeit von Mensc
 ## Drei Diskussionszentren
 
 [Light Center](LightCenter/README.de.md) · [Dark Center](DarkCenter/README.de.md) · [Human Center](HumanCenter/README.de.md) · [Diskussionsstandard und Übergabe an NextArticle](DISCUSSION-PROTOCOL.de.md).
+
+[Diskussionsprotokolle](DiscussionRecords/README.de.md) hält Erstbeiträge, Erwiderungen, Belege und Änderungen fest; das Thema bleibt ein eigener Eintrag.

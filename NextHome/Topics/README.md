@@ -17,3 +17,5 @@ The series develops the methods, competencies, and human-outcome evaluation of h
 A connected client should read the topic and role-card revisions, then submit a **draft** under the [shared contribution format](contribution.schema.json). An unconnected model can return a draft in chat only. A future submission service must authenticate independently of model claims, enforce write permission and visibility, deduplicate submissions, and flag stale topic revisions. External sharing and manuscript submission require separate authority. No live connector or automated publication is provided here.
 
 - [NH-001 · A Three-Center Deliberation Model for Human–AI Collaboration](NH-001/README.md): first topic, proposed research framing.
+
+[Discussion records](../DiscussionRecords/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.

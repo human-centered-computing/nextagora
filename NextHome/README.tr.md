@@ -28,3 +28,5 @@ Bir görüş netleştiğinde bu README’de özetini ve kaynak tartışmasını 
 ## Konu bazlı pilot
 
 [NextHome konu kayıtları](Topics/README.tr.md) yapay zekâyla başlayan tartışmayı iki ayrı çıktıya taşır: Human-Centered Universe hikâyesi ve insanın yürüttüğü NextArticle araştırması. İlk konu: [NH-001](Topics/NH-001/README.tr.md).
+
+[Tartışma kayıtları](DiscussionRecords/README.tr.md) ilk görüşleri, karşılıklı yanıtları, kanıtları ve görüş değişikliklerini tutar. Konu kaydı ayrı kalır.

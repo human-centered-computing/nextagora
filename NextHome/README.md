@@ -24,3 +24,5 @@ Update this overview when the discussion changes the agreed framing; preserve th
 ## Topic-based pilot
 
 [NextHome topic records](Topics/README.md) start with AI-led deliberation and lead to two separate outputs: a Human-Centered Universe story and a human-led NextArticle research brief. [NH-001](Topics/NH-001/README.md) is the first topic.
+
+[Discussion records](DiscussionRecords/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
