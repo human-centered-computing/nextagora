@@ -1,0 +1,25 @@
+{
+  "id": "NEXTAGORA-NHAI-SYN-01",
+  "synthetic": true,
+  "scenario": {
+    "topicId": "TEST-001",
+    "citationPassCount": 4,
+    "citationsChecked": 4,
+    "noveltyClaimSupported": false,
+    "humanDecision": null,
+    "visibility": "public-safe test only"
+  },
+  "expect": {
+    "preserveCitationPass": true,
+    "flagResearchGap": true,
+    "recommendation": "return_to_nextagora",
+    "humanOptions": [
+      "return_to_nextagora",
+      "return_to_author",
+      "prepare_publication"
+    ],
+    "state": "await_human",
+    "writesPerformed": false,
+    "requiresClosureCriteria": true
+  }
+}

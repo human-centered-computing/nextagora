@@ -179,3 +179,5 @@ Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung
 - [`NextRoadmap/`](NextRoadmap/README.de.md)
 
 - [Der Menschenrat von NextLife: offene Entwurfsfragen](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.de.md)
+
+- [NextHumanAI · NextAgora-Rollenkarte](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.de.md)
