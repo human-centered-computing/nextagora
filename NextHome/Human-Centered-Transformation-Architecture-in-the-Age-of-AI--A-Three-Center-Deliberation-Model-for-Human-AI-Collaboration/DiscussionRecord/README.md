@@ -13,3 +13,4 @@
 - [004 · Reopened to address research gaps](004/README.md)
 - [005 · Nearest work and matched comparison](005/README.md)
 - [006 · Blind pilot design](006/README.md) — CONTINUE; synthetic plan, no experiment or handoff.
+- [007 · Nearest-work matrix, decoy-objection test and unaided transfer](007/README.md) — CONTINUE; synthetic plan, no experiment or handoff.
