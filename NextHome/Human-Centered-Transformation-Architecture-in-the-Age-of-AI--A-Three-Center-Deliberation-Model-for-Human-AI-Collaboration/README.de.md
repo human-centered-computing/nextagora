@@ -15,3 +15,5 @@
 [NextCouncil-Autorenverzeichnis](https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.de.md)
 
 [Übergabeentscheidung des Autors](DiscussionRecord/003/AuthorDecision.de.md) · Übergabe genehmigt; kein Experiment.
+
+- [004 · Reopened to address research gaps](DiscussionRecord/004/README.de.md)

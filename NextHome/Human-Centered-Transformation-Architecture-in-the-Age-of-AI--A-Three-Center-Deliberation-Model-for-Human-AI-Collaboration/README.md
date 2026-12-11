@@ -20,3 +20,5 @@
 [NextCouncil author register](https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.md)
 
 [Author handoff decision](DiscussionRecord/003/AuthorDecision.md) · Author approved handoff; no experiment.
+
+- [004 · Reopened to address research gaps](DiscussionRecord/004/README.md)

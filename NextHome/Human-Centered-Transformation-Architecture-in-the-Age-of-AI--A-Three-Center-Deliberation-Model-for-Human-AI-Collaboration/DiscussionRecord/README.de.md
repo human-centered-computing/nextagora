@@ -9,3 +9,5 @@
 [Round readiness check](../../DiscussionRecord/READINESS.de.md)
 
 [Übergabeentscheidung des Autors](003/AuthorDecision.de.md) · Übergabe genehmigt.
+
+- [004 · Reopened to address research gaps](004/README.de.md)

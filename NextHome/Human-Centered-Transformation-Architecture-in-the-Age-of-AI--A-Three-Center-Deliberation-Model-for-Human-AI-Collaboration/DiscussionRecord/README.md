@@ -9,3 +9,5 @@
 [Round readiness check](../../DiscussionRecord/READINESS.md)
 
 [Author handoff decision](003/AuthorDecision.md) · Author approved handoff.
+
+- [004 · Reopened to address research gaps](004/README.md)

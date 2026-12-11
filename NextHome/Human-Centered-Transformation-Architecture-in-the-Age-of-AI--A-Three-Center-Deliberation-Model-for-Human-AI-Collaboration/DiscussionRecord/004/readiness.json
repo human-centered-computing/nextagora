@@ -1,0 +1,41 @@
+{
+  "topicId": "NH-001",
+  "round": 4,
+  "paperType": "design",
+  "newMaterial": true,
+  "blocked": false,
+  "gates": {
+    "question": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.md"
+    },
+    "sourceTrail": {
+      "state": "missing"
+    },
+    "counterEvidence": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/001/README.md"
+    },
+    "method": {
+      "state": "missing"
+    },
+    "ethicsBoundaries": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/003/README.md"
+    },
+    "evaluationMaterials": {
+      "state": "documented",
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/002/Evidence/README.md"
+    },
+    "handoffBrief": {
+      "state": "missing"
+    }
+  },
+  "manuscriptStatus": "not_reviewed",
+  "author": "Murat Delen",
+  "authorLogin": "muratdelen",
+  "packetRevision": "NH-001/004/v1",
+  "authorDecision": null,
+  "authorRegister": "https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.md",
+  "returnId": "NH-001/RETURN-01"
+}

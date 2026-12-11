@@ -9,3 +9,5 @@
 [Her tur sonundaki hazırlık kontrolü](../../DiscussionRecord/READINESS.tr.md)
 
 [Yazarın devir kararı](003/AuthorDecision.tr.md) · Yazar devir onayı verdi.
+
+- [004 · Kaynak ve yöntem eksikleri için yeniden açıldı](004/README.tr.md)
