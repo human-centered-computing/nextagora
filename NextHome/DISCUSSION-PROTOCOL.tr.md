@@ -4,6 +4,8 @@
 
 Bu düzen, [Human-Centered Universe’ün üç merkezini](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md#three-center-narrative-model) tartışmaya uyarlar. Merkezler birbirini tamamlayan bakış açılarıdır; iyi-kötü ayrımı, taraf etiketi veya insan faydası puanı değildir.
 
+[NextHome konu pilotunda](Topics/README.tr.md) ana kaydı NextHome/Topics içinde aç. Aşağıdaki NextDiscussion kuralı pilot dışındaki konular için geçerlidir; ilişkili tartışmayı kopyalamadan bağla.
+
 ## Rolü başlat
 - **“Light Center ol”**, **“Dark Center ol”** veya **“Human Center ol”** de. Yapay zekâ NextHome’daki rol kartını esas alır. Dosyayı okuyamıyorsa kartın metnini ver. Rol, “Rolü bitir” diyene veya başka bir role geçene kadar bu tartışmada sürer.
 - **“Üç merkezle tartış”** dersen görüşler ayrı ayrı etiketlenir. Aynı model üç rolü de kullanabilir; kayıtta bunun tek modelin üç bakışı olduğu belirtilir, bağımsız denetim sayılmaz. İnsan her aşamada katılabilir. Rol almak paylaşma, yayımlama veya onay yetkisi vermez.
