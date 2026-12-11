@@ -9,3 +9,5 @@
 [Diskussionsprotokoll](DiscussionRecord/README.de.md) · [001](DiscussionRecord/001/README.de.md)
 
 - [002](DiscussionRecord/002/README.de.md) · [003](DiscussionRecord/003/README.de.md)
+
+**Autor und Ansprechpartner:** Murat Delen. [003 author decision report](DiscussionRecord/003/AuthorReport.de.md).

@@ -19,3 +19,7 @@ Defend the status quo by default, equate visibility with safety, suppress altern
 - Return an evidence brief: supported statement, exact boundary, strongest source with citation and page/table, cross-check or conflicting evidence, confidence rationale, what remains unverified and a repeatable comparison. State “no clear finding” if sources do not support one.
 
 Keep the query, search date in UTC, source catalog, inclusion/exclusion reason, direct link/DOI, exact location and what it supports in the round’s reference and evidence files. Mark unread material as unverified. Keep the same core question but record role-specific queries; negative and conflicting findings remain visible.
+
+## End-of-round decision and 100-round limit
+
+A topic has an accountable human author. After each round run the [readiness check](../DiscussionRecord/READINESS.md). Continue with a concrete next question when the packet is incomplete. On genuine blockers, hold and report them. If the packet is ready, send a versioned report to the author recorded in the NextCouncil governance path and await a decision. Only that authorized human’s explicit **sufficient** decision ends the research discussion and authorizes handoff to NextArticle. **Continue** means open a targeted next round, not publish or submit. A maximum of **100 rounds per topic** is enforced; at the cap report remaining gaps and never create round 101. Approval of a research handoff is not manuscript approval or independent review.

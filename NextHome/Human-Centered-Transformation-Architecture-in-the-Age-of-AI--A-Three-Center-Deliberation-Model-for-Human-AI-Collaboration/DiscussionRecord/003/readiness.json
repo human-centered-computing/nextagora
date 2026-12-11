@@ -31,8 +31,11 @@
     },
     "handoffBrief": {
       "state": "documented",
-      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/003/README.md"
+      "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/003/AuthorReport.md"
     }
   },
-  "manuscriptStatus": "not_reviewed"
+  "manuscriptStatus": "not_reviewed",
+  "author": "Murat Delen",
+  "packetRevision": "NH-001/003/v1",
+  "authorDecision": null
 }

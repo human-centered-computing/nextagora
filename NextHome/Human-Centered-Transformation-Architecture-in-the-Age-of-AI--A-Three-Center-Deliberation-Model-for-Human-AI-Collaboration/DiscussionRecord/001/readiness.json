@@ -31,5 +31,8 @@
       "state": "missing"
     }
   },
-  "manuscriptStatus": "not_reviewed"
+  "manuscriptStatus": "not_reviewed",
+  "author": "Murat Delen",
+  "packetRevision": "NH-001/001/v1",
+  "authorDecision": null
 }

@@ -1,18 +1,22 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+const maxRounds = 100;
 const keys = ["question","sourceTrail","counterEvidence","method","evaluationMaterials","ethicsBoundaries","handoffBrief"];
+const hasLocal = (ref, exists) => typeof ref === "string" && ref.startsWith("NextHome/") && !ref.includes("..") && exists(ref);
 function classify(current, previous, exists) {
-  if (!current.topicId || !Number.isInteger(current.round) || !["design","empirical"].includes(current.paperType) ||
-      typeof current.newMaterial !== "boolean" || typeof current.blocked !== "boolean") {
-    throw new Error("invalid readiness metadata");
-  }
-  const missing = keys.filter(key => {
-    const g = current.gates?.[key];
-    return g?.state !== "documented" || typeof g.ref !== "string" ||
-      !g.ref.startsWith("NextHome/") || g.ref.includes("..") || !exists(g.ref);
-  });
-  if (current.blocked) return {status:"HOLD", missing};
-  if (!missing.length) return {status:"NEXTARTICLE_CANDIDATE", missing};
-  if (current.newMaterial === false && previous?.newMaterial === false) return {status:"HOLD", missing};
+  const { topicId, round, paperType, newMaterial, blocked, author, packetRevision, authorDecision: decision } = current;
+  if (!topicId || !Number.isInteger(round) || round < 1 || round > maxRounds ||
+      !["design","empirical"].includes(paperType) || typeof newMaterial !== "boolean" ||
+      typeof blocked !== "boolean" || typeof author !== "string" || !author.trim() ||
+      typeof packetRevision !== "string" || !packetRevision.trim()) throw new Error("invalid readiness metadata or round above cap");
+  const missing = keys.filter(k => current.gates?.[k]?.state !== "documented" || !hasLocal(current.gates[k].ref, exists));
+  if (decision != null && (!["sufficient","continue"].includes(decision.value) || decision.author !== author ||
+      decision.packetRevision !== packetRevision || !hasLocal(decision.ref, exists))) throw new Error("author decision does not match the recorded author or packet");
+  const cap = round === maxRounds;
+  if (blocked) return {status:cap?"CAP_REACHED":"HOLD", missing};
+  if (!missing.length && decision?.value === "sufficient") return {status:"HANDOFF_APPROVED", missing};
+  if (!missing.length && decision?.value !== "continue") return {status:cap?"AWAIT_AUTHOR_DECISION_AT_CAP":"AWAIT_AUTHOR_DECISION", missing};
+  if (cap) return {status:"CAP_REACHED", missing};
+  if (!newMaterial && previous?.newMaterial === false) return {status:"CONTINUE_WITH_NEW_ANGLE", missing};
   return {status:"CONTINUE", missing};
 }
 
@@ -38,14 +42,23 @@ for (const topic of readdirSync("NextHome", {withFileTypes:true}).filter(d=>d.is
   }
 }
 if (!checked) throw new Error("No round manifests checked");
+
 if (test) {
-  const manifest={topicId:"TEST",round:1,paperType:"design",newMaterial:true,blocked:false,
-      gates:Object.fromEntries(keys.map(k=>[k,{state:"documented",ref:"NextHome/example.md"}]))};
-  function expect(actual,expected){if(actual.status!==expected)throw new Error("Expected "+expected+", got "+actual.status);}
-  expect(classify(manifest,null,()=>true),"NEXTARTICLE_CANDIDATE");
-  expect(classify(manifest,null,()=>false),"CONTINUE");
-  expect(classify({...manifest,blocked:true},null,()=>true),"HOLD");
-  expect(classify({...manifest,newMaterial:false},{newMaterial:false},()=>false),"HOLD");
-  expect(classify({...manifest,newMaterial:false},{newMaterial:false},()=>true),"NEXTARTICLE_CANDIDATE");
+  const a={topicId:"TEST",round:1,paperType:"design",newMaterial:true,blocked:false,author:"Example",
+      packetRevision:"TEST/001/v1",gates:Object.fromEntries(keys.map(k=>[k,{state:"documented",ref:"NextHome/example.md"}]))};
+  const ok=()=>true, missing=()=>false;
+  const approve={value:"sufficient",author:a.author,packetRevision:a.packetRevision,ref:"NextHome/decision.md"};
+  const expect=(value, expected)=>{if(value.status!==expected)throw new Error("Expected "+expected+", got "+value.status);};
+  expect(classify(a,null,ok),"AWAIT_AUTHOR_DECISION");
+  expect(classify(a,null,missing),"CONTINUE");
+  expect(classify({...a,blocked:true},null,ok),"HOLD");
+  expect(classify({...a,newMaterial:false},{newMaterial:false},missing),"CONTINUE_WITH_NEW_ANGLE");
+  expect(classify({...a,round:100},null,ok),"AWAIT_AUTHOR_DECISION_AT_CAP");
+  expect(classify({...a,round:100},null,missing),"CAP_REACHED");
+  expect(classify({...a,authorDecision:approve},null,ok),"HANDOFF_APPROVED");
+  expect(classify({...a,authorDecision:{...approve,value:"continue"}},null,ok),"CONTINUE");
+  for (const broken of [{...a,round:101},{...a,authorDecision:{...approve,packetRevision:"wrong"}},{...a,authorDecision:{...approve,author:"wrong"}}]) {
+    let denied=false;try { classify(broken,null,ok); } catch { denied=true; } if (!denied) throw new Error("unguarded limit or author decision");
+  }
   console.log("Readiness decision tests passed");
 }

@@ -14,3 +14,5 @@
 [Tartışma Kaydı](DiscussionRecord/README.tr.md) · [001](DiscussionRecord/001/README.tr.md)
 
 - [002](DiscussionRecord/002/README.tr.md) · [003](DiscussionRecord/003/README.tr.md)
+
+**Yazar ve karar muhatabı:** Murat Delen. [003 yazar karar raporu](DiscussionRecord/003/AuthorReport.tr.md).

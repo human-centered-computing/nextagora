@@ -1,10 +1,5 @@
-# Tartışma hazırlık kontrolü
+# Tartışma ve yazar kararı kontrolü
 
 [English](READINESS.md) · [Türkçe](READINESS.tr.md) · [Deutsch](READINESS.de.md)
 
-## Her turun sonundaki karar
-
-Tur bitince sürümlü readiness.json ve dayanak yollarını ekle. Araştırma sorusu, izlenebilir kaynaklar, karşı kanıt, yapılabilir yöntem, sınama malzemesi, etik sınırlar ve araştırma devir özetini kontrol et. Eksik varsa **CONTINUE** ve kapatılacak açıklar çıkar. Metni yeniden söylemeyi ilerleme sayma. İki tur üst üste yeni katkı yoksa veya izin/araştırma engeli varsa **HOLD**. Dosya tamamlanırsa **NEXTARTICLE_CANDIDATE**: NextAgora turu durur, dosya insan araştırmacının incelemesine bırakılır; otomatik kabul edilmez.
-
-Makalenin tamamlandığına insan ayrıca karar verir. Deneysel makale veriyle desteklenen sonuç ve bağımsız insan incelemesi ister. Tasarım makalesi de temellendirilmiş bir kapsam ve bağımsız inceleme ister. Kontrol kayıt durumlarını ve yerel dosyaların varlığını sınar; kaynak doğruluğunu, bilimsel geçerliliği, etik izni veya insan onayını kendisi doğrulamaz. CI kendi kendine yeni AI turu başlatmaz, onay vermez, gönderim veya yayın yapmaz. Önemli değişiklikte kontrolü yeniden çalıştır.
-
+Hazır araştırma paketi karar değildir. **CONTINUE**, eksik bir maddeye yönelik sonraki turu açmayı önerir; iki tur yeni katkı yoksa **CONTINUE_WITH_NEW_ANGLE** farklı bir soru veya kaynak isteyerek tekrarı önler. **HOLD** gerçek engeli bildirir. **AWAIT_AUTHOR_DECISION** sürümlü raporu kayıtlı yazara sun ve **yeterli** veya **devam** yanıtını bekle demektir. **HANDOFF_APPROVED** yalnızca yetkili insanın tam paket sürümüne verdiği ve kaydedilen açık yeterli kararıyla çıkar. **100 turda** daha fazla tur yoktur: eksik varsa ya da yazar devam isterse **CAP_REACHED**; tamamlanmış paket karar bekliyorsa **AWAIT_AUTHOR_DECISION_AT_CAP**. Sınırda da geçerli yazar kararı verilirse devir yapılabilir. 101. tur açılmaz. Kontrol yalnızca kaydedilmiş bilgiyi okur; kimliği, bilimsel doğruluğu veya etik onayı kendi başına doğrulamaz, makaleyi onaylamaz. Gözetimsiz çalışan tartışma ajanı veya otomatik yayımlama kurulmadı.

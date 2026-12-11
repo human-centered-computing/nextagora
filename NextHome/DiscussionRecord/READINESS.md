@@ -1,10 +1,5 @@
-# Discussion readiness check
+# Discussion readiness and author decision
 
 [English](READINESS.md) · [Türkçe](READINESS.tr.md) · [Deutsch](READINESS.de.md)
 
-## Decision after each round
-
-Close a round with a versioned readiness.json and evidence links. Check the question, traceable sources, counterevidence, feasible method, test materials, ethics boundaries and a research handoff brief. A missing item produces **CONTINUE** with the gaps. Record actual progress, not repeated prose. Two consecutive rounds with no new material, or an explicit permission/research blocker, produce **HOLD**. A complete packet produces **NEXTARTICLE_CANDIDATE** and stops NextAgora rounds; it can be staged for human intake, never marked accepted automatically.
-
-Article completion is a separate human decision. In an empirical manuscript, results with data and an independent human review are required; a design manuscript still needs a scoped argument and independent human review. The checker reads recorded statuses and checks linked local files exist; it does not assess truth, scientific validity, ethics clearance or human approval. No AI continuation, submission, approval or publication is triggered by CI. If an item changes, reevaluate rather than silently inheriting readiness.
-
+A completed research packet is not a decision. **CONTINUE** (or **CONTINUE_WITH_NEW_ANGLE** when two rounds add nothing) proposes a specific missing item for the next authorized round. **HOLD** reports a real blocker. **AWAIT_AUTHOR_DECISION** means the versioned report goes to the named author; await **sufficient** or **continue**. **HANDOFF_APPROVED** requires an explicit sufficient decision for the exact packet recorded by an authorized human. At **100 rounds** there is no further round: **CAP_REACHED** if there are gaps or the author requests more work; **AWAIT_AUTHOR_DECISION_AT_CAP** if a complete packet awaits the author. A properly approved packet may still be handed off at the cap. Do not open round 101. The check only reads logged decisions, cannot authenticate authors, confirm science/ethics or approve a manuscript; no unattended discussion agent or automatic publication is installed.

@@ -1,10 +1,5 @@
-# Prüfung der Diskussionsreife
+# Rundenprüfung und Autorenentscheidung
 
 [English](READINESS.md) · [Türkçe](READINESS.tr.md) · [Deutsch](READINESS.de.md)
 
-## Entscheidung nach jeder Runde
-
-Schließe jede Runde mit einer versionierten readiness.json und Belegpfaden ab. Geprüft werden Frage, nachvollziehbare Quellen, Gegenbelege, umsetzbare Methode, Testmaterial, Ethikgrenzen und Übergabeplan. Fehlende Punkte ergeben **CONTINUE**. Wiederholungen sind kein Fortschritt. Zwei Runden ohne neues Material oder ein explizites Hindernis ergeben **HOLD**. Ein vollständiges Paket ergibt **NEXTARTICLE_CANDIDATE**: Die NextAgora-Runden enden; Menschen prüfen die Übergabe. Keine automatische Annahme.
-
-Die Fertigstellung eines Manuskripts entscheidet ein Mensch separat. Empirische Arbeiten brauchen Daten und unabhängige Prüfung; ein Methodenentwurf braucht eine abgegrenzte Argumentation und unabhängige menschliche Prüfung. Der Check prüft Einträge und vorhandene Dateien, nicht Wahrheit, wissenschaftliche Qualität, Ethikgenehmigung oder Freigaben. Keine neuen KI-Runden, Einreichungen oder Veröffentlichungen durch CI. Relevante Änderungen erneut prüfen.
-
+Ein fertiges Forschungspaket ist noch keine Entscheidung. **CONTINUE** empfiehlt eine konkrete nächste Frage; zwei Runden ohne Fortschritt ergeben **CONTINUE_WITH_NEW_ANGLE**. **HOLD** meldet ein echtes Hindernis. **AWAIT_AUTHOR_DECISION** legt den versionierten Bericht der verantwortlichen Person vor und wartet auf **ausreichend** oder **weiter**. **HANDOFF_APPROVED** erfordert die ausdrücklich dokumentierte Entscheidung für genau diese Fassung. Bei **100 Runden** ist Schluss: **CAP_REACHED** bei Lücken oder Fortsetzungswunsch; **AWAIT_AUTHOR_DECISION_AT_CAP** bei vollständigem Paket ohne Entscheidung. Keine Runde 101. Der Check liest Einträge, überprüft weder Identität noch wissenschaftliche Qualität oder Ethikfreigabe und veröffentlicht nichts. Kein unbeaufsichtigter Diskussionsagent ist installiert.
