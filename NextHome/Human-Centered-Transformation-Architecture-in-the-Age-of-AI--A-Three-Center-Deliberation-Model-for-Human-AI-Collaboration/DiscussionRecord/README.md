@@ -4,6 +4,8 @@
 
 - [001](001/README.md) — Open: three opening positions and a cross-challenge recorded. No experiment, measured human benefit or human approval.
 - [002](002/README.md) — Measurement / synthetic calibration
-- [003](003/README.md) — Author decision pending
+- [003](003/README.md) — Author approved handoff
 
 [Round readiness check](../../DiscussionRecord/READINESS.md)
+
+[Author handoff decision](003/AuthorDecision.md) · Author approved handoff.

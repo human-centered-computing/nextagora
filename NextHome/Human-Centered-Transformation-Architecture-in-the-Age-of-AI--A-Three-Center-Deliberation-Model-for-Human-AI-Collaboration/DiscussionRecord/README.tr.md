@@ -4,6 +4,8 @@
 
 - [001](001/README.tr.md) — Açık: Üç ilk görüş ve karşılıklı sorgulama kaydedildi. Henüz deney, ölçülmüş insan faydası veya insan onayı yok.
 - [002](002/README.tr.md) — Ölçüm ve sentetik prova
-- [003](003/README.tr.md) — Yazar kararı bekliyor
+- [003](003/README.tr.md) — Yazar devri onayladı
 
 [Her tur sonundaki hazırlık kontrolü](../../DiscussionRecord/READINESS.tr.md)
+
+[Yazarın devir kararı](003/AuthorDecision.tr.md) · Yazar devir onayı verdi.

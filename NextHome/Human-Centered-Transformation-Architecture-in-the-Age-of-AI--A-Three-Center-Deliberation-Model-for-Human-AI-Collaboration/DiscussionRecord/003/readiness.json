@@ -37,7 +37,13 @@
   "manuscriptStatus": "not_reviewed",
   "author": "Murat Delen",
   "packetRevision": "NH-001/003/v1",
-  "authorDecision": null,
+  "authorDecision": {
+    "value": "sufficient",
+    "author": "Murat Delen",
+    "authorLogin": "muratdelen",
+    "packetRevision": "NH-001/003/v1",
+    "ref": "NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/DiscussionRecord/003/AuthorDecision.md"
+  },
   "authorLogin": "muratdelen",
   "authorRegister": "https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.md"
 }

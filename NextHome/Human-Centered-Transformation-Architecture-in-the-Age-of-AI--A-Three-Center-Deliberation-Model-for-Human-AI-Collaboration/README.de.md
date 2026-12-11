@@ -13,3 +13,5 @@
 **Autor und Ansprechpartner:** Murat Delen (`muratdelen`). [003 author decision report](DiscussionRecord/003/AuthorReport.de.md).
 
 [NextCouncil-Autorenverzeichnis](https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.de.md)
+
+[Übergabeentscheidung des Autors](DiscussionRecord/003/AuthorDecision.de.md) · Übergabe genehmigt; kein Experiment.
