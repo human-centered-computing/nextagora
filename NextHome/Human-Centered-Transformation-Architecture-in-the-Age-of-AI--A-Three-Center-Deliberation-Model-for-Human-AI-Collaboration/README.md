@@ -15,4 +15,6 @@
 
 - [002](DiscussionRecord/002/README.md) · [003](DiscussionRecord/003/README.md)
 
-**Author and decision contact:** Murat Delen. [003 author decision report](DiscussionRecord/003/AuthorReport.md).
+**Author and decision contact:** Murat Delen (`muratdelen`). [003 author decision report](DiscussionRecord/003/AuthorReport.md).
+
+[NextCouncil author register](https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.md)

@@ -36,5 +36,7 @@
   "manuscriptStatus": "not_reviewed",
   "author": "Murat Delen",
   "packetRevision": "NH-001/002/v1",
-  "authorDecision": null
+  "authorDecision": null,
+  "authorLogin": "muratdelen",
+  "authorRegister": "https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.md"
 }
