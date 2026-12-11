@@ -18,3 +18,5 @@
 **Author and decision contact:** Murat Delen (`muratdelen`). [003 author decision report](DiscussionRecord/003/AuthorReport.md).
 
 [NextCouncil author register](https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.md)
+
+[Author handoff decision](DiscussionRecord/003/AuthorDecision.md) · Author approved handoff; no experiment.

@@ -18,3 +18,5 @@
 **Yazar ve karar muhatabı:** Murat Delen (`muratdelen`). [003 yazar karar raporu](DiscussionRecord/003/AuthorReport.tr.md).
 
 [NextCouncil yazar kaydı](https://github.com/human-centered-computing/nextcouncil/blob/main/NextArticle/Authors/README.tr.md)
+
+[Yazarın devir kararı](DiscussionRecord/003/AuthorDecision.tr.md) · Yazar devir onayı verdi; deney yapılmadı.
