@@ -11,3 +11,4 @@
 [Übergabeentscheidung des Autors](003/AuthorDecision.de.md) · Übergabe genehmigt.
 
 - [004 · Reopened to address research gaps](004/README.de.md)
+- [005 · Verwandte Arbeiten und fairer Vergleich](005/README.de.md)

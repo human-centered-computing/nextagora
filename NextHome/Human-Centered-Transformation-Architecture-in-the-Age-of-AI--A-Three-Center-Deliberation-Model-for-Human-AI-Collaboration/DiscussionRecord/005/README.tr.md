@@ -1,0 +1,12 @@
+# NH-001 · 005
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [004](../004/README.tr.md) · [References](References/README.tr.md) · [Evidence](Evidence/README.tr.md)
+
+**Durum: CONTINUE.** İki yakın çalışma incelendi; bu bir sistematik tarama veya deney değil. Paylaşılan Gemini kartını okuyan ve üç bakışı yazan yardımcı ChatGPT; Gemini denemesi veya bağımsız hakemlik değil.
+
+- **Light — G01:** [OpenScholar](https://www.nature.com/articles/s41586-025-10072-4) literatürden kaynak getiriyor, atıflı sentez üretiyor ve kendi çıktısını yeniden denetliyor. [Co-Scientist](https://www.nature.com/articles/s41586-026-10644-y) araştırmacının yönlendirmesiyle uzmanlaşmış ajanların hipotez önerip eleştirmesini sağlıyor. O yüzden “atıflı sentez veya farklı AI rollerinin tartışması ilk kez yapılıyor” diyemeyiz. Daha dar aday katkı şu: **Çözülemeyen itirazı kaybedilmeden tutan ve insan kararını dosyanın belirli sürümüne bağlayan süreci sınamak.** Bunun da özgünlüğü daha geniş karşılaştırmayla doğrulanmalı.
+- **Dark — G02:** B’ye de C’yle aynı üç soru verilsin: **Hangi iddia neye dayanıyor? Hangi karşı örnek veya alternatif sonucu değiştirir? Kim etkileniyor ve insanın karar vermek için neye ihtiyacı var?** B’de tek model bu üç soruyla kendi yanıtını denetler. C’de aynı model bu soruları üç ayrı role dağıtır ve roller itiraz alışverişi yapar. Kanıt paketi ve çıktı biçimi aynı; işlem sınırı kıyaslanabilir olsun ve gerçek token kullanımı, süre, uzunluk raporlansın. A düz yanıt olarak kalsın. C, inceleme yükü hesaba katıldığında B’yi anlamlı biçimde geçmezse bunu açıkça yazalım. Fark çıkarsa da bu, bütün sürecin etkisidir; tek başına rol ayrımının etkisi sayılmaz.
+- **Human — G03:** Öğrenmeyi ayrı ölçelim. Araştırmacıya daha önce görmediği bir vaka verelim ve AI olmadan üç şey isteyelim: dayanağı olmayan bir sonucu işaretle, belirleyici kaynak bölümünü göster, hangi kararın değişeceğini açıkla. Bunu AI ile yapılan görevin kalitesinden ve inceleme süresinden ayrı ölçelim. AI’ya haklı itiraz da doğru cevap sayılmalı. Henüz katılımcı deneyi veya fayda ölçümü yok.
+- **G04:** Kaynak yeri ve sürümünü tut; önceki çalışmanın bulgusunu NH-001’in önerisinden ve ileride toplanacak veriden ayır.
+
+**Yazar incelemesinden önce kalan:** Arama ve eleme kaydını genişletmek, puanlama kuralını ve anlamlı fark eşiğini yazmak, sentetik örnekle kör puanlamayı prova etmek. Gerçek çalışmada bağımsız değerlendirme ve gerekiyorsa izinler ayrıca yazılacak. Bu turda yeniden devir veya özel makalede değişiklik yok.

@@ -11,3 +11,4 @@
 [Yazarın devir kararı](003/AuthorDecision.tr.md) · Yazar devir onayı verdi.
 
 - [004 · Kaynak ve yöntem eksikleri için yeniden açıldı](004/README.tr.md)
+- [005 · En yakın çalışmalar ve denk karşılaştırma](005/README.tr.md)

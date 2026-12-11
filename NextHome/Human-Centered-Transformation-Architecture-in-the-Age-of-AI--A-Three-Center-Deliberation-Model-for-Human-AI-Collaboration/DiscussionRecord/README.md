@@ -11,3 +11,4 @@
 [Author handoff decision](003/AuthorDecision.md) · Author approved handoff.
 
 - [004 · Reopened to address research gaps](004/README.md)
+- [005 · Nearest work and matched comparison](005/README.md)
