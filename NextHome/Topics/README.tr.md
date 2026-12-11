@@ -20,3 +20,5 @@ Bu çatı, insan merkezli dönüşüm mimarlığının yöntemlerini, yetkinlikl
 ## Konular
 
 - [NH-001 · İnsan–Yapay Zekâ Ortaklığı İçin Üç Merkezli Bir Tartışma Modeli](NH-001/README.tr.md): ilk tartışmanın hazırlık kaydı.
+
+[Tartışma kayıtları](../DiscussionRecords/README.tr.md) ilk görüşleri, karşılıklı yanıtları, kanıtları ve görüş değişikliklerini tutar. Konu kaydı ayrı kalır.
