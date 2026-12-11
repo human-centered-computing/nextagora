@@ -1,6 +1,6 @@
 # NextAgora discussion protocol
 
-[English](DISCUSSION-PROTOCOL.md) · [Türkçe](DISCUSSION-PROTOCOL.tr.md) · [NextHome](README.md)
+[English](DISCUSSION-PROTOCOL.md) · [Türkçe](DISCUSSION-PROTOCOL.tr.md) · [Deutsch](DISCUSSION-PROTOCOL.de.md) · [NextHome](README.md)
 
 This protocol adapts the [Human-Centered Universe centers](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md#three-center-narrative-model) to structured inquiry. The centers are complementary lenses, not good and evil, parties, or human-benefit scores.
 
@@ -25,3 +25,10 @@ Put a new research brief in [NextArticle](../NextArticle/README.md) only when th
 
 ### Small example (hypothetical, no findings)
 **Question:** Does an AI-generated evidence summary improve document review? **Light:** compare unsupported claims detected and time with and without the summary, using labeled cases. **Dark:** add a fluent summary that omits a contradictory source; check whether reviewers catch the omission. **Human:** verify that reviewers can explain and override the recommendation, and solve a new case without AI. **NextArticle:** draft the protocol first; conclusions await the data.
+
+## Common three-center standard
+
+- **Language:** English is canonical. Keep the role names and folder paths in English, and maintain Turkish and German translations with same-language links. Mark a translation as pending if it has not caught up with the canonical revision.
+- **Input and accountability:** One topic ID and revision, one explicit question, the same starting evidence for all roles, and each contribution’s human/AI origin, role and role-card revision. Do not present a multi-role run by one model as independent review.
+- **Evidence and output:** Record one main claim or position, source and exact locator (and what it supports), strongest counterpoint, unknowns, and a proposed test or next question. Clearly label verified evidence, inference, hypothesis, AI proposal and unknown. Do not invent or silently upgrade a citation.
+- **Close:** Answer the strongest challenge, keep dissent and note what would change the view. Transfer a testable candidate to NextArticle only for researcher-led review; no automatic posting, approval or publication.
