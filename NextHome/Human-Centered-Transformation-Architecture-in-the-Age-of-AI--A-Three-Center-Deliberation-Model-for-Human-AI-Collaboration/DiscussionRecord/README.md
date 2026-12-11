@@ -1,5 +1,5 @@
-# Discussion Record · NH-001
+# NH-001 · DiscussionRecord
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NH-001](../README.md) · [Discussion Record](../../DiscussionRecord/README.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NH-001](../README.md)
 
-- [001](001/README.md): Prepared, not started. No contributions, sources or findings recorded.
+- [001](001/README.md) — Open: three opening positions and a cross-challenge recorded. No experiment, measured human benefit or human approval.

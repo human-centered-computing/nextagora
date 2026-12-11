@@ -1,5 +1,5 @@
-# Diskussionsprotokoll · NH-001
+# NH-001 · DiscussionRecord
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NH-001](../README.de.md) · [Diskussionsprotokoll](../../DiscussionRecord/README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NH-001](../README.de.md)
 
-- [001](001/README.de.md): Vorbereitung; die Runde hat noch nicht begonnen. Keine Beiträge, Quellen oder Befunde erfasst.
+- [001](001/README.de.md) — Offen: drei Anfangspositionen und eine gegenseitige Befragung sind dokumentiert. Kein Experiment, kein gemessener menschlicher Nutzen und keine menschliche Freigabe.

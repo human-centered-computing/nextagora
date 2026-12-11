@@ -2,7 +2,7 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [NextHome](../README.de.md)
 
-**Stand:** Vorbereitung; die erste Diskussionsrunde und die tatsächliche Literaturrecherche sind noch nicht begonnen.
+**Stand:** Runde 001 ist offen; kein Experiment.
 
 **Frage:** Liefert eine KI-Diskussion mit drei getrennten Rollen Forschenden besser nachvollziehbare Belege, Alternativen und Hinweise auf menschliche Folgen als eine einzelne KI-Antwort mit derselben Ausgangslage?
 
