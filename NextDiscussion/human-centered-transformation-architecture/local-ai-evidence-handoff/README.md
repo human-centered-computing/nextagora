@@ -6,6 +6,12 @@
 
 The question is not whether a local AI can write a fluent report. It is whether another person can take over a project using that report, trace each important claim to the right project record, and know when a decision still needs a human.
 
+## Draft introduction for discussion
+
+In a NextLife task handoff, a useful report must do more than sound plausible: its choice of next step must be traceable to records the recipient can check. Research on [citation-supported generation](https://aclanthology.org/2023.emnlp-main.398/) motivates testing support rather than the mere presence of a citation. Work on [selective answering](https://aclanthology.org/2020.acl-main.503/) motivates measuring when a system should decline to answer, and [human–AI interaction guidelines](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/) motivate making limitations visible and supporting human correction. This pilot applies these ideas to a bounded NextLife task: identify the task status, cite the relevant records, and defer when there is not enough evidence. Its initial synthetic results motivate a stricter evaluation, not deployment.
+
+Use the [article evidence file](EVIDENCE.md) before discussing a claim. Recheck whenever evidence or a claim changes and before moving the discussion to NextArticle.
+
 ## Three profiles, one evaluation
 
 | Profile | Intended use | Current evidence |
