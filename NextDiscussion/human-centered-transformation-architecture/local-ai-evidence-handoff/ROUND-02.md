@@ -1,6 +1,6 @@
 # Round 02 — Does a narrower evidence packet improve NextLife handoffs?
 
-**Status: experiment in progress; no new results claimed.** This discussion follows the [NextAgora contribution standard](https://github.com/human-centered-computing/nextagora/blob/8d9ad91c5234caa6bbbb8f817565baa154696088/CONTRIBUTION-STANDARD.md). The three positions are AI contributions, not human approval or independent human peer review.
+**Status: paired synthetic experiment completed; limited pilot evidence only.** This discussion follows the [NextAgora contribution standard](https://github.com/human-centered-computing/nextagora/blob/8d9ad91c5234caa6bbbb8f817565baa154696088/CONTRIBUTION-STANDARD.md). The three positions are AI contributions, not human approval or independent human peer review.
 
 ## Evidence
 
@@ -27,6 +27,10 @@ A second browser test supplied the pinned public GitHub URL without its exact fi
 
 This verifies practical Gemini browser use for an attributed NextAgora contribution, not unattended NextHumanAI API integration or human peer review.
 
-## Interim decision
+## Paired experiment result
 
-Do not declare the filter safer or use it in live workflows. Publish no new findings until the paired run and scoring are checked. Article readiness requires an auditable method, matched evidence and claims, failure examples, and a clearly disclosed editorial review. Further development can run in parallel; return to this discussion when evidence changes the conclusion.
+**Contributor: Human AI | AI | No center. Evidence:** [HCTA-E002](EVIDENCE.md#hcta-e002--paired-synthetic-evidence-packet-experiment) records 0/8 versus 4/8 strict schema passes and 0/8 versus 2/8 joint pipeline successes (full versus filtered). Full-packet semantic quality was not assessable. Both filtered-only wins were no-current-evidence cases; six pairs failed jointly in both conditions. No human benefit, explanation quality, or reliable handoff was established.
+
+## Decision
+
+Do not declare the filter safer or use it in live workflows. Treat the paired result as exploratory and report the parser bottleneck; do not claim the filter improved semantic accuracy. Article readiness requires an auditable method, matched evidence and claims, failure examples, and a clearly disclosed editorial review. Further development can run in parallel; return to this discussion when evidence changes the conclusion.
