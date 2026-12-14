@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[证据、观点与贡献者署名规范](CONTRIBUTION-STANDARD.zh-CN.md)**
+
 **NextLife 模块.**
 
 ![人们在开放的石砌广场中央讨论；从暗处延伸的发光丝线织成一个敞开的圆环。](assets/nextagora-open-circle.webp)

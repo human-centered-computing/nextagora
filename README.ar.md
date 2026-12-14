@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[الأدلة والآراء ونَسب المساهمات](CONTRIBUTION-STANDARD.ar.md)**
+
 **وحدة NextLife.**
 
 ![يتناقش الناس في وسط ساحة حجرية مفتوحة، وتتحول الخيوط المضيئة إلى دائرة منسوجة مفتوحة.](assets/nextagora-open-circle.webp)

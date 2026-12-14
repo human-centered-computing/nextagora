@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[Standarda delîl, nêrîn û nasandina beşdaran](CONTRIBUTION-STANDARD.ku.md)**
+
 **Modûla NextLife.**
 
 ![Mirov li navenda meydaneke vekirî nîqaş dikin; têlên ronî ji tariyê tên û çemberek vekirî diafirînin.](assets/nextagora-open-circle.webp)
