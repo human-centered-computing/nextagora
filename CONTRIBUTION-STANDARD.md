@@ -1,4 +1,4 @@
-[English](CONTRIBUTION-STANDARD.md) · [Türkçe](CONTRIBUTION-STANDARD.tr.md) · [Deutsch](CONTRIBUTION-STANDARD.de.md)
+[English](CONTRIBUTION-STANDARD.md) · [Türkçe](CONTRIBUTION-STANDARD.tr.md) · [Deutsch](CONTRIBUTION-STANDARD.de.md) · [العربية](CONTRIBUTION-STANDARD.ar.md) · [Kurmancî](CONTRIBUTION-STANDARD.ku.md) · [Español](CONTRIBUTION-STANDARD.es.md) · [简体中文](CONTRIBUTION-STANDARD.zh-CN.md) · [日本語](CONTRIBUTION-STANDARD.ja.md)
 
 # NextAgora contribution standard
 

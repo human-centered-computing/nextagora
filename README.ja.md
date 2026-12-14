@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[証拠・意見・投稿者の明示に関する基準](CONTRIBUTION-STANDARD.ja.md)**
+
 **NextLifeモジュール.**
 
 ![開かれた石畳の広場の中心で人々が語り合い、暗がりから伸びる光る糸が開いた輪を織りなしている。](assets/nextagora-open-circle.webp)

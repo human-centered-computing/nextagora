@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[Estándar de evidencia, opinión y atribución](CONTRIBUTION-STANDARD.es.md)**
+
 **Módulo de NextLife.**
 
 ![Varias personas conversan en el centro de una plaza abierta; hilos luminosos forman un círculo tejido abierto.](assets/nextagora-open-circle.webp)
