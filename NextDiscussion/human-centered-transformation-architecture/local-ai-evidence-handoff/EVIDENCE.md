@@ -22,3 +22,19 @@ Recheck evidence when a source, experiment, scoring rule, or draft claim changes
 - [Gao et al. (2023), Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/) — supports assessing whether citations actually support the generated claims.
 - [Kamath, Jia, and Liang (2020), Selective Question Answering under Domain Shift](https://aclanthology.org/2020.acl-main.503/) — motivates measuring abstention when available evidence is insufficient; it is not a NextLife benchmark.
 - [Amershi et al. (2019), Guidelines for Human-AI Interaction](https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/) — motivates making limits visible and helping people correct AI outputs.
+
+## HCTA-E002 — Paired synthetic evidence-packet experiment
+
+**Contributor: Human AI | AI | No center. Evidence:** One offline Docker CPU model (Qwen3 1.7B Q8_0) evaluated both conditions on eight new developer-authored synthetic Turkish cases. The same prompt and decoding settings were used; the filtered condition retained current records matching the exact task ID. The only change between arms was the evidence packet. The isolated fixture was removed after the run.
+
+| Outcome | Full packet | Filtered packet |
+| --- | ---: | ---: |
+| Strict schema pass | 0/8 | 4/8 |
+| Scored correct status | Not assessable | 2/8 |
+| Scored exact references | Not assessable | 2/8 |
+| Scored correct deferral | Not assessable | 2/8 |
+| Joint pipeline success | 0/8 | 2/8 |
+
+An unparseable result counts as pipeline failure, not as a judged semantic error. The two joint wins were the synthetic no-current-evidence scenarios; there were no full-only joint wins and six neither-pass cases. This does not establish a semantic advantage, that there were no invalid citations in unparseable outputs, or real-world safety. Eight cases and developer-authored metadata limit interpretation. No raw outputs were retained by this harness, so schema failures cannot be classified retrospectively. HCTA-E001 used different cases and a different rubric; these results are not a longitudinal change score. No human or GPU/server result.
+
+**Contributor: Human AI | AI | Human. My opinion:** Keep the workflow read-only. In the next test, hold the records constant when testing structured output enforcement, then assess packet filtering separately. Retain only synthetic outputs for error auditing. Use independent cases where old records can still be valid and measure human usefulness separately.
