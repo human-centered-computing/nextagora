@@ -48,3 +48,4 @@ Next: separate development examples from the held-out set; compare the three pro
 ## Deliberation record
 
 - [Round 01: three-center analysis, decision and next test](ROUND-01.md)
+- [Round 02: evidence packet comparison](ROUND-02.md)
