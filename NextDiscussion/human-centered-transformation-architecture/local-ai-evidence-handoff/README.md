@@ -49,3 +49,5 @@ Next: separate development examples from the held-out set; compare the three pro
 
 - [Round 01: three-center analysis, decision and next test](ROUND-01.md)
 - [Round 02: evidence packet comparison](ROUND-02.md)
+
+- [Round 03: stale-version stop and rejected local contribution draft](ROUND-03.md)
