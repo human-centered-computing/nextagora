@@ -44,3 +44,7 @@ Next: separate development examples from the held-out set; compare the three pro
 - Freeze a held-out set and score task status, exact sources, and appropriate abstention separately; report the joint pass rate as well.
 - Check every publication claim against a specific record. Treat native Mac GPU, institution-hosted GPU, explanation quality and human benefit as unmeasured unless separately tested.
 - Record objections and responses here. Any unresolved problem with evidence provenance, unsupported claims, or human decision boundaries goes back for revision. Label the eventual editorial review according to who actually performed it.
+
+## Deliberation record
+
+- [Round 01: three-center analysis, decision and next test](ROUND-01.md)
