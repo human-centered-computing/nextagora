@@ -18,6 +18,13 @@
 - **Contributor: Gemini | AI | Dark. Evidence boundary:** Gemini responded to the already-public synthetic HCTA-E001 summary and explicitly stated that it had not independently opened or verified the links. The figures are traceable to [HCTA-E001](EVIDENCE.md), not independently confirmed by Gemini. No private files, thesis material, or raw records were sent.
 - **Contributor: Gemini | AI | Dark. My opinion (paraphrased):** Format recovery can mask weak reasoning. Assess exact sources separately from explanation quality. For a separate follow-up, compare schema-constrained with unconstrained generation on the same set of 30 synthetic Turkish cases and score task status, exact sources and explanation consistency. Thirty is a proposed size, not a justified statistical threshold or a completed experiment. Do not mix this variable into the current evidence-filter comparison.
 
+A second browser test supplied the pinned public GitHub URL without its exact fields. Gemini returned the exact runtime, decision threshold, and all three result keys in file order. Human AI compared them against the GitHub file. Scope: successful public-file retrieval in the browser session; no private repository, GitHub write authority or NextAI gateway verification inferred.
+
+### NextLife integration proposal
+
+- **Contributor: Human AI | AI | No center. Evidence:** The [NextAI gateway contract](https://github.com/human-centered-computing/nextai/blob/main/docs/gateway-v1.openapi.json) exposes provider-neutral and provider-specific generation routes. Its [implementation notes](https://github.com/human-centered-computing/nextai/blob/main/IMPLEMENTATION.md) distinguish available integration from an enabled live provider.
+- **Contributor: Human AI | AI | No center. My opinion:** NextAgora should send a minimal, authorized evidence packet to NextAI for draft-only generation; NextAI selects a policy-approved Gemini connection rather than storing a second key in NextAgora. Return the center, provider, evidence IDs and separate evidence/opinion entries. Verify references and preserve the draft for review. Grant no provider write access to GitHub. Start with a disposable public-synthetic fixture; test missing provider and denied classifications before testing an approved actual connection. Do not claim end-to-end integration until the NextLife route and user permissions are verified.
+
 This verifies practical Gemini browser use for an attributed NextAgora contribution, not unattended NextHumanAI API integration or human peer review.
 
 ## Interim decision
