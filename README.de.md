@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[Standard für Belege, Meinungen und Zuordnung](CONTRIBUTION-STANDARD.de.md)**
+
 [![Offene Fragen](assets/council-open-questions-de.svg)](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.de.md)
 
 **NextLife-Modul.**
