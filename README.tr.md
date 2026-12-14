@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[Kanıt, görüş ve katkı sahibi standardı](CONTRIBUTION-STANDARD.tr.md)**
+
 [![Açık sorular](assets/council-open-questions-tr.svg)](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.tr.md)
 
 **NextLife modülü.**
