@@ -2,6 +2,8 @@
 
 # NextAgora
 
+**[Evidence, opinion and contributor attribution standard](CONTRIBUTION-STANDARD.md)**
+
 [![Open questions](assets/council-open-questions-en.svg)](NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/human-ai-oversight/NEXT-COUNCIL-OPEN-QUESTIONS.md)
 
 **NextLife module.**
