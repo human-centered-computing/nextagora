@@ -1,5 +1,7 @@
 # NextDiscussion
 
+**[Required contribution standard: evidence, opinion and attribution](../CONTRIBUTION-STANDARD.md)**
+
 [Next Home: Human–AI collaboration discussion](../NextHome/human-ai-discussion/README.md)
 
 [Human-Centered Social](human-centered-social/README.md)
