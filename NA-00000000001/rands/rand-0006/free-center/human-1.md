@@ -1,9 +1,3 @@
-# Human One · Murat Delen
+# Human One · Murat Delen · R06
 
-Recorded selection: **Free / as oneself**, no center.
-
-Participation as oneself with no center selected. It is not a center.
-
-Human One · Murat Delen explicitly joined as himself. His human product direction: start from a need in ordinary language; software expertise is not an entry requirement. The public round report records the product direction, not the underlying private participation record.
-
-[Human One](https://github.com/human-centered-computing/nextagora/blob/5c44367fb722ed35e5032546af3527aa524bd303/NextHome/DiscussionRecord/human-centered-transformation-ai-software-development/HUMAN-ONE.md) · [Public R06 report](https://github.com/human-centered-computing/nextdeveloper/blob/e689b14d8792d52e94d7a87b5b8b35bed42ae03f/prototypes/human-transformation-workspace/ROUND-06.tr.md)
+This path is retained for existing links. Read the [authoritative human-0001 record](human-0001.md).

@@ -14,7 +14,7 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 
 ## Human contribution · perspective not recorded
 
-[Human One · Murat Delen](unassigned/human-1.md) asked contributors to choose a perspective and state the strengths and weaknesses. This was a discussion instruction, not a recorded choice for Murat or a final design decision.
+[Human One · Murat Delen](unassigned/human-0001.md) asked contributors to choose a perspective and state the strengths and weaknesses. This was a discussion instruction, not a recorded choice for Murat or a final design decision.
 
 ## AI contributions · perspectives not recorded
 
