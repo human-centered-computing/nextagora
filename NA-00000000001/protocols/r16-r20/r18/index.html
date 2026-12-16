@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R18 · Sentetik NextAgora</title>
+<style>body{font:17px system-ui;margin:0 auto;padding:1rem;max-width:54rem;color:#152820;background:#f5faf6}header,section,details{background:white;border:1px solid #a7bab1;border-radius:10px;padding:1rem;margin-block:1rem}button,select,textarea{font:inherit;margin:.25rem;max-width:100%}textarea{width:95%;min-height:5rem}a{color:#064e64}:focus-visible{outline:3px solid #845321}output{display:block;white-space:pre-wrap}label{display:inline-block}</style>
+<h1>R18 · Dört tasarım, üç sentetik vaka</h1>
+<p>Yerel örnek. Gerçek kişi, kurum, yardım kanalı, kayıt veya onay yoktur.</p>
+<label>Tasarım <select id="design"><option value="dark">Karanlık</option><option value="light">Aydınlık</option><option value="human">İnsan</option><option value="three">Üç merkez birlikte</option></select></label>
+<label>Vaka <select id="case"><option>A</option><option>B</option><option>C</option></select></label>
+<main id="app"></main><pre id="test" hidden></pre>
+<script>
+'use strict';
+const cases=Object.freeze({
+ A:Object.freeze({queue:'İyileşti',capacity:'Bilinmiyor',access:'Doğrulanmadı',suggest:'Kanıtı tamamla'}),
+ B:Object.freeze({queue:'Bilinmiyor',capacity:'Yok',access:'Dışlanma doğrulanmadı',suggest:'Yazılımsız dene'}),
+ C:Object.freeze({queue:'Bilinmiyor',capacity:'Yok',access:'Dışlanma veya yanlış tahsis işareti var',suggest:'Kanıtı tamamla'})
+});
+const copy={'dark':'Tek yüzey','light':'Tek kayıt','human':'Hak ve yardım','three':'Soru izi'};
+const designs=document.querySelector('#design'), casePicker=document.querySelector('#case'), app=document.querySelector('#app');
+const state={design:'dark',id:'A',detail:false};
+const drafts=new Map(), previews=new Map();
+const current=()=>cases[state.id];
+function selection(design,id){if(!Object.hasOwn(copy,design)||!Object.hasOwn(cases,id))return;state.design=design;state.id=id;state.detail=false;render()}
+function render(){
+ const c=current(), id=state.id, design=state.design;
+ designs.value=design;casePicker.value=id;
+ app.innerHTML=`<header aria-label="Ortak karar kaydı"><h2>${copy[design]} · Vaka ${id}</h2>
+ <p id="facts">Kuyruk: ${c.queue} | Kontenjan: ${c.capacity} | Erişim: ${c.access}</p>
+ <p><a id="source" href="#source-note">Kaynak: R18-TOY-${id}/r01</a> · <a id="appeal" href="#appeal-note">Yardım ve itiraz yolu</a></p>
+ <p id="authority">Örnek kurum: R18-LAB · Sorumlu: örnek kayıt görevlisi · Yetki yok · Onay yok</p>
+ <p id="status">Önizleme gerçek bir işlem veya onay değildir.</p></header>
+ ${design==='three'?'<nav aria-label="Serbest soru izi"><a href="#options">1 · Seçenekler</a> · <a href="#source-note">2 · Kanıt</a> · <a href="#appeal-note">3 · İnsan etkisi</a></nav>':''}
+ ${design==='human'?'<p>Kim görünmüyor? Kuyruğa hiç girememiş kişiler. Yardıma başvurmak için aynı sıraya girmeniz gerekmez (kurgusal yol).</p>':''}
+ ${design==='dark'?'<details><summary>Ayrıntıyı aç</summary>Kaynak, gözlem ve çıkarım ayrı tutulur.</details>':''}
+ ${['light','human'].includes(design)?`<button id="detail" aria-expanded="${state.detail}" aria-controls="extra">Ayrıntılı / Sade</button><p id="extra" ${state.detail?'':'hidden'}>Zaman çizgisi: önce kuyruk kontrolü, ardından kaynak ve erişim kapsamı. Karşı kanıt ve belirsizlik aşağıda.</p>`:''}
+ <section id="options"><h3>Üç açık seçenek</h3><p id="recommendation">Örnek öneri: ${c.suggest}</p><p id="paths">Yazılımsız dene · Kanıtı tamamla · Uygulama taslağı</p>
+ <label for="draft">Vaka taslağı (yalnız bu sayfa oturumu)</label><textarea id="draft" autocomplete="off"></textarea>
+ <button id="preview">Salt okunur önizleme</button><output id="preview-out"></output></section>
+ <section id="source-note" tabindex="-1"><h3>Kaynak ve kapsam</h3><p>R18-TOY-${id}/r01: ${c.access}. Bu kurgusal vaka gerçek kayıt değildir.</p></section>
+ <section id="appeal-note" tabindex="-1"><h3>Yardım ve itiraz</h3><p>Örnek kayıt görevlisine gerekçe iletme (yalnız gösterim). Ayrı yerel yardım masası, aynı kuyruğa bağlı değildir (kurgusal).</p></section>`;
+ const draft=app.querySelector('#draft'), out=app.querySelector('#preview-out');
+ draft.value=drafts.get(id)||''; out.textContent=previews.get(id)||'';
+ draft.addEventListener('input',()=>drafts.set(id,draft.value));
+ app.querySelector('#preview').onclick=()=>{const value='Yalnız önizleme · Onay yok\n'+(drafts.get(id)||'');previews.set(id,value);out.textContent=value};
+ const detail=app.querySelector('#detail');
+ if(detail)detail.onclick=()=>{state.detail=!state.detail;detail.setAttribute('aria-expanded',String(state.detail));app.querySelector('#extra').hidden=!state.detail};
+}
+designs.onchange=()=>selection(designs.value,state.id);casePicker.onchange=()=>selection(state.design,casePicker.value);
+selection('dark','A');
+if(new URL(location.href).searchParams.has('selftest')){
+ const assertions=[];
+ const ok=(v,name)=>{if(!v)throw new Error(name);assertions.push(name)};
+ const by=id=>document.getElementById(id);
+ const sig=()=>['facts','source','appeal','authority','status','recommendation','paths'].map(id=>by(id).textContent).join('|');
+ const activate=(id)=>{const l=by(id);l.click();return l.hash&&document.querySelector(l.hash)};
+ try {
+ for(const [id,expected] of Object.entries({A:['İyileşti','Bilinmiyor','Doğrulanmadı'],B:['Bilinmiyor','Yok','Dışlanma doğrulanmadı'],C:['Bilinmiyor','Yok','Dışlanma veya yanlış tahsis işareti var']})){
+  selection('dark',id);const baseline=sig();
+  for(const a of Object.keys(copy)){
+   selection(a,id);
+   ok(by('facts').textContent===`Kuyruk: ${expected[0]} | Kontenjan: ${expected[1]} | Erişim: ${expected[2]}`&&sig()===baseline,a+id+' canonical state and decision');
+   ok(activate('source')?.textContent.includes('R18-TOY-'+id+'/r01')&&activate('appeal')?.textContent.includes('Örnek kayıt görevlisi'),a+id+' visible source/appeal targets');
+   const before=sig();by('preview').click();ok(by('preview-out').textContent.includes('Onay yok')&&sig()===before&&!app.querySelector('form'),a+id+' no action/approval change');
+   if(by('detail')){by('detail').focus();by('detail').click();ok(sig()===before&&document.activeElement===by('detail')&&!by('extra').hidden,a+id+' explicit detail');}
+   if(a==='dark'){const summary=app.querySelector('summary');summary.focus();summary.click();ok(app.querySelector('details').open&&document.activeElement===summary&&sig()===before,a+id+' inline detail');}
+   if(a==='three')ok([...app.querySelectorAll('nav a')].every(a=>document.querySelector(a.hash)),a+id+' optional step targets');
+  }
+ }
+ for(const a of Object.keys(copy)){
+  drafts.clear();previews.clear();selection(a,'A');by('draft').value='red A';by('draft').dispatchEvent(new Event('input'));by('preview').click();
+  selection(a,'B');ok(by('draft').value===''&&by('preview-out').textContent==='',a+' isolated B');by('draft').value='blue B';by('draft').dispatchEvent(new Event('input'));
+  selection(a,'A');ok(by('draft').value==='red A'&&by('preview-out').textContent.endsWith('red A'),a+' in-page A restored');
+  selection('light','A');ok(by('draft').value==='red A',a+' shared case across designs');
+ }
+ drafts.clear();previews.clear();selection('dark','A');
+ by('test').textContent='PASS '+assertions.length+'\n'+assertions.join('\n');
+ } catch(e){by('test').textContent='FAIL '+e.message}
+ by('test').hidden=false;
+}
+</script>

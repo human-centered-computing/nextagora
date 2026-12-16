@@ -1,0 +1,61 @@
+PASS 60
+darkA canonical state and decision
+darkA visible source/appeal targets
+darkA no action/approval change
+darkA inline detail
+lightA canonical state and decision
+lightA visible source/appeal targets
+lightA no action/approval change
+lightA explicit detail
+humanA canonical state and decision
+humanA visible source/appeal targets
+humanA no action/approval change
+humanA explicit detail
+threeA canonical state and decision
+threeA visible source/appeal targets
+threeA no action/approval change
+threeA optional step targets
+darkB canonical state and decision
+darkB visible source/appeal targets
+darkB no action/approval change
+darkB inline detail
+lightB canonical state and decision
+lightB visible source/appeal targets
+lightB no action/approval change
+lightB explicit detail
+humanB canonical state and decision
+humanB visible source/appeal targets
+humanB no action/approval change
+humanB explicit detail
+threeB canonical state and decision
+threeB visible source/appeal targets
+threeB no action/approval change
+threeB optional step targets
+darkC canonical state and decision
+darkC visible source/appeal targets
+darkC no action/approval change
+darkC inline detail
+lightC canonical state and decision
+lightC visible source/appeal targets
+lightC no action/approval change
+lightC explicit detail
+humanC canonical state and decision
+humanC visible source/appeal targets
+humanC no action/approval change
+humanC explicit detail
+threeC canonical state and decision
+threeC visible source/appeal targets
+threeC no action/approval change
+threeC optional step targets
+dark isolated B
+dark in-page A restored
+dark shared case across designs
+light isolated B
+light in-page A restored
+light shared case across designs
+human isolated B
+human in-page A restored
+human shared case across designs
+three isolated B
+three in-page A restored
+three shared case across designs
