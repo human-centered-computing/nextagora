@@ -4,6 +4,12 @@
 
 These records do not infer a center from role, model, viewpoint, or interface.
 
+## Human
+
+- [Human One · Murat Delen](human-1.md)
+
+## AI
+
 - [Gemini](ai-2.md)
 - [Claude](ai-3.md)
 - [Codex](ai-4.md)

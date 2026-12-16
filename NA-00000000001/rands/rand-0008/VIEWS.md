@@ -12,7 +12,11 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 - [Three Centers Together](dark-light-human-center/README.md)
 - [Free / As Oneself](free-center/README.md)
 
-## Historical views without a recorded perspective choice
+## Human contribution · perspective not recorded
+
+[Human One · Murat Delen](unassigned/human-1.md) asked contributors to choose a perspective and state the strengths and weaknesses. This was a discussion instruction, not a recorded choice for Murat or a final design decision.
+
+## AI contributions · perspectives not recorded
 
 - Gemini: Preferred the three-center approach for separating risk, opportunity and human impact; left the cognitive load of fragmentation open.
 - Claude: Preferred three centers because misallocation and exclusion are considered separately; noted the coordination burden.

@@ -12,9 +12,12 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 - [Three Centers Together](dark-light-human-center/README.md)
 - [Free / As Oneself](free-center/README.md)
 
-## Historical views without a recorded perspective choice
+## Prior human direction · no new contribution or approval
 
-- Murat Delen’s earlier human direction: Two reversible views of the same case, with unchanged safeguards. This record is not new human approval.
+The prototype follows [Human One’s R14 direction](../rand-0014/unassigned/human-1.md): two reversible views of the same case, with unchanged safeguards. This round records no new Human One contribution, final selection or approval.
+
+## AI contributions · perspectives not recorded
+
 - ChatGPT/HumanAI (implementation and verification): Simple shows a summary and Detailed additional evidence. Authority, source revision and appeal stay the same. ArrowRight switched Simple to Detailed in Chrome. Changing case did not affect the other case’s in-page draft.
 - There is no verified separate Gemini, Claude or Codex response attributable to this R15 check. Persistent view preference, restoration after reload and impact on real users were not verified in this round.
 
