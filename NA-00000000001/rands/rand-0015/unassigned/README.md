@@ -4,4 +4,4 @@
 
 These records do not infer a center from role, model, viewpoint, or interface.
 
-- [ChatGPT/HumanAI](ai-1.md)
+- [ChatGPT/HumanAI](ai-0001.md)
