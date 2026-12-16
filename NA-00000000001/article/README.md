@@ -14,3 +14,5 @@ This is the opening of topic **NA-00000000001** for NextArticle, not a submissio
 - The read-only GitHub workflow checks updates and compiles the manuscript with no shell escape. An authorized contributor still commits changed files and the normal PR policy applies; the workflow does not publish or merge anything.
 
 Local compilation, if TeX Live is available: run `pdflatex -no-shell-escape -halt-on-error manuscript.tex` twice from this directory. Do not commit generated PDF or TeX logs.
+
+The full manuscript now synthesizes R01–R15 in its main results table and discusses the latest reversible-view checks separately from the generated appendix. SCIE-style structure does not mean journal readiness, submission, indexing or acceptance. The human design decision and exact-version manuscript review remain pending.
