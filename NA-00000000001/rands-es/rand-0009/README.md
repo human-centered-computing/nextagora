@@ -1,0 +1,21 @@
+# rand-0009 · Cuatro vistas locales comparables
+
+Vista de lectura · Español
+
+[English](../../rands/rand-0009/README.md) · [Türkçe](../../rands-tr/rand-0009/README.md) · [Deutsch](../../rands-de/rand-0009/README.md) · [العربية](../../rands-ar/rand-0009/README.md) · [Kurmancî](../../rands-ku/rand-0009/README.md) · [Español](../../rands-es/rand-0009/README.md) · [日本語](../../rands-ja/rand-0009/README.md) · [简体中文](../../rands-zh-CN/rand-0009/README.md) · [Français](../../rands-fr/rand-0009/README.md) · [Русский](../../rands-ru/rand-0009/README.md)
+
+[Índice de rondas](../README.md) · [Registro fuente](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0009/README.md) · [Evidencia común](../../rands/rand-0009/EVIDENCE.md) · [Registro común de contribuciones](../../rands/rand-0009/VIEWS.md)
+
+No consta una nueva revisión humana autorizada de este resumen. La traducción no sustituye al registro fuente ni a las contribuciones.
+
+## Resumen y límites
+
+El mismo caso sintético se presenta de cuatro maneras; esto no mide facilidad de uso ni acceso real.
+
+## Orientación registrada
+
+Comparar las presentaciones sin variar el contenido del caso.
+
+## Siguiente pregunta
+
+¿Podrían distintas distribuciones llevar a decisiones diferentes para el mismo caso?

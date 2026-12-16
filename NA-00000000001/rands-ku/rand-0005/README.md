@@ -1,0 +1,21 @@
+# rand-0005 · Veqetandina protokolê
+
+Dîmena xwendinê · Kurmancî
+
+[English](../../rands/rand-0005/README.md) · [Türkçe](../../rands-tr/rand-0005/README.md) · [Deutsch](../../rands-de/rand-0005/README.md) · [العربية](../../rands-ar/rand-0005/README.md) · [Kurmancî](../../rands-ku/rand-0005/README.md) · [Español](../../rands-es/rand-0005/README.md) · [日本語](../../rands-ja/rand-0005/README.md) · [简体中文](../../rands-zh-CN/rand-0005/README.md) · [Français](../../rands-fr/rand-0005/README.md) · [Русский](../../rands-ru/rand-0005/README.md)
+
+[Lîsteya geran](../README.md) · [Tomara çavkanî](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0005/README.md) · [Delîlên hevpar](../../rands/rand-0005/EVIDENCE.md) · [Tomara beşdariyên hevpar](../../rands/rand-0005/VIEWS.md)
+
+Ji bo vê kurteyê nirxandineke nû ya mirovî ya destûrdar nehatiye tomarkirin. Werger şûna çavkanî an beşdariyan nagire.
+
+## Kurte û sînor
+
+Nîqaş, sêwirandin û verastkirina piştre ji hev vediqetîne; ne berhemeke dîtbar û ne jî encameke nû ya pêkanînê heye.
+
+## Rêya tomarkirî
+
+Dora protokolê wek berhemeke sêwirandinê nehesibîne.
+
+## Pirsa pêş
+
+Di prototîpa pêş de kîjan biryar divê pêşî xuya bibe?

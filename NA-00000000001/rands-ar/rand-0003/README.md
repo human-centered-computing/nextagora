@@ -1,0 +1,21 @@
+# rand-0003 · التمييز بين خطة جمع الأدلة والملاحظة
+
+عرض القراءة · العربية
+
+[English](../../rands/rand-0003/README.md) · [Türkçe](../../rands-tr/rand-0003/README.md) · [Deutsch](../../rands-de/rand-0003/README.md) · [العربية](../../rands-ar/rand-0003/README.md) · [Kurmancî](../../rands-ku/rand-0003/README.md) · [Español](../../rands-es/rand-0003/README.md) · [日本語](../../rands-ja/rand-0003/README.md) · [简体中文](../../rands-zh-CN/rand-0003/README.md) · [Français](../../rands-fr/rand-0003/README.md) · [Русский](../../rands-ru/rand-0003/README.md)
+
+[فهرس الجولات](../README.md) · [السجل المصدر](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0003/README.md) · [الأدلة المشتركة](../../rands/rand-0003/EVIDENCE.md) · [السجل المشترك للمساهمات](../../rands/rand-0003/VIEWS.md)
+
+لا توجد مراجعة بشرية جديدة موثقة لهذا الملخص. لا تحل الترجمة محل السجل المصدر أو المساهمات.
+
+## الملخص والحدود
+
+يفصل السجل بين التحقق المخطط والملاحظة المتاحة؛ ولا يُعرف وضع الغائبين عنه.
+
+## الاتجاه المسجّل
+
+عدم استخدام تسمية بوصفها دليلًا عندما لا يوجد قياس.
+
+## السؤال التالي
+
+كيف نُبقي الحالات المرصودة وغير المرصودة ظاهرة معًا؟

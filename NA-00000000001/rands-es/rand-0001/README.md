@@ -1,0 +1,21 @@
+# rand-0001 · Primer prototipo del espacio de trabajo
+
+Vista de lectura · Español
+
+[English](../../rands/rand-0001/README.md) · [Türkçe](../../rands-tr/rand-0001/README.md) · [Deutsch](../../rands-de/rand-0001/README.md) · [العربية](../../rands-ar/rand-0001/README.md) · [Kurmancî](../../rands-ku/rand-0001/README.md) · [Español](../../rands-es/rand-0001/README.md) · [日本語](../../rands-ja/rand-0001/README.md) · [简体中文](../../rands-zh-CN/rand-0001/README.md) · [Français](../../rands-fr/rand-0001/README.md) · [Русский](../../rands-ru/rand-0001/README.md)
+
+[Índice de rondas](../README.md) · [Registro fuente](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0001/README.md) · [Evidencia común](../../rands/rand-0001/EVIDENCE.md) · [Registro común de contribuciones](../../rands/rand-0001/VIEWS.md)
+
+No consta una nueva revisión humana autorizada de este resumen. La traducción no sustituye al registro fuente ni a las contribuciones.
+
+## Resumen y límites
+
+La necesidad y el proceso de transformación aparecen en un mismo lugar, sin una prueba real de instalación o uso.
+
+## Orientación registrada
+
+Conservar la versión combinada como candidata de comparación.
+
+## Siguiente pregunta
+
+¿Cómo se distinguen los enfoques con tres centros y sin centros nombrados?
