@@ -9,3 +9,5 @@
 - Human review invitation, submission, publication and live NextArticle entry: not authorized by this record and not performed.
 
 A possible NextArticle handoff must identify the exact version, authorized author decision, citations, unresolved objections and intended audience. A working folder or a GitHub commit is not publication or approval.
+
+The draft now reports evidence classes and limits for R01–R15. R14 remains open. R15 supplies local synthetic checks only; final design, actual participant outcomes and publication readiness remain unverified. Independent review, journal-specific citation and claim verification, and the author's exact-version decision are outstanding.

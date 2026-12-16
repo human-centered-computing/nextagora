@@ -1,43 +1,121 @@
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage[hidelinks]{hyperref}
+\usepackage{array,longtable,booktabs}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\urlstyle{same}
+\newcommand{\roundlink}[2]{\href{https://github.com/human-centered-computing/nextagora/blob/a18ca9d49c665eb8f75b4aa9e5f55201ce8774d1/NA-00000000001/rands/rand-#1/README.md}{#2}}
 \title{Human-Centered Transformation in Software Development in the Age of AI: Designing the Future with ChatGPT and Gemini, Developing Software with Claude and Codex}
 \author{Murat Delen (Human One)}
-\date{December 2026 \quad Working manuscript; not submitted}
+\date{December 2026 \quad Research manuscript draft, not submitted}
 
 \begin{document}
 \maketitle
-
 \begin{abstract}
-This working manuscript asks how a human-centered software-development workspace can make decisions and evidence easier to inspect without weakening the ability to challenge a decision or the obligation to obtain exact-version human approval. NextDeveloper is the case. The design record contains prototype comparisons and synthetic checks, not findings from human participants. No final design has been selected.
+\textbf{Background:} Digitizing a process can make its measured steps more visible while leaving unmet needs outside the record. \textbf{Aim:} Examine whether an AI-assisted software-development workspace can include non-software options, preserve access and appeal information, and keep consequential decisions subject to exact-revision human approval. \textbf{Method:} This design-science case report retrospectively synthesizes fifteen documented NextDeveloper rounds, separating human directions, attributed model suggestions, artifacts, and synthetic checks. \textbf{Results:} Prior comparisons exposed a trade-off between separate perspectives and continuous chronology. In R13, twelve of twelve synthetic layout--case checks followed a common decision rule. R15 exercised three synthetic cases in two reversible views and observed a keyboard transition, unchanged evidence and appeal information, and case-specific in-page drafts. \textbf{Conclusion:} The case provides a traceable prototype, not evidence of participant benefit, persistence, or policy superiority. No final design has been selected.
 \end{abstract}
+\noindent\textbf{Keywords:} human-centered transformation; AI-assisted software development; design science; human oversight; evidence traceability
 
 \section{Introduction}
-A human need does not automatically call for new software. A queue for course registration may improve after a simplified instruction even when some people remain unable to enter it. If the interface collapses these into a single resolved status, it can hide the continued access problem. This case treats better evidence, a process change without software, and targeted software development as alternatives.
+A human need is not necessarily a software problem. Simplifying course-registration instructions can reduce a visible queue while leaving people who could not enter it unobserved. Treating queue resolution as verified access obscures that unfinished question. The NextDeveloper case treats process improvement without code, additional evidence, and a bounded software change as alternatives.
 
-Research question: can user-selected, reversible views improve access to evidence and decisions while preserving accessible appeal, human control, and approval tied to an exact revision? The working Turkish title, using the author's wording, remains in the \href{https://github.com/human-centered-computing/nextagora/blob/5c44367fb722ed35e5032546af3527aa524bd303/NextArticle/human-centered-transformation-ai-software-development/README.tr.md}{versioned Turkish research record}.
+The research question is: \emph{Can user-selected, reversible views improve access to evidence and decisions without obscuring appeal, weakening human authority, or confusing a preview with approval?} This is a study of a documented prototype and its rationale, not a causal estimate of AI productivity or an institutional deployment. The author's exact title remains in the \href{https://github.com/human-centered-computing/nextagora/blob/5c44367fb722ed35e5032546af3527aa524bd303/NextArticle/human-centered-transformation-ai-software-development/README.tr.md}{Turkish research record}.
 
-\section{Research and proposed method}
-Design-science research distinguishes construction from evaluation \cite{hevner}. Human--AI interaction guidance suggests making uncertainty visible and enabling correction \cite{amershi}. These sources motivate the design; neither establishes an outcome for this prototype.
+\section{Research context}
+Design science distinguishes artifact construction from evaluation in context \cite{hevner}. Peffers et al. distinguish problem definition, design, demonstration, and evaluation \cite{peffers}. This provides a retrospective lens; a numbered round does not imply that all of those activities occurred.
 
-Compare a summary view and a detailed evidence view on the same synthetic case with the same permissions and decision rule. Record time, errors, rework, and whether a reviewer can trace a decision to its exact source. Check separately whether users can identify queue status, unresolved access, and approval status. The first safety condition is that an unauthorized or stale-version action must not produce a persistent change. A participant study would need separate ethics, consent and authorization checks before recruitment.
+Amershi et al. recommend communicating system capabilities and helping users correct errors \cite{amershi}. Shneiderman proposes treating automation and human control as separate dimensions \cite{shneiderman}. These works motivate visible evidence limitations and human authorization. Neither validates NextDeveloper.
 
-\section{Discussion and evidence limits}
-Earlier rounds preserve design disagreements. The record includes eight alternatives, four separately attributed candidates, then a comparison of their decision policy. R13 recorded 12 of 12 synthetic browser checks. R15 compared Simple and Detailed views on three synthetic cases, observed a keyboard transition, and kept per-case drafts separate within the open page. The views were reversible; stored preferences and restoration after reload were not established. Neither set of checks estimates usability, benefits to people, accessibility in deployment, or completeness of the production workflow. \textbf{No final design has been selected.}
+\section{Methods}
+\subsection{Materials and units of analysis}
+The corpus is fifteen design rounds for topic NA-00000000001, frozen at the \href{https://github.com/human-centered-computing/nextagora/blob/a18ca9d49c665eb8f75b4aa9e5f55201ce8774d1/NA-00000000001/rands/README.md}{pinned round register}. The unit is a round's recorded proposal or decision direction together with its available artifact or check. Repeated screenshots, file copies, and overlapping model summaries were not treated as independent observations. Only public evidence references are included.
 
-The \href{https://github.com/human-centered-computing/nextagora/blob/a6b0e82/NA-00000000001/rands/rand-13/EVIDENCE.md}{R13 evidence ledger} and \href{https://github.com/human-centered-computing/nextagora/blob/a6b0e82/NA-00000000001/rands/rand-15/EVIDENCE.md}{R15 evidence ledger} record the checks and their limits.
+\subsection{Evidence extraction and comparison}
+One row was prepared per round from its English round, views, evidence, and resolution records. Evidence classes are attributed proposals, static or interactive artifacts, synthetic browser observations, and open or unverified work. An observation is bounded by the tested input and outcome. Missing contributions are not imputed. No model or center was inferred from an interface layout or an actor's role. This descriptive extraction used no independent second coder, random assignment, or significance testing.
 
-\section{Human contribution and AI assistance}
-Human One, Murat Delen, defined the human-centered objective: a person can change workspace views without changing the shared case, evidence, rights or approval conditions. He remains the human author and accountable final decision-maker. ChatGPT and Gemini assisted design exploration; Claude and Codex contributed development and verification perspectives where recorded. Model contributions are neither human authorship nor independent human review or approval.
+Comparisons of three-center and centerless presentation concern visibility of risks, opportunities and human impact, continuity of chronology, and findability of evidence and appeal. Presentation format is distinct from a participant's selected perspective. Model comments are design input, not measured preferences. No design was selected by counting model views.
+
+\subsection{Observed checks and proposed evaluation}
+The course-registration scenario distinguished a resolved queue with unknown access, no vacancy, and no vacancy alongside evidence of misallocation or exclusion. R13 compared four layouts against these same synthetic states. R15 compared Simple and Detailed views across three cases, tracing the case and evidence revision.
+
+A prospective comparison would use the same permissions, equivalent tasks and counterbalanced order. Predefine success as accurate classification of evidence and approval status and findability of the appeal route, with time, errors and rework measured separately. No unauthorized or stale action should produce a persistent change. Human participants would require separate authorization, ethics review, consent and a sampling plan; no such study has been conducted.
+
+\section{Results}
+\subsection{Round-by-round design record}
+Table~\ref{tab:rounds} summarizes each recorded direction and its evidence limits. The numbered links open each pinned round record.
+
+\small
+\begin{longtable}{@{}p{0.08\linewidth}p{0.41\linewidth}p{0.44\linewidth}@{}}
+\caption{Documented directions and evidence limits across all fifteen rounds.}\label{tab:rounds}\\
+\toprule
+Round & Outcome or direction & Evidence and boundary \\
+\midrule
+\endfirsthead
+\toprule
+Round & Outcome or direction & Evidence and boundary \\
+\midrule
+\endhead
+\roundlink{0001}{R01} & Prototype a need-first workspace and keep the combined layout as a candidate, with a non-software option. & Pinned prototype and attributed views; no installation or usage test. \\
+\roundlink{0002}{R02} & Make rationale visible and separate progression from preview; approval, authority and revision need rechecking. & Pinned prototypes and synthetic rationale-gate checks; not proof of live authority or comparative usefulness. \\
+\roundlink{0003}{R03} & Keep evidence gaps, measurement plans and observations distinct. & A synthetic observation enabled the sample preview; a general assertion and a plan did not. No independent validation of the observation. \\
+\roundlink{0004}{R04} & Separate observation author, independent reviewer and actual approver. & Three layouts checked in a narrow Chrome viewport; no horizontal overflow and Escape returned focus. No screen-reader, device or user test. \\
+\roundlink{0005}{R05} & Propose balanced interface and case order, neutral prompts, and distinct scoring for understanding and time. & Protocol only; no new implementation or comparative pilot with people. \\
+\roundlink{0006}{R06} & Start in ordinary language; keep the no-software option and require observation plus rationale for a sample software preview. & Pinned report and synthetic checks; no NextLife integration or verified authority chain. \\
+\roundlink{0007}{R07} & Keep the instruction change, residual queue and untested cause separate. Retain affected-subgroup and whole-applicant denominators. & Attributed discussion; numerical examples were proposals, not measurements. No new verified visual or independent experiment. \\
+\roundlink{0008}{R08} & Document disagreement: separate risk, opportunity and human lenses versus a continuous novice-friendly chronology, with appeal visible in either. & Attributed design preferences only. No user comparison, statistical advantage or collective decision. \\
+\roundlink{0009}{R09} & Compare four presentations while keeping the synthetic scenario and input fixed. & Pinned comparison; does not measure usability, actual access or task success. \\
+\roundlink{0010}{R10} & Combine the workflow locally while keeping unresolved access visible and preserving appeal. & Local prototype and model review of verified text descriptions; direct UI use by those models and public deployment were not demonstrated. \\
+\roundlink{0011}{R11} & Keep eight designs and creator attribution open for comparison. & Pinned gallery includes implemented previews and separately generated visuals. Image text and example percentages are not measurements. \\
+\roundlink{0012}{R12} & Compare four candidate visuals; show evidence revision, reviewer role, and possible co-occurrence of capacity constraints and exclusion. & Four static artifacts with attributed comments and known missing second review. No interaction, accessibility or approval result. \\
+\roundlink{0013}{R13} & Keep queue resolution, no vacancy, and combined capacity and exclusion separate under a common decision rule. & Twelve of twelve synthetic layout--case checks passed in Chrome; no user comprehension, real outcomes or human approval measured. \\
+\roundlink{0014}{R14} & Preserve common safeguards in two reversible views without selecting a final design. & Open design work: attributed static artifacts and a text-driven Gemini revision. No new Claude redesign verified; no functional or equivalence claim. \\
+\roundlink{0015}{R15} & Retain Simple and Detailed as reversible local candidates sharing evidence, case identity and appeal. & Three cases, two views, keyboard transition and independent in-page drafts. Reload persistence, actual users, approval and service writes were not verified. \\
+\bottomrule
+\end{longtable}
+\normalsize
+
+\subsection{Three-center and centerless comparison}
+In R07--R08, three-center proposals separated risk, opportunity and human effects, and helped keep exclusion in view after an improving queue. Their recorded concerns were fragmentation, review coordination and loss of event order. A centerless timeline was proposed to make sequence and next action easier to follow for beginners, but people missing from the record or the appeal route could go unseen unless highlighted. Both could retain the same safeguards if made explicit. No observed comparison establishes superiority or actual user preference.
+
+\subsection{Human intervention: before and after}
+\textbf{Before the first explicit redirection.}
+The recorded comparison had two main directions: a three-center treatment making separate concerns visible, and a centerless treatment keeping discussion in a single flow. An early combined workspace was also retained as a comparison artifact; it did not represent a third evaluated deliberation method or a decision to merge the directions. The two directions preserved different strengths and left common questions about authority, chronological context, and approval.
+
+\textbf{R06: redefine who can start and what choices are offered.}
+Human One's recorded direction was that a person need not know software development to describe their need; he participated as himself (Free), not as Human Center. The design record then placed a natural-language entry before tools, with process improvement, evidence collection, and a software draft as alternatives. Gemini supplied design language for distinct action cards; Claude emphasized responsibility and minimization; Codex proposed testing non-software paths first. The R06 synthetic checks showed a no-software path and a gated sample preview, not an operating release workflow. A natural-language form by itself does not prove real inclusion.
+
+\textbf{R08: change the review task, not the decision.}
+The recorded direction was to choose a perspective for the comparison and state strengths and weaknesses. That constraint made trade-offs inspectable rather than asking for an unsupported winner. The R08 responses retained both positions: three separate concerns can reveal allocation and exclusion, while a continuous timeline can be easier to follow. The record then preserved alternative artifacts through R09--R12. A designed choice by a model or a required discussion method is not an independently verified center selection by a person.
+
+\textbf{R14--R15: move toward person-selected views of the same case.}
+Human One asked for an adaptive workplace rather than a single fixed default, while retaining common evidence, rights and authority regardless of the user's chosen view. The resulting prototypes investigated reversible views. R14 remained exploratory: artifacts have distinct origins, including Gemini's text-conditioned revision, and a new Claude artifact was not verified. R15 checked the same project state, evidence revision and appeal path in Simple and Detailed views, alongside keyboard switching and separate in-page case drafts. The later human directions are documented, but no explicit center selection is recorded for them.
+
+\textbf{Convergence criterion and causal limit.}
+Compare two layouts until, on the same inputs and decision rule, they produce the same decision status without loss of visible evidence, appeal or human control. R13 met the tested decision-policy condition in twelve of twelve synthetic combinations. R15 checked three cases across two reversible views and the narrower state-and-navigation invariants. Neither proves equivalent visual design, real-world accessibility, durable persistence, or reliable use by participants. This timeline describes changes observed after the human directions, alongside model and implementation contributions; it does not identify a causal effect of the human intervention. No final design has been chosen.
+
+\subsection{What happened in the last round}
+R15 observed three synthetic cases in Simple and Detailed views. ArrowRight switched the radio selection from Simple to Detailed. Access, appeal, their detail link and the KURS-08/r01 evidence revision were preserved. Switching views retained the draft; a different case stayed independent; returning recovered the earlier case's own draft and preview in the same open page. This did not establish persistent preferences or restoration after reload. No person, institutional data, API write or real approval was involved. R14 development remains open. \textbf{The author has not recorded a final design selection.}
+
+\section{Discussion}
+Distinguishing process state from access is the principal design lesson, not a measured human outcome. A clearer process can coexist with unequal access. A reversible view can therefore vary detail and ordering while leaving unresolved access, appeal, authority and source revision visible. The R13 and R15 observations support behavior of these prototypes on the tested inputs, but not that future users will find or understand those controls.
+
+This is one evolving workspace, with selected synthetic cases and different evidence types, including static images and text-conditioned reviews. The progression is not a controlled experiment or a comparative model benchmark. Independent extraction, accessibility testing, participant benefit and production verification remain outstanding. A later study could ask whether alternate views reduce comprehension errors without slowing review or making a sample look like a decision.
+
+\section{Contributions, evidence availability and ethics}
+Human One, Murat Delen, set the objective: a person may change their view without changing the shared case, evidence, rights, appeal or approval conditions. He is the human author and accountable final decision-maker. ChatGPT and Gemini supplied attributable design input; Claude and Codex supplied attributable development and verification perspectives where recorded. Model output is not academic authorship, independent human review or approval. The final design decision, exact-version manuscript approval and permission to submit are pending.
+
+The public evidence trail is available through the round links in Table~\ref{tab:rounds} and the generated appendix. The reported checks used no human participants or institutional data. No grant of permission, deployment or workflow approval is implied.
+
+\section{Conclusion}
+The case supports further study of the distinction between changing presentation and changing authority or case state. It does not establish benefits to people or give a release recommendation. An authorized, independently reviewed evaluation with predefined criteria should precede a design choice or stronger research claims.
 
 \begin{thebibliography}{9}
-\bibitem{amershi} Amershi, S., et al. (2019).
-Guidelines for Human-AI Interaction. \emph{Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems}.
-\url{https://doi.org/10.1145/3290605.3300233}.
-\bibitem{hevner} Hevner, A. R., March, S. T., Park, J., and Ram, S. (2004).
-Design Science in Information Systems Research. \emph{MIS Quarterly}, 28(1), 75--105.
-\url{https://aisel.aisnet.org/misq/vol28/iss1/6/}.
+\bibitem{amershi} Amershi, S., et al. (2019). Guidelines for Human-AI Interaction. \emph{Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems}. \url{https://doi.org/10.1145/3290605.3300233}.
+\bibitem{hevner} Hevner, A. R., March, S. T., Park, J., and Ram, S. (2004). Design Science in Information Systems Research. \emph{MIS Quarterly}, 28(1), 75--105. \url{https://aisel.aisnet.org/misq/vol28/iss1/6/}.
+\bibitem{peffers} Peffers, K., Tuunanen, T., Rothenberger, M. A., and Chatterjee, S. (2007). A Design Science Research Methodology for Information Systems Research. \emph{Journal of Management Information Systems}, 24(3), 45--77. \url{https://doi.org/10.2753/MIS0742-1222240302}.
+\bibitem{shneiderman} Shneiderman, B. (2020). Human-Centered Artificial Intelligence: Reliable, Safe \& Trustworthy. \emph{International Journal of Human--Computer Interaction}, 36(6), 495--504. \url{https://doi.org/10.1080/10447318.2020.1741118}.
 \end{thebibliography}
 
 \input{round-trace.tex}

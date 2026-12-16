@@ -10,4 +10,4 @@ One verified topic record. The article is a research draft, not submitted or pub
 
 ## Participant identifiers
 
-Identifiers are stable labels, not selected perspectives, permission roles, or human approval: `human-1` Human One · Murat Delen; `ai-1` ChatGPT/HumanAI where evidenced; `ai-2` Gemini; `ai-3` Claude; `ai-4` Codex. A historical contribution without an independently recorded choice remains unassigned; the only verified explicit choice in these records is Human One in R06, as himself. Using a centered prototype is not proof that a contributor chose that lens.
+Identifiers are stable labels, not selected perspectives, permission roles, or human approval: `human-1` Human One · Murat Delen; `ai-0001` ChatGPT/HumanAI where evidenced; `ai-0002` Gemini; `ai-0003` Claude; `ai-0004` Codex. A historical contribution without an independently recorded choice remains unassigned; the only verified explicit choice in these records is Human One in R06, as himself. Using a centered prototype is not proof that a contributor chose that lens.

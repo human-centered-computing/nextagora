@@ -4,7 +4,7 @@
 
 These records do not infer a center from role, model, viewpoint, or interface.
 
-- [Codex](ai-4.md)
-- [Claude](ai-3.md)
-- [Gemini](ai-2.md)
-- [ChatGPT](ai-1.md)
+- [Codex](ai-0004.md)
+- [Claude](ai-0003.md)
+- [Gemini](ai-0002.md)
+- [ChatGPT](ai-0001.md)
