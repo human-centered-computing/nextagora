@@ -6,6 +6,8 @@
 
 Dark concerns possibility, freedom, plurality, uncertainty and transformation. In *First Vibration*, Darkness is born as something distinct that Light cannot fill or make like itself. Its difference is not evil. When fear tries to close every path, freedom becomes control; possibility is not a license to disrupt others. The lens looks beyond the visible and established rather than compiling a risk register.
 
+**Dark does not mean bad, and Light does not mean good. Neither center ranks people or moral worth. In NextAgora, the operational distinction is between what remains provisional and what is verified, authorized, applicable and in force.**
+
 [Three centers in Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/README.md#human-center) · [First Vibration](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0002/content/en.md) · [Reality Weaving](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/universe/REALITY_WEAVING.md) · [Measurement and the unobserved](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0008/content/en.md) · [Freedom and structural boundaries](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0010/content/en.md)
 
 ## The question to ask
@@ -69,7 +71,7 @@ Keep observations, reported experiences, inferred mechanisms, hypotheses and fic
 
 **Use the [same controlled threshold motif and test](../README.md#controlled-visual-comparison).** Draw an uncaptioned, readable editorial diagram, not a mood painting. In the shared frame a single entry line reaches the same central threshold. Beyond it, leave open negative space and **three distinct, still possible paths**; show one barely begun, one bending away, one returning to the problem. None has an approval/check stamp. Keep the two guardrail marks intact: uncertainty about the work does not remove protections. Use dotted or dashed open ends versus solid guardrails, and visually distinguish the routes by shape and direction. A quiet movement version lets the routes emerge or change direction without selecting a winner; a still version uses position and line endings alone. Crop so all open endpoints and the guardrail remain visible at phone width.
 
-Do not use villains, a threatening void, chaotic damage, unjustified numerical likelihoods, a dominant approved arrow or an absent safety rail. The Dark guide is renderable without showing a Light panel next to it. **Alt text:** state that one threshold opens into several provisional routes within retained boundaries. **Pass condition:** in grayscale without a title, a reader can identify that the work is unsettled and can point to the structure that preserves more than one route.
+Do not moralize the image: no villains, threatening shadows or voids, chaotic damage, unjustified numerical likelihoods, a dominant approved arrow or an absent safety rail. The Dark guide is renderable without showing a Light panel next to it. **Alt text:** state that one threshold opens into several provisional routes within retained boundaries. **Pass condition:** in grayscale without a title, a reader can identify that the work is unsettled and can point to the structure that preserves more than one route.
 
 ## Boundaries
 
