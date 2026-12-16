@@ -6,6 +6,15 @@
 
 [Human One · Murat Delen](../../HUMAN-ONE.de.md)
 
+## Teilnahmeperspektiven
+
+Teilnehmende können Dunkles, Helles oder Menschliches Zentrum ausdrücklich wählen. **Drei Zentren gemeinsam** ist eine gemeinsame Sichtweise, kein viertes Zentrum. **Frei / Als man selbst** ist eine separate Option ohne Zentrum, kein fünftes Zentrum. Das verglichene Prototypformat, eine Entwurfsrolle oder die Identität einer Person belegt keine gewählte Perspektive.
+
+[Dunkles Zentrum](views/dark-center/README.md) · [Helles Zentrum](views/light-center/README.md) · [Menschliches Zentrum](views/human-center/README.md) · [Drei Zentren gemeinsam](views/three-centers-together/README.md) · [Frei / Als man selbst](views/free/README.md)
+
+[Standard-Ansichten (Englisch)](VIEWS.md) · [Standard-Belege (Englisch)](EVIDENCE.md)
+
+
 - **Thema:** Mit einem natürlichsprachlich formulierten Bedarf beginnen.
 - **Stärke:** Auch Nutzende ohne Softwarekenntnisse können ihren anfänglichen Bedarf erläutern.
 - **Schwäche / Grenze:** Der Eingabebildschirm allein bestätigt weder die Berechtigung noch die automatische Auslieferungskette.

@@ -10,6 +10,16 @@ Each round records attributed views, the nature and limits of available evidence
 
 [Human One · Murat Delen](HUMAN-ONE.md)
 
+## Human-Centered Transformation: the design question
+
+NextDeveloper is the case: start with a human need, and compare a process change, gathering better evidence, and developing software instead of making software the default. Human One · Murat Delen asked for a workplace that people can adapt and reverse without changing shared evidence, rights, appeal routes or who may approve a decision.
+
+The design trajectory runs from [eight inspectable alternatives](rounds/round-11/README.md), to [four independently attributed synthetic candidates](rounds/round-12/README.md), to [checking the same decision rules across designs](rounds/round-13/README.md) and [two selectable views of one unchanged case](rounds/round-15/README.md). These checks test design behavior, not proven benefits to real users. To browse a round, open its README, then its [example views ledger](rounds/round-06/VIEWS.md) or [evidence ledger](rounds/round-06/EVIDENCE.md). Each round links to all five participation options.
+
+## Participation structure
+
+A person or model may explicitly choose Dark, Light, or Human Center; **Three Centers Together** applies all three as one joint lens, not a fourth center. **Free / As Oneself** is a separate no-center option, not a fifth center. A comparison of center-based and centerless prototypes, a design role, or human identity is not a recorded choice. Historical contributions with no verified choice stay in the unassigned ledger.
+
 | Round | Topic |
 | --- | --- |
 | [R01](rounds/round-01/README.md) | First workspace prototype |

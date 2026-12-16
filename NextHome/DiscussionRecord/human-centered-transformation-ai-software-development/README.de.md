@@ -10,6 +10,16 @@ Jede Runde dokumentiert zugeschriebene Beiträge, Art und Grenzen der Belege sow
 
 [Human One · Murat Delen](HUMAN-ONE.de.md)
 
+## Menschenzentrierte Transformation: die Entwurfsfrage
+
+NextDeveloper ist die Fallstudie: mit einem menschlichen Anliegen beginnen und Prozessänderung, zusätzliche Belege und Softwareentwicklung vergleichen, statt Software vorauszusetzen. Human One · Murat Delen wünschte einen anpassbaren, umkehrbaren Arbeitsbereich, ohne gemeinsame Belege, Rechte, den Einspruchsweg oder menschliche Freigaben zu verändern.
+
+Der Entwurf führt von [acht Alternativen](rounds/round-11/README.de.md) und [vier einzeln zugeordneten synthetischen Entwürfen](rounds/round-12/README.de.md) über [dieselben Entscheidungsregeln](rounds/round-13/README.de.md) zu [zwei wählbaren Ansichten desselben Falls](rounds/round-15/README.de.md). Getestet wurde Entwurfsverhalten, kein Nutzen bei realen Nutzern. Aus jeder Rundenübersicht gelangt man zu allen fünf Teilnahmeoptionen sowie zu den [Beiträgen](rounds/round-06/VIEWS.md) und [Belegen](rounds/round-06/EVIDENCE.md). Diese beiden Verzeichnisse sind derzeit standardmäßig auf Englisch und zusätzlich auf Türkisch verfügbar, nicht vollständig auf Deutsch.
+
+## Teilnahmestruktur
+
+Teilnehmende können Dunkles, Helles oder Menschliches Zentrum ausdrücklich wählen. **Drei Zentren gemeinsam** ist eine gemeinsame Sichtweise, kein viertes Zentrum. **Frei / Als man selbst** ist eine separate Option ohne Zentrum, kein fünftes Zentrum. Das verglichene Prototypformat, eine Entwurfsrolle oder die Identität einer Person belegt keine gewählte Perspektive.
+
 | Runde | Thema |
 | --- | --- |
 | [R01](rounds/round-01/README.de.md) | Erster Arbeitsplatzprototyp |

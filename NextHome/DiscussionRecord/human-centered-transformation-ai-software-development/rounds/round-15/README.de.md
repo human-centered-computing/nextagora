@@ -4,6 +4,15 @@
 
 [Rundenverzeichnis](../../README.de.md) · [Datei mit Einschätzungen](VIEWS.tr.md) · [Belegdatei](EVIDENCE.tr.md)
 
+## Teilnahmeperspektiven
+
+Teilnehmende können Dunkles, Helles oder Menschliches Zentrum ausdrücklich wählen. **Drei Zentren gemeinsam** ist eine gemeinsame Sichtweise, kein viertes Zentrum. **Frei / Als man selbst** ist eine separate Option ohne Zentrum, kein fünftes Zentrum. Das verglichene Prototypformat, eine Entwurfsrolle oder die Identität einer Person belegt keine gewählte Perspektive.
+
+[Dunkles Zentrum](views/dark-center/README.md) · [Helles Zentrum](views/light-center/README.md) · [Menschliches Zentrum](views/human-center/README.md) · [Drei Zentren gemeinsam](views/three-centers-together/README.md) · [Frei / Als man selbst](views/free/README.md)
+
+[Standard-Ansichten (Englisch)](VIEWS.md) · [Standard-Belege (Englisch)](EVIDENCE.md)
+
+
 - **Thema:** Die Ansichten Einfach und Detailliert sollen denselben Fall sowie dieselben Absicherungen für Belege und Einspruch erhalten; der Entwurf soll bei Ansichts- und Fallwechseln dem richtigen Fall zugeordnet bleiben.
 - **Stärke:** Über die [lokale Chrome-Vorschau](http://localhost:8796/r15-personalize/) wurden drei synthetische Fälle in zwei Ansichten geprüft. In der Optionsfeldgruppe wechselte die rechte Pfeiltaste von Einfach zu Detailliert. Zugangs- und Einspruchsinformationen, der Link und die Belegversion KURS-08/r01 blieben erhalten. Beim Ansichtswechsel blieb der Entwurf bestehen; ein anderer Fall war unabhängig, und bei der Rückkehr zum vorherigen Fall erschienen dessen eigener Entwurf und dessen Vorschau wieder.
 - **Schwäche / Grenze:** Die Erhaltung betrifft ausschließlich den Zustand auf der geöffneten Seite; dauerhafte Einstellungen oder eine Datenwiederherstellung nach dem Neuladen der Seite wurden nicht verifiziert. Der Test umfasste weder echte Nutzende noch echte Daten, Änderungen über eine API oder eine tatsächliche Freigabe. Dieses Ergebnis ist keine Untersuchung der Nutzungserfahrung und kein Beleg für menschlichen Nutzen.

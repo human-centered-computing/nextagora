@@ -4,6 +4,15 @@
 
 [Tur dizini](../../README.tr.md) · [Görüş dosyası](VIEWS.tr.md) · [Kanıt dosyası](EVIDENCE.tr.md)
 
+## Katılım bakış açıları
+
+Kişi veya model Karanlık, Aydınlık ya da İnsan Merkezi’ni açıkça seçebilir. **Üç Merkez Birlikte** bir ortak bakıştır, dördüncü merkez değildir. **Serbest / Kendi Olarak** merkez seçmeden katılımdır, beşinci merkez değildir. Prototipin merkezli veya merkezsiz biçimi, tasarım rolü ya da insan kimliği bir bakış açısı seçimi sayılmaz. Seçimi doğrulanmayan önceki katkılar seçim kaydı olmayanlar bölümünde kalır.
+
+[Karanlık Merkez](views/dark-center/README.md) · [Aydınlık Merkez](views/light-center/README.md) · [İnsan Merkezi](views/human-center/README.md) · [Üç Merkez Birlikte](views/three-centers-together/README.md) · [Serbest / Kendi Olarak](views/free/README.md)
+
+[İngilizce ana görüş kaydı](VIEWS.md) · [İngilizce ana kanıt kaydı](EVIDENCE.md)
+
+
 - **Konu:** Karar kuralı eşitliği.
 - **Güçlü yan:** Chrome’da aynı sentetik karar politikasında 12/12 kontrol geçti.
 - **Zayıf yan / sınır:** Kullanılabilirlik, gerçek insan onayı veya insan faydası doğrulanmadı.

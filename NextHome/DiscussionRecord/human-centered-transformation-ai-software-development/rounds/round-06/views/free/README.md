@@ -1,0 +1,9 @@
+# R06 · Free / As Oneself
+
+[Round](../../README.md) · [All views](../../VIEWS.md) · [Evidence](../../EVIDENCE.md)
+
+Participation as oneself with no center selected. It is not a center.
+
+Human One · Murat Delen explicitly joined as himself. His human product direction: start from a need in ordinary language; software expertise is not an entry requirement. The public round report records the product direction, not the underlying private participation record.
+
+[Human One](../../../../HUMAN-ONE.md) · [Public R06 report](https://github.com/human-centered-computing/nextdeveloper/blob/e689b14d8792d52e94d7a87b5b8b35bed42ae03f/prototypes/human-transformation-workspace/ROUND-06.tr.md)

@@ -4,6 +4,15 @@
 
 [Tur dizini](../../README.tr.md) · [Görüş dosyası](VIEWS.tr.md) · [Kanıt dosyası](EVIDENCE.tr.md)
 
+## Katılım bakış açıları
+
+Kişi veya model Karanlık, Aydınlık ya da İnsan Merkezi’ni açıkça seçebilir. **Üç Merkez Birlikte** bir ortak bakıştır, dördüncü merkez değildir. **Serbest / Kendi Olarak** merkez seçmeden katılımdır, beşinci merkez değildir. Prototipin merkezli veya merkezsiz biçimi, tasarım rolü ya da insan kimliği bir bakış açısı seçimi sayılmaz. Seçimi doğrulanmayan önceki katkılar seçim kaydı olmayanlar bölümünde kalır.
+
+[Karanlık Merkez](views/dark-center/README.md) · [Aydınlık Merkez](views/light-center/README.md) · [İnsan Merkezi](views/human-center/README.md) · [Üç Merkez Birlikte](views/three-centers-together/README.md) · [Serbest / Kendi Olarak](views/free/README.md)
+
+[İngilizce ana görüş kaydı](VIEWS.md) · [İngilizce ana kanıt kaydı](EVIDENCE.md)
+
+
 - **Konu:** Birleşik yerel önizleme.
 - **Güçlü yan:** Önceki karşılaştırmayı bir yerel çalışma yüzeyinde topluyor.
 - **Zayıf yan / sınır:** Bu tur için açık dağıtım doğrulanmadı.

@@ -4,6 +4,15 @@
 
 [Rundenverzeichnis](../../README.de.md) · [Datei mit Einschätzungen](VIEWS.tr.md) · [Belegdatei](EVIDENCE.tr.md)
 
+## Teilnahmeperspektiven
+
+Teilnehmende können Dunkles, Helles oder Menschliches Zentrum ausdrücklich wählen. **Drei Zentren gemeinsam** ist eine gemeinsame Sichtweise, kein viertes Zentrum. **Frei / Als man selbst** ist eine separate Option ohne Zentrum, kein fünftes Zentrum. Das verglichene Prototypformat, eine Entwurfsrolle oder die Identität einer Person belegt keine gewählte Perspektive.
+
+[Dunkles Zentrum](views/dark-center/README.md) · [Helles Zentrum](views/light-center/README.md) · [Menschliches Zentrum](views/human-center/README.md) · [Drei Zentren gemeinsam](views/three-centers-together/README.md) · [Frei / Als man selbst](views/free/README.md)
+
+[Standard-Ansichten (Englisch)](VIEWS.md) · [Standard-Belege (Englisch)](EVIDENCE.md)
+
+
 - **Thema:** Vier lokalisierte Vergleiche.
 - **Stärke:** Derselbe synthetische Fall lässt sich anhand unterschiedlicher Darstellungen untersuchen.
 - **Schwäche / Grenze:** Gleiche Fälle bedeuten keine Messung des Nutzungserfolgs oder des tatsächlichen Zugangs.

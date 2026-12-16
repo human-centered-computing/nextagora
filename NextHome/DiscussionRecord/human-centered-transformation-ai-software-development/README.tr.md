@@ -10,6 +10,16 @@ Her tur, yeni kamusal çıktı olup olmadığına bakılmaksızın kanıt türü
 
 [Human One · Murat Delen](HUMAN-ONE.tr.md)
 
+## İnsan Merkezli Dönüşüm: tasarım sorusu
+
+Vaka NextDeveloper: işe insan ihtiyacıyla başla; yazılımı varsayılan yapmadan süreç değişikliğini, daha iyi kanıt toplamayı ve yazılım geliştirmeyi karşılaştır. Human One · Murat Delen, ortak kanıt ve hakları, itiraz yolunu ve insan onayını değiştirmeden kişinin uyarlayıp geri dönebileceği bir çalışma alanı istedi.
+
+Tasarım yolu [sekiz incelenebilir seçenekten](rounds/round-11/README.tr.md) [atıfları ayrı dört sentetik adaya](rounds/round-12/README.tr.md), ardından [aynı karar kuralının kontrolüne](rounds/round-13/README.tr.md) ve [değişmeyen tek vakanın seçilebilir iki görünümüne](rounds/round-15/README.tr.md) uzanır. Bunlar tasarım davranışını sınar; gerçek kullanıcılara sağlanan faydayı kanıtlamaz. Bir turun README’sinden örnek [görüş](rounds/round-06/VIEWS.tr.md) ve [kanıt](rounds/round-06/EVIDENCE.tr.md) kaydına geçilebilir. Her turun beş katılım seçeneği ayrı bağlantıdır.
+
+## Katılım yapısı
+
+Kişi veya model Karanlık, Aydınlık ya da İnsan Merkezi’ni açıkça seçebilir. **Üç Merkez Birlikte** bir ortak bakıştır, dördüncü merkez değildir. **Serbest / Kendi Olarak** merkez seçmeden katılımdır, beşinci merkez değildir. Prototipin merkezli veya merkezsiz biçimi, tasarım rolü ya da insan kimliği bir bakış açısı seçimi sayılmaz. Seçimi doğrulanmayan önceki katkılar seçim kaydı olmayanlar bölümünde kalır.
+
 | Tur | Odak |
 | --- | --- |
 | [R01](rounds/round-01/README.tr.md) | İlk çalışma alanı prototipi |

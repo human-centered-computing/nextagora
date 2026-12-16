@@ -4,6 +4,15 @@
 
 [Tur dizini](../../README.tr.md) · [Görüş dosyası](VIEWS.tr.md) · [Kanıt dosyası](EVIDENCE.tr.md)
 
+## Katılım bakış açıları
+
+Kişi veya model Karanlık, Aydınlık ya da İnsan Merkezi’ni açıkça seçebilir. **Üç Merkez Birlikte** bir ortak bakıştır, dördüncü merkez değildir. **Serbest / Kendi Olarak** merkez seçmeden katılımdır, beşinci merkez değildir. Prototipin merkezli veya merkezsiz biçimi, tasarım rolü ya da insan kimliği bir bakış açısı seçimi sayılmaz. Seçimi doğrulanmayan önceki katkılar seçim kaydı olmayanlar bölümünde kalır.
+
+[Karanlık Merkez](views/dark-center/README.md) · [Aydınlık Merkez](views/light-center/README.md) · [İnsan Merkezi](views/human-center/README.md) · [Üç Merkez Birlikte](views/three-centers-together/README.md) · [Serbest / Kendi Olarak](views/free/README.md)
+
+[İngilizce ana görüş kaydı](VIEWS.md) · [İngilizce ana kanıt kaydı](EVIDENCE.md)
+
+
 - **Konu:** Sade ve Ayrıntılı görünümlerin aynı vaka, kanıt ve itiraz güvencelerini koruması; taslağın görünüm ve vaka geçişlerinde doğru yere bağlı kalması.
 - **Güçlü yan:** [Yerel Chrome önizlemesi](http://localhost:8796/r15-personalize/) üzerinden üç sentetik vaka iki görünümde kontrol edildi. Radyo grubunda sağ ok tuşu Sade’den Ayrıntılı’ya geçti. Erişim ve itiraz bilgileri, bağlantı ve KURS-08/r01 kanıt sürümü korundu. Görünüm değiştirilince taslak kaldı; farklı vaka bağımsızdı ve önceki vakaya dönünce o vakanın kendi taslağı ile önizlemesi geri geldi.
 - **Zayıf yan / sınır:** Koruma yalnız açık sayfadaki duruma aittir; kalıcı tercih veya sayfa yenilemesinden sonra veri geri yükleme doğrulanmadı. Test gerçek kullanıcı, gerçek veri, API üzerinden değişiklik veya gerçek onay içermedi. Bu sonuç kullanıcı deneyimi araştırması veya insan faydası kanıtı değildir.

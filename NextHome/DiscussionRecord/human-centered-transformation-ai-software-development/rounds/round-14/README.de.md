@@ -6,6 +6,15 @@
 
 [Human One · Murat Delen](../../HUMAN-ONE.de.md)
 
+## Teilnahmeperspektiven
+
+Teilnehmende können Dunkles, Helles oder Menschliches Zentrum ausdrücklich wählen. **Drei Zentren gemeinsam** ist eine gemeinsame Sichtweise, kein viertes Zentrum. **Frei / Als man selbst** ist eine separate Option ohne Zentrum, kein fünftes Zentrum. Das verglichene Prototypformat, eine Entwurfsrolle oder die Identität einer Person belegt keine gewählte Perspektive.
+
+[Dunkles Zentrum](views/dark-center/README.md) · [Helles Zentrum](views/light-center/README.md) · [Menschliches Zentrum](views/human-center/README.md) · [Drei Zentren gemeinsam](views/three-centers-together/README.md) · [Frei / Als man selbst](views/free/README.md)
+
+[Standard-Ansichten (Englisch)](VIEWS.md) · [Standard-Belege (Englisch)](EVIDENCE.md)
+
+
 - **Thema:** Zwei reversible Ansichten.
 - **Stärke:** Für Einsteigende und Fachleute, die Belege prüfen, soll ein gemeinsamer Projektzustand erhalten bleiben.
 - **Schwäche / Grenze:** Die Arbeiten von ChatGPT und Codex sowie Geminis Ausweichansatz laufen weiter; Claudes neuer Kandidat wurde noch nicht verifiziert.
