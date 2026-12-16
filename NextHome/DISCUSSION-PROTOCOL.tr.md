@@ -16,6 +16,16 @@ Bu düzen, [Human-Centered Universe’ün üç merkezini](https://github.com/hum
 3. **Karşılıklı sorgula.** Her rol en güçlü itiraza “görüşümü değiştirdim”, “şu gerekçeyle koruyorum” veya “açık kaldı” diye yanıt verir. İddia kimliği, katkıyı yapan insan/AI ve rolü, kaynak, karşı kanıt, varsayım ve azınlık görüşünü koru. İfadeleri **doğrulanmış kanıt**, **çıkarım**, **hipotez** veya **bilinmiyor** diye ayır. HCU hikâyesi yeni soru üretebilir ama gerçek etkiye kanıt olmaz.
 4. **Turu kapat, tartışmayı kapatma.** Ortak noktaları, ayrılıkları, eksik kanıtı, bir sonraki sınamayı ve sorumluyu yaz. Durum: açık, revizyon, araştırma adayı, ertelendi veya durdu. Yeni kanıt varsa konu yeniden açılabilir. Human Center önerir, sonuç doğuran işleme yetkili insan karar verir. Oy veya AI uzlaşması hak sorununu çözmez.
 
+## Her tur için kendi başına anlaşılır bir oda
+
+**Etik kural adayı · yönetişim incelemesi bekliyor.** Merkezli ve merkezsiz turlar için, mevcut konu kaydının altında sabit tur kimliği ve klasörü kullan. Klasör turu kaydeder; işlem veya yeni yayın izni vermez.
+
+- **`README.md` (varsa çevirisi):** turun sorusu, kapsamı, sürümü, sonucu, itirazlar ve açık kalanlar, sonraki soru veya durma gerekçesi. Bir karar varsa yetkili insanın karar kaydıyla ayrı göster; yapay zekâ görüşü, önizleme veya uzlaşma onay sayılmaz.
+- **`VIEWS.md`:** her görüş veya itirazın insan/AI kökeni ve rolü, doğrulanabildiğinde model ve kaynak izi, atfın tam yeri ve iddiayla ilişkisi, neyin değiştiği ya da açık kaldığı. Dayanak saymadan önce birincil kaynağın doğruluğunu ve ilgisini denetle. Eksik katkıyı ve doğrulanamayan kimliği belirt; görüş, model, atıf, test veya onay uydurma.
+- **`EVIDENCE.md` ve güvenli destek dosyaları (veya doğrulanmış bağlantılar):** gözleneni öneri, yorum ve sentetik örnekten ayır. Kaynağı ve tam sabit sürümü, kayıt koşullarını, kapsamı ve sınırları yaz. İzin verildiğinde asıl kanıt dosyasını turun içinde sakla. Korunan kanıt için yalnızca paylaşımı onaylanmış, kişisel bilgiden arındırılmış bir sürüm veya erişim yetkisi doğrulanmış özel bir bağlantı kullan. Ham konuşmaları, kişisel bilgileri ve korunan malzemeyi açık klasöre koyma. Kanıt eksikse veya paylaşılamıyorsa içeriğini açığa çıkarmadan boşluğu ve gerekçesini kaydet.
+
+Yerleşik eşdeğer dosya adları korunabilir; turun README dosyasında işlevlerini göster. İstisnayı gerekçesi, kapsamı, sorumlusu ve sabit sürüm bağlantısıyla belgele; kanıtı sessizce yeniden yazma veya daha geniş bir kitleyle paylaşma. Bu taslak mevcut açık katılım/paylaşım onaylarını, yetkili insanın kararını ve uygulanabilir NextCouncil incelemesini değiştirmez. Tamamlanmış bir klasör, hipotez veya kural adayı; mevcut SCIE bekletmesini kaldırmaz, akademik aktarım, gönderim veya yayın izni vermez. Mevcut eşikler ve yetkili insanın açık kararı geçerlidir.
+
 ## NextArticle’a geçiş
 Sınanabilir bir soru ve bunu araştırmanın yapılabilir, etik bir yolu varsa [NextArticle’da](../NextArticle/README.tr.md) araştırma dosyası aç. Tartışmayı kopyalamak yerine kimliğine ve sürümüne bağla. İddiaların yanına doğrudan kaynaklarını ve kaynakların neyi desteklediğini yaz. Karşı kanıtı ve görüş ayrılıklarını koru; katkıları ve yazarlığı doğru kaydet.
 - **Araştırma özeti:** Geçici başlık, soru, doğrulanacak literatür boşluğu, rakip hipotezler, kapsam, birincil kaynaklar ve tarama planı.
