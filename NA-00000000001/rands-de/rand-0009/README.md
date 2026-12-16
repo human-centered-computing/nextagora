@@ -19,3 +19,9 @@ Die Darstellung vergleichen und dabei den Fallinhalt beibehalten.
 ## Nächste Frage
 
 Erzeugen unterschiedliche Layouts beim selben Fall versehentlich unterschiedliche Entscheidungen?
+
+<!-- shared-round-structure -->
+
+[Dunkles Zentrum](dark-center/README.md) · [Helles Zentrum](light-center/README.md) · [Menschliches Zentrum](human-center/README.md) · [Drei Zentren gemeinsam](dark-light-human-center/README.md) · [Frei / als man selbst](free-center/README.md) · [Beiträge ohne bestätigte Perspektivenwahl](unassigned/README.md)
+
+[Sichtweisen](VIEWS.md) · [Belege](EVIDENCE.md) · [Verweise](evidence/reference/README.md) · [Ergebnis und offene Frage](RESOLVE.md) · [Ergebnis der vorherigen Runde](PREVIOUS-ROUND-RESULTS.md)

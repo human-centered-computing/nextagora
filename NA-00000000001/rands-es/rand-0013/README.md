@@ -19,3 +19,9 @@ Registrar solo la consistencia sintética.
 ## Siguiente pregunta
 
 ¿Encontrarán las personas las alternativas cuando una acción sea principal?
+
+<!-- shared-round-structure -->
+
+[Centro Oscuro](dark-center/README.md) · [Centro Luminoso](light-center/README.md) · [Centro Humano](human-center/README.md) · [Los Tres Centros Juntos](dark-light-human-center/README.md) · [Libre / como uno mismo](free-center/README.md) · [Contribuciones sin perspectiva verificada](unassigned/README.md)
+
+[Puntos de vista](VIEWS.md) · [Evidencia](EVIDENCE.md) · [Referencias](evidence/reference/README.md) · [Resultado y pregunta abierta](RESOLVE.md) · [Resultado de la ronda anterior](PREVIOUS-ROUND-RESULTS.md)

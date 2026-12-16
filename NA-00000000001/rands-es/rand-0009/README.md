@@ -19,3 +19,9 @@ Comparar las presentaciones sin variar el contenido del caso.
 ## Siguiente pregunta
 
 ¿Podrían distintas distribuciones llevar a decisiones diferentes para el mismo caso?
+
+<!-- shared-round-structure -->
+
+[Centro Oscuro](dark-center/README.md) · [Centro Luminoso](light-center/README.md) · [Centro Humano](human-center/README.md) · [Los Tres Centros Juntos](dark-light-human-center/README.md) · [Libre / como uno mismo](free-center/README.md) · [Contribuciones sin perspectiva verificada](unassigned/README.md)
+
+[Puntos de vista](VIEWS.md) · [Evidencia](EVIDENCE.md) · [Referencias](evidence/reference/README.md) · [Resultado y pregunta abierta](RESOLVE.md) · [Resultado de la ronda anterior](PREVIOUS-ROUND-RESULTS.md)

@@ -19,3 +19,9 @@ Conserver les quatre propositions séparées, inchangées et comparables.
 ## Question suivante
 
 La différence entre file d’attente et accès, ainsi que le recours, est-elle visible partout ?
+
+<!-- shared-round-structure -->
+
+[Centre Sombre](dark-center/README.md) · [Centre Lumineux](light-center/README.md) · [Centre Humain](human-center/README.md) · [Les Trois Centres Ensemble](dark-light-human-center/README.md) · [Libre / en son nom propre](free-center/README.md) · [Contributions dont le choix de perspective n’est pas vérifié](unassigned/README.md)
+
+[Points de vue](VIEWS.md) · [Preuves](EVIDENCE.md) · [Références](evidence/reference/README.md) · [Résultat et question ouverte](RESOLVE.md) · [Résultat de la ronde précédente](PREVIOUS-ROUND-RESULTS.md)
