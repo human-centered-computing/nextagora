@@ -14,7 +14,7 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 
 ## Human contribution · perspective not recorded
 
-[Human One · Murat Delen](unassigned/human-1.md): A newcomer and an architect examining detailed evidence should see the same case and safeguards. Do not make one rigid screen the default. Choosing a view is not an authorization decision.
+[Human One · Murat Delen](unassigned/human-0001.md): A newcomer and an architect examining detailed evidence should see the same case and safeguards. Do not make one rigid screen the default. Choosing a view is not an authorization decision.
 
 ## AI contributions · perspectives not recorded
 

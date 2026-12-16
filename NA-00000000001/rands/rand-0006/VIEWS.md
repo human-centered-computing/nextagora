@@ -14,7 +14,7 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 
 ## Human contribution
 
-[Human One · Murat Delen](free-center/human-1.md) chose Free / As Oneself. His design direction was to let people start from a need in ordinary language, without requiring software expertise.
+[Human One · Murat Delen](free-center/human-0001.md) chose Free / As Oneself. His design direction was to let people start from a need in ordinary language, without requiring software expertise.
 
 ## AI contributions · perspectives not recorded
 

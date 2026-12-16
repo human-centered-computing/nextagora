@@ -14,7 +14,7 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 
 ## Prior human direction · no new contribution or approval
 
-The prototype follows [Human One’s R14 direction](../rand-0014/unassigned/human-1.md): two reversible views of the same case, with unchanged safeguards. This round records no new Human One contribution, final selection or approval.
+The prototype follows [Human One’s R14 direction](../rand-0014/unassigned/human-0001.md): two reversible views of the same case, with unchanged safeguards. This round records no new Human One contribution, final selection or approval.
 
 ## AI contributions · perspectives not recorded
 
