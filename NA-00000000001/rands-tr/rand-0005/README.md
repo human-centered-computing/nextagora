@@ -1,0 +1,21 @@
+# rand-0005 · Protokol ayrımı
+
+Okuma görünümü · Türkçe
+
+[English](../../rands/rand-0005/README.md) · [Türkçe](../../rands-tr/rand-0005/README.md) · [Deutsch](../../rands-de/rand-0005/README.md) · [العربية](../../rands-ar/rand-0005/README.md) · [Kurmancî](../../rands-ku/rand-0005/README.md) · [Español](../../rands-es/rand-0005/README.md) · [日本語](../../rands-ja/rand-0005/README.md) · [简体中文](../../rands-zh-CN/rand-0005/README.md) · [Français](../../rands-fr/rand-0005/README.md) · [Русский](../../rands-ru/rand-0005/README.md)
+
+[Tur dizini](../README.md) · [Kaynak kayıt](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0005/README.tr.md) · [Ortak kanıt](../../rands/rand-0005/EVIDENCE.md) · [Ortak katkı kaydı](../../rands/rand-0005/VIEWS.md)
+
+İnceleme durumu: bu özetin yeni bir yetkili insan incelemesi kaydedilmedi. Çeviri, kaynak kaydın veya katkının yerine geçmez.
+
+## Özet ve sınırlar
+
+Tartışma, tasarım ve sonraki doğrulama birbirinden ayrılıyor. Bu kayıt için yeni görsel veya uygulama sonucu yok.
+
+## Kayıtlı yön
+
+Protokol turunu tasarım çıktısı olarak sayma.
+
+## Sonraki soru
+
+Sonraki prototipte hangi karar önce görünmeli?

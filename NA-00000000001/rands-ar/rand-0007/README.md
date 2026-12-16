@@ -1,0 +1,21 @@
+# rand-0007 · مقارنة وجهات نظر النماذج
+
+عرض القراءة · العربية
+
+[English](../../rands/rand-0007/README.md) · [Türkçe](../../rands-tr/rand-0007/README.md) · [Deutsch](../../rands-de/rand-0007/README.md) · [العربية](../../rands-ar/rand-0007/README.md) · [Kurmancî](../../rands-ku/rand-0007/README.md) · [Español](../../rands-es/rand-0007/README.md) · [日本語](../../rands-ja/rand-0007/README.md) · [简体中文](../../rands-zh-CN/rand-0007/README.md) · [Français](../../rands-fr/rand-0007/README.md) · [Русский](../../rands-ru/rand-0007/README.md)
+
+[فهرس الجولات](../README.md) · [السجل المصدر](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0007/README.md) · [الأدلة المشتركة](../../rands/rand-0007/EVIDENCE.md) · [السجل المشترك للمساهمات](../../rands/rand-0007/VIEWS.md)
+
+لا توجد مراجعة بشرية جديدة موثقة لهذا الملخص. لا تحل الترجمة محل السجل المصدر أو المساهمات.
+
+## الملخص والحدود
+
+يتيح السجل مقارنة مسارات العمل البديلة، دون تصميم مرئي جديد موثّق أو تجربة مستقلة.
+
+## الاتجاه المسجّل
+
+عدم عرض رأي النموذج بوصفه نتيجة للمستخدم.
+
+## السؤال التالي
+
+كيف نُبقي الحالة المشتركة وقاعدة القرار ثابتتين؟

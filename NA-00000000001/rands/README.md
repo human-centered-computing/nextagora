@@ -1,5 +1,7 @@
 # NextAgora: Software development design rounds
 
+**Round reading views:** [English](../rands/README.md) · [Türkçe](../rands-tr/README.md) · [Deutsch](../rands-de/README.md) · [العربية](../rands-ar/README.md) · [Kurmancî](../rands-ku/README.md) · [Español](../rands-es/README.md) · [日本語](../rands-ja/README.md) · [简体中文](../rands-zh-CN/README.md) · [Français](../rands-fr/README.md) · [Русский](../rands-ru/README.md)
+
 **Topic ID: `NA-00000000001`** · [NextArticle research start](https://github.com/human-centered-computing/nextagora/blob/5c44367fb722ed35e5032546af3527aa524bd303/NextArticle/human-centered-transformation-ai-software-development/README.md)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)

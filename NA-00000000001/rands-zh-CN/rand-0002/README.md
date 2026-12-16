@@ -1,0 +1,21 @@
+# rand-0002 · 关联不同的讨论方式
+
+阅读视图 · 简体中文
+
+[English](../../rands/rand-0002/README.md) · [Türkçe](../../rands-tr/rand-0002/README.md) · [Deutsch](../../rands-de/rand-0002/README.md) · [العربية](../../rands-ar/rand-0002/README.md) · [Kurmancî](../../rands-ku/rand-0002/README.md) · [Español](../../rands-es/rand-0002/README.md) · [日本語](../../rands-ja/rand-0002/README.md) · [简体中文](../../rands-zh-CN/rand-0002/README.md) · [Français](../../rands-fr/rand-0002/README.md) · [Русский](../../rands-ru/rand-0002/README.md)
+
+[轮次索引](../README.md) · [原始记录](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0002/README.md) · [共用证据](../../rands/rand-0002/EVIDENCE.md) · [共用贡献记录](../../rands/rand-0002/VIEWS.md)
+
+本摘要没有记录新的授权人工复核。译文不能替代原始记录或贡献内容。
+
+## 摘要与局限
+
+两种讨论的结果可从同一处查阅；有链接并不证明哪种方法更有用。
+
+## 记录的方向
+
+比较两组结果，但不把它们视为可以互换。
+
+## 下一步问题
+
+在什么情况下容易把观点与观察结果混为一谈？

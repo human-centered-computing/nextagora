@@ -1,0 +1,21 @@
+# rand-0004 · İnceleme yetkisi ve klavye yolu
+
+Okuma görünümü · Türkçe
+
+[English](../../rands/rand-0004/README.md) · [Türkçe](../../rands-tr/rand-0004/README.md) · [Deutsch](../../rands-de/rand-0004/README.md) · [العربية](../../rands-ar/rand-0004/README.md) · [Kurmancî](../../rands-ku/rand-0004/README.md) · [Español](../../rands-es/rand-0004/README.md) · [日本語](../../rands-ja/rand-0004/README.md) · [简体中文](../../rands-zh-CN/rand-0004/README.md) · [Français](../../rands-fr/rand-0004/README.md) · [Русский](../../rands-ru/rand-0004/README.md)
+
+[Tur dizini](../README.md) · [Kaynak kayıt](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0004/README.tr.md) · [Ortak kanıt](../../rands/rand-0004/EVIDENCE.md) · [Ortak katkı kaydı](../../rands/rand-0004/VIEWS.md)
+
+İnceleme durumu: bu özetin yeni bir yetkili insan incelemesi kaydedilmedi. Çeviri, kaynak kaydın veya katkının yerine geçmez.
+
+## Özet ve sınırlar
+
+Kimin inceleyebileceği ve klavye akışı ele alınıyor. Tasarım, erişilebilirliğin bağımsız doğrulaması değil.
+
+## Kayıtlı yön
+
+İnceleme ile gerçek onayı ayrı tut.
+
+## Sonraki soru
+
+Odak sırası ve açık itiraz yolu kullanıcıyla nasıl sınanır?

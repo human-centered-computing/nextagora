@@ -1,0 +1,21 @@
+# rand-0010 · Vista previa local combinada
+
+Vista de lectura · Español
+
+[English](../../rands/rand-0010/README.md) · [Türkçe](../../rands-tr/rand-0010/README.md) · [Deutsch](../../rands-de/rand-0010/README.md) · [العربية](../../rands-ar/rand-0010/README.md) · [Kurmancî](../../rands-ku/rand-0010/README.md) · [Español](../../rands-es/rand-0010/README.md) · [日本語](../../rands-ja/rand-0010/README.md) · [简体中文](../../rands-zh-CN/rand-0010/README.md) · [Français](../../rands-fr/rand-0010/README.md) · [Русский](../../rands-ru/rand-0010/README.md)
+
+[Índice de rondas](../README.md) · [Registro fuente](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0010/README.md) · [Evidencia común](../../rands/rand-0010/EVIDENCE.md) · [Registro común de contribuciones](../../rands/rand-0010/VIEWS.md)
+
+No consta una nueva revisión humana autorizada de este resumen. La traducción no sustituye al registro fuente ni a las contribuciones.
+
+## Resumen y límites
+
+El prototipo reúne elementos de varias propuestas en una vista local, no desplegada públicamente.
+
+## Orientación registrada
+
+No presentar la vista local como una publicación.
+
+## Siguiente pregunta
+
+¿Qué elementos combinados deberían ir a la vista detallada?

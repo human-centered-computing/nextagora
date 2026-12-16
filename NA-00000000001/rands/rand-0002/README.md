@@ -1,5 +1,7 @@
 # R02 · Linking different discussion approaches
 
+**Round reading views:** [English](../../rands/rand-0002/README.md) · [Türkçe](../../rands-tr/rand-0002/README.md) · [Deutsch](../../rands-de/rand-0002/README.md) · [العربية](../../rands-ar/rand-0002/README.md) · [Kurmancî](../../rands-ku/rand-0002/README.md) · [Español](../../rands-es/rand-0002/README.md) · [日本語](../../rands-ja/rand-0002/README.md) · [简体中文](../../rands-zh-CN/rand-0002/README.md) · [Français](../../rands-fr/rand-0002/README.md) · [Русский](../../rands-ru/rand-0002/README.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
 ## Participation

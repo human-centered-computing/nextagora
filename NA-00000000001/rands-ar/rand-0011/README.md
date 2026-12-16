@@ -1,0 +1,21 @@
+# rand-0011 · معرض ثابت لثمانية تصاميم
+
+عرض القراءة · العربية
+
+[English](../../rands/rand-0011/README.md) · [Türkçe](../../rands-tr/rand-0011/README.md) · [Deutsch](../../rands-de/rand-0011/README.md) · [العربية](../../rands-ar/rand-0011/README.md) · [Kurmancî](../../rands-ku/rand-0011/README.md) · [Español](../../rands-es/rand-0011/README.md) · [日本語](../../rands-ja/rand-0011/README.md) · [简体中文](../../rands-zh-CN/rand-0011/README.md) · [Français](../../rands-fr/rand-0011/README.md) · [Русский](../../rands-ru/rand-0011/README.md)
+
+[فهرس الجولات](../README.md) · [السجل المصدر](https://github.com/human-centered-computing/nextagora/blob/72c92627a4437fff86e89d2d1472481cdb08162a/NA-00000000001/rands/rand-0011/README.md) · [الأدلة المشتركة](../../rands/rand-0011/EVIDENCE.md) · [السجل المشترك للمساهمات](../../rands/rand-0011/VIEWS.md)
+
+لا توجد مراجعة بشرية جديدة موثقة لهذا الملخص. لا تحل الترجمة محل السجل المصدر أو المساهمات.
+
+## الملخص والحدود
+
+تُقارن ثمانية بدائل مع حفظ نسبتها إلى أصحابها؛ الصور لا تقيس سهولة الاستخدام أو النتائج البشرية.
+
+## الاتجاه المسجّل
+
+حفظ المرشحات الثمانية الأولى مع نسبتها إلى أصحابها.
+
+## السؤال التالي
+
+أي نقاط قوة تبقى في المرشحات الأربعة الوسيطة؟
