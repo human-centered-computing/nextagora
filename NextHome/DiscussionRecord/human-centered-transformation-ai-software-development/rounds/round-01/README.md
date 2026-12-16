@@ -1,6 +1,6 @@
 # R01 · İlk çalışma alanı prototipi
 
-[Tur dizini](../../README.md)
+[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
 
 - **Konu:** İlk çalışma alanı prototipi.
 - **Güçlü yan:** İhtiyacı ve dönüşüm akışını tek yerde gösteriyor.
@@ -8,3 +8,11 @@
 - **Karar / çalışma yönü:** Birleşik yüzeyi karşılaştırma adayı olarak tut.
 - **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/a21afc382d983e5e2ff5b6f0f74f80f7f99d6617/prototypes/human-transformation-workspace)
 - **Sonraki soru:** Üç merkezli ve merkez seçmeden yürütülen çalışmalar nasıl ayırt edilir?
+
+## Atıflı görüşler ve doğrulanan karşılık
+
+- ChatGPT (tasarım): Yetki, geri alma ve insan kontrolü belli olan küçük bir yazılımsız denemeyi öne aldı; süreç kazanımı ile aracın sağladığı kazanımı iki ayrı ölçüde tutmayı istedi.
+- Gemini (tasarım): Sınav uyarlamasında form ve takvimi sadeleştirmeyi, poliklinik yönlendirmesinde ise kâğıt kartı sınamayı önerdi; hak ve itiraz yolunun kaybolmamasını istedi.
+- Claude (geliştirici): Sosyal destek başvurusunda iade gerekçesini kâğıt/telefon/kontrol listesiyle iyileştirmeyi; mevcut süreç, yazılımsız değişiklik ve değişiklikle birlikte araç kullanımını ayrı karşılaştırmayı önerdi.
+- Codex (geliştirici): Klavyeyle ileri aşamanın önizlenmesinin veri yazmamasını, onay veya yayın oluşturmamasını ve kayıtlı durumun korunmasını istedi.
+- İlk prototip kayıtları ayrıca üç merkezin izini gösterir: Karanlık eski yetkide güvenli duruş, Aydınlık en küçük geri alınabilir yazılımsız adım, İnsan etkilenen kişi ve açık itiraz yolu. Bunlar merkez rol katkılarıdır, ayrı model atfı değildir.

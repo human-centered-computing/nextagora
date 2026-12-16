@@ -4,7 +4,7 @@
 
 [İnsan görüşü ve dört görsel](2026-12-16-human-opinion.tr.md) · [Önceki tartışma özeti](2026-12-16-previous-discussion-handoff.tr.md)
 
-Her tur, yeni kamusal çıktı olup olmadığına bakılmaksızın kanıt türünü ve açık soruyu ayrı kaydeder. Doğrulanmamış tura çıktı atanmaz.
+Her tur, yeni kamusal çıktı olup olmadığına bakılmaksızın kanıt türünü ve açık soruyu ayrı kaydeder. Doğrulanmamış tura çıktı atanmaz. Her turda katılımcı görüşleri, artefakt veya kontrol sonucu ve doğrulanamayan katılım ayrı gösterilir; görüşler güvenli Türkçe aktarımdır, ham oturum kaydı değildir. Her odada ayrı görüş ve kanıt dosyaları, varsa doğrulanmış sentetik ekler bulunur.
 
 | Tur | Odak |
 | --- | --- |

@@ -1,6 +1,6 @@
 # R09 · Dört yerelleştirilmiş karşılaştırma
 
-[Tur dizini](../../README.md)
+[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
 
 - **Konu:** Dört yerelleştirilmiş karşılaştırma.
 - **Güçlü yan:** Aynı sentetik vaka farklı sunumlar üzerinden incelenebiliyor.
@@ -8,3 +8,9 @@
 - **Karar / çalışma yönü:** Vaka içeriğini koruyarak sunumu kıyasla.
 - **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/7acfc5c399740371388631b754708ea9c6d42df3/prototypes/human-transformation-workspace/r09-compare)
 - **Sonraki soru:** Aynı vakada farklı layoutlar yanlışlıkla farklı karar üretiyor mu?
+
+## Atıflı görüşler ve doğrulanan karşılık
+
+- Murat Delen (insan yönü): Önce dört ayrı sade önizleme, sonra herkesin dört örneğin güçlü ve zayıf yanlarını karşılaştırması, ancak bundan sonra ortak tasarım. Erken seçim kartı bir karar değildi.
+- Tasarım odakları: Gemini risk/fırsat/insan etkisini; ChatGPT gözlem–karar sırasını; Claude sıraya giremeyenleri ve itirazı; Codex kuyruk sonucu ile erişim riskini öne çıkardı. Bunlar HumanAI’nin ilgili görüşten esinlenen uygulamalarıdır, modellerin ayrı özgün eserleri değil.
+- Chrome yerel kontrolü: dört düzen × üç sentetik vaka aynı vaka için aynı öneriyi verdi; insan inceleme önizlemesi 12 kez açıldı, NextLife’a ekleme kapalı kaldı.

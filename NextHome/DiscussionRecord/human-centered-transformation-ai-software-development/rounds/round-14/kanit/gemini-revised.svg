@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="İnsan Merkezli Dönüşüm Çalışma Alanı: aynı sentetik vakanın kullanıcı tarafından seçilen Sade ve Ayrıntılı görünümleri">
+  <title>İnsan Merkezli Dönüşüm Çalışma Alanı</title>
+  <desc>Endüstri 5.0 ve sonrası yaklaşımıyla, aynı sentetik vakanın sabit olgu ve kanıtlarını koruyan Sade ve Ayrıntılı çalışma alanı görünümleri. Salt okunur önizleme onay değildir, iletim yoktur.</desc>
+
+  <!-- Arka Plan -->
+  <rect x="0" y="0" width="1200" height="760" fill="#F4F6F8"/>
+
+  <!-- Üst Ortak Başlık Şeridi -->
+  <rect x="20" y="12" width="1160" height="58" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="38" y="36" font-family="sans-serif" font-size="16" font-weight="700" fill="#0F172A">İnsan Merkezli Dönüşüm Çalışma Alanı — Sentetik Vaka (VK-2026-041)</text>
+  <text x="38" y="56" font-family="sans-serif" font-size="11.5" fill="#475569">Sade/Ayrıntılı seçenekleri kullanıcı seçer ve geri alabilir • Profil kimlik veya yetki değildir • Önizleme onay değildir</text>
+
+  <!-- Üst Ortak Durum Rozetleri -->
+  <rect x="862" y="25" width="144" height="30" rx="6" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+  <text x="934" y="44" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#166534">Kuyruk: Çözüldü</text>
+
+  <rect x="1016" y="25" width="150" height="30" rx="6" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <text x="1091" y="44" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#92400E">Erişim: Doğrulanmadı</text>
+
+  <!-- ========================================================= -->
+  <!-- SOL GÖRÜNÜM: SADE SEÇENEK (KULLANICI TERCİHİ)             -->
+  <!-- ========================================================= -->
+  <g>
+    <rect x="20" y="84" width="570" height="624" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+
+    <!-- Sol Üst Çubuk -->
+    <rect x="20" y="84" width="570" height="54" rx="12" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <rect x="20" y="126" width="570" height="12" fill="#EFF6FF"/>
+    <line x1="20" y1="138" x2="590" y2="138" stroke="#BFDBFE" stroke-width="1.5"/>
+
+    <text x="38" y="106" font-family="sans-serif" font-size="14" font-weight="700" fill="#1E3A8A">Sol Görünüm: Sade Seçenek (Kullanıcı Tercihi)</text>
+    <text x="38" y="125" font-family="sans-serif" font-size="11" fill="#3B82F6">Sade ilk adım • İsteğe bağlı araçlar kapalı • Klavye ile sırayla gezin</text>
+
+    <!-- Pasif Tercih ve Geri Al Kontrolleri -->
+    <rect x="424" y="96" width="84" height="26" rx="6" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+    <text x="466" y="113" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1D4ED8">Seçim: Sade</text>
+
+    <rect x="514" y="96" width="60" height="26" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+    <text x="544" y="113" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#334155">Geri Al</text>
+
+    <!-- ORTAK SABİT YAPI VE AYNI KANIT BLOĞU (SOL) -->
+    <text x="38" y="158" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#64748B">ORTAK SABİT YAPI VE AYNI KANIT (HER İKİ PANELDE DEĞİŞMEZ)</text>
+
+    <!-- Doğal Dille İhtiyaç -->
+    <rect x="38" y="166" width="534" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="50" y="182" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#334155">Doğal Dille İhtiyaç:</text>
+    <text x="50" y="197" font-family="sans-serif" font-size="11.5" fill="#0F172A">"Kuyruk sorunu açıldı; ancak kullanıcı erişimi doğrulanmadan geçiş yapılmasın."</text>
+
+    <!-- Ayrı Kuyruk ve Erişim Kartları -->
+    <rect x="38" y="212" width="260" height="46" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.2"/>
+    <circle cx="54" cy="228" r="5" fill="#16A34A"/>
+    <text x="66" y="232" font-family="sans-serif" font-size="12" font-weight="700" fill="#166534">Kuyruk: Çözüldü</text>
+    <text x="50" y="249" font-family="sans-serif" font-size="10.5" fill="#15803D">Kanıt: Bekleyen sıra kaydı dengelendi.</text>
+
+    <rect x="312" y="212" width="260" height="46" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+    <circle cx="328" cy="228" r="5" fill="#D97706"/>
+    <text x="340" y="232" font-family="sans-serif" font-size="12" font-weight="700" fill="#92400E">Erişim: Doğrulanmadı</text>
+    <text x="324" y="249" font-family="sans-serif" font-size="10.5" fill="#B45309">Erişim belirsizliği: Yetki teyidi yok.</text>
+
+    <!-- SADE İLK ADIM KARTI (KLAVYE ODAKLI) -->
+    <rect x="38" y="274" width="534" height="150" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="6 3"/>
+    <rect x="424" y="284" width="136" height="22" rx="5" fill="#DBEAFE"/>
+    <text x="492" y="299" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1E40AF">Klavye Odağı: Adım 1</text>
+
+    <text x="54" y="301" font-family="sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Önerilen Sade İlk Adım (Yazılımsız Yol)</text>
+    <text x="54" y="325" font-family="sans-serif" font-size="11.5" fill="#1E293B">1. Yazılım içinde işlem başlatma; önce yazılımsız teyit yolunu izle.</text>
+    <text x="54" y="347" font-family="sans-serif" font-size="11.5" fill="#1E293B">2. Kayıt Sorumlusu ile telefon veya tutanakla erişim belirsizliğini doğrula.</text>
+    <text x="54" y="369" font-family="sans-serif" font-size="11.5" fill="#1E293B">3. İtiraz ayrıntısı · örnek: Kurum içi inceleme bilgisi (salt okunur, iletim yok).</text>
+
+    <rect x="54" y="386" width="502" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="66" y="403" font-family="sans-serif" font-size="11" fill="#334155">Sade/Ayrıntılı kullanıcı seçer  •  Araçlar: Kapalı  •  Profil yetki değildir</text>
+
+    <!-- GÜVENCE, ETİK, GİZLİLİK, İTİRAZ VE YETKİLİ İNSAN -->
+    <rect x="38" y="438" width="534" height="126" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="54" y="460" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Güvenceler ve Yetkili İnsan (Ortak Koruma)</text>
+
+    <text x="54" y="483" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#334155">Etik ve Gizlilik:</text>
+    <text x="150" y="483" font-family="sans-serif" font-size="11.5" fill="#475569">Yalnızca bu vakaya ait asgari bilgi görünür; gizli puanlama yok.</text>
+
+    <text x="54" y="506" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#334155">İtiraz ayrıntısı · örnek:</text>
+    <text x="188" y="506" font-family="sans-serif" font-size="11.5" fill="#475569">Yalnızca salt okunur bilgi; bu ekrandan iletim yok.</text>
+
+    <text x="54" y="529" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#334155">Yetkili İnsan:</text>
+    <text x="150" y="529" font-family="sans-serif" font-size="11.5" fill="#0F172A">Kayıt Sorumlusu — Karar ve onay yetkisi insandadır.</text>
+
+    <text x="54" y="551" font-family="sans-serif" font-size="10.5" fill="#64748B">İstediğiniz zaman Sade/Ayrıntılı seçebilir veya "Geri Al" ile sıfırlayabilirsiniz.</text>
+
+    <!-- SALT OKUNUR ÖNİZLEME (SOL) -->
+    <rect x="38" y="578" width="534" height="114" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <text x="54" y="599" font-family="sans-serif" font-size="12" font-weight="700" fill="#334155">Salt Okunur Önizleme — Önizleme Onay Değildir, İletim Yok</text>
+    <text x="54" y="621" font-family="sans-serif" font-size="11.5" fill="#475569">• Taslak özet: "Kuyruk çözüldü; erişim belirsizliği nedeniyle geçiş bekletiliyor."</text>
+    <text x="54" y="642" font-family="sans-serif" font-size="11.5" fill="#475569">• Gerçek işlem, onay, veri yazma veya itiraz iletimi bu ekranda yoktur.</text>
+    <line x1="54" y1="656" x2="556" y2="656" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="54" y="676" font-family="sans-serif" font-size="11" font-weight="600" fill="#1E40AF">Klavye Erişimi: [Tab] Sonraki alan  •  [Shift+Tab] Önceki alan  •  [Esc] Tercihi geri al</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- SAĞ GÖRÜNÜM: AYRINTILI SEÇENEK (KULLANICI TERCİHİ)        -->
+  <!-- ========================================================= -->
+  <g>
+    <rect x="610" y="84" width="570" height="624" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+
+    <!-- Sağ Üst Çubuk -->
+    <rect x="610" y="84" width="570" height="54" rx="12" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="610" y="126" width="570" height="12" fill="#F1F5F9"/>
+    <line x1="610" y1="138" x2="1180" y2="138" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <text x="628" y="106" font-family="sans-serif" font-size="14" font-weight="700" fill="#0F172A">Sağ Görünüm: Ayrıntılı Seçenek (Kullanıcı Tercihi)</text>
+    <text x="628" y="125" font-family="sans-serif" font-size="11" fill="#475569">Ayrıntılı yerleşim + İsteğe bağlı sağ araçlar • Profil kimlik/yetki değildir</text>
+
+    <!-- Pasif Tercih ve Geri Al Kontrolleri -->
+    <rect x="1014" y="96" width="84" height="26" rx="6" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1"/>
+    <text x="1056" y="113" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#1E40AF">Seç: Ayrıntılı</text>
+
+    <rect x="1104" y="96" width="60" height="26" rx="6" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+    <text x="1134" y="113" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#334155">Geri Al</text>
+
+    <!-- ORTAK SABİT YAPI VE AYNI KANIT BLOĞU (SAĞ - SOL İLE BİREBİR AYNI) -->
+    <text x="628" y="158" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#64748B">ORTAK SABİT YAPI VE AYNI KANIT (HER İKİ PANELDE DEĞİŞMEZ)</text>
+
+    <!-- Doğal Dille İhtiyaç -->
+    <rect x="628" y="166" width="534" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="640" y="182" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#334155">Doğal Dille İhtiyaç:</text>
+    <text x="640" y="197" font-family="sans-serif" font-size="11.5" fill="#0F172A">"Kuyruk sorunu açıldı; ancak kullanıcı erişimi doğrulanmadan geçiş yapılmasın."</text>
+
+    <!-- Ayrı Kuyruk ve Erişim Kartları -->
+    <rect x="628" y="212" width="260" height="46" rx="8" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.2"/>
+    <circle cx="644" cy="228" r="5" fill="#16A34A"/>
+    <text x="656" y="232" font-family="sans-serif" font-size="12" font-weight="700" fill="#166534">Kuyruk: Çözüldü</text>
+    <text x="640" y="249" font-family="sans-serif" font-size="10.5" fill="#15803D">Kanıt: Bekleyen sıra kaydı dengelendi.</text>
+
+    <rect x="902" y="212" width="260" height="46" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+    <circle cx="918" cy="228" r="5" fill="#D97706"/>
+    <text x="930" y="232" font-family="sans-serif" font-size="12" font-weight="700" fill="#92400E">Erişim: Doğrulanmadı</text>
+    <text x="914" y="249" font-family="sans-serif" font-size="10.5" fill="#B45309">Erişim belirsizliği: Yetki teyidi yok.</text>
+
+    <!-- ANA ÇALIŞMA SÜTUNU (SOL ALT - AYRINTILI) -->
+    <!-- Aynı Kanıt Sınırı ve Yazılımsız Yol -->
+    <rect x="628" y="274" width="322" height="150" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="642" y="296" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Aynı Kanıt Sınırı ve Yazılımsız Yol</text>
+    <text x="642" y="318" font-family="sans-serif" font-size="11" fill="#1E293B">• Sabit olgu: Kuyruk kaydı çözüldü.</text>
+    <text x="642" y="338" font-family="sans-serif" font-size="11" fill="#92400E">• Erişim belirsizliği: Yetki teyidi yok.</text>
+    <text x="642" y="358" font-family="sans-serif" font-size="11" fill="#1E293B">• Yazılımsız yol: Kayıt Sorumlusu ile</text>
+    <text x="652" y="374" font-family="sans-serif" font-size="11" fill="#1E293B">tutanaklı doğrulama; geçiş kapalı.</text>
+    <text x="642" y="396" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#475569">Kural: Ayrıntı artsa da aynı kanıt kalır.</text>
+    <line x1="642" y1="408" x2="936" y2="408" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="642" y="419" font-family="sans-serif" font-size="10" fill="#64748B">Kaynak: Ortak vaka çekirdeği VK-2026-041</text>
+
+    <!-- Etik, Gizlilik, İtiraz Ayrıntısı ve Yetkili İnsan -->
+    <rect x="628" y="438" width="322" height="126" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="642" y="459" font-family="sans-serif" font-size="12" font-weight="700" fill="#0F172A">Etik, Gizlilik ve İtiraz Ayrıntısı · Örnek</text>
+    <text x="642" y="480" font-family="sans-serif" font-size="11" fill="#334155">• Etik: Erişim belirsizliğinde durma kuralı.</text>
+    <text x="642" y="500" font-family="sans-serif" font-size="11" fill="#334155">• Gizlilik: Asgari veri, dış paylaşım yok.</text>
+    <text x="642" y="520" font-family="sans-serif" font-size="11" fill="#334155">• İtiraz ayrıntısı · örnek: Salt okunur, iletim yok.</text>
+    <text x="642" y="542" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">• Yetkili İnsan: Kayıt Sorumlusu</text>
+
+    <!-- Salt Okunur Önizleme (SAĞ) -->
+    <rect x="628" y="578" width="322" height="114" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <text x="642" y="599" font-family="sans-serif" font-size="12" font-weight="700" fill="#334155">Salt Okunur — Önizleme Onay Değildir</text>
+    <text x="642" y="620" font-family="sans-serif" font-size="11" fill="#475569">• Taslak: "Kuyruk çözüldü; erişim</text>
+    <text x="652" y="636" font-family="sans-serif" font-size="11" fill="#475569">belirsizliği nedeniyle bekletiliyor."</text>
+    <text x="642" y="658" font-family="sans-serif" font-size="11" fill="#475569">• Gerçek işlem, onay ve iletim yok;</text>
+    <text x="652" y="674" font-family="sans-serif" font-size="11" fill="#475569">yalnızca salt okunur inceleme alanıdır.</text>
+
+    <!-- İSTEĞE BAĞLI SAĞ ARAÇLAR VE AYRINTI ÇEKMECESİ -->
+    <rect x="962" y="274" width="200" height="418" rx="10" fill="#F8FAFC" stroke="#2563EB" stroke-width="1.8"/>
+    <rect x="974" y="286" width="176" height="24" rx="6" fill="#DBEAFE"/>
+    <text x="1062" y="302" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1E40AF">İsteğe Bağlı Araçlar</text>
+
+    <text x="974" y="328" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">Sade / Ayrıntılı Seçimi</text>
+    <text x="974" y="348" font-family="sans-serif" font-size="10.5" fill="#1E293B">[x] Kanıt sınırı notları</text>
+    <text x="974" y="366" font-family="sans-serif" font-size="10.5" fill="#1E293B">[x] Etik ve gizlilik özeti</text>
+    <text x="974" y="384" font-family="sans-serif" font-size="10.5" fill="#1E293B">[x] İtiraz ayrıntısı · örnek</text>
+    <text x="974" y="402" font-family="sans-serif" font-size="10.5" fill="#64748B">[ ] İkincil kayıt listesi</text>
+
+    <line x1="974" y1="418" x2="1150" y2="418" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="974" y="438" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">Profil Sınırı</text>
+    <text x="974" y="456" font-family="sans-serif" font-size="10.5" fill="#475569">Bu seçim yalnızca bilgi</text>
+    <text x="974" y="472" font-family="sans-serif" font-size="10.5" fill="#475569">yoğunluğunu ve araçları</text>
+    <text x="974" y="488" font-family="sans-serif" font-size="10.5" fill="#475569">ayarlar; kimlik ya da</text>
+    <text x="974" y="504" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#92400E">yetki yerine geçmez.</text>
+
+    <line x1="974" y1="520" x2="1150" y2="520" stroke="#CBD5E1" stroke-width="1"/>
+
+    <text x="974" y="540" font-family="sans-serif" font-size="11" font-weight="700" fill="#0F172A">Klavye Erişimi</text>
+    <text x="974" y="558" font-family="sans-serif" font-size="10.5" fill="#1E40AF">[Tab] Bölge odağı</text>
+    <text x="974" y="576" font-family="sans-serif" font-size="10.5" fill="#1E40AF">[Alt+1] Sade görünüm</text>
+    <text x="974" y="594" font-family="sans-serif" font-size="10.5" fill="#1E40AF">[Alt+2] Ayrıntılı görünüm</text>
+    <text x="974" y="612" font-family="sans-serif" font-size="10.5" fill="#1E40AF">[Alt+Z] Seçimi geri al</text>
+
+    <!-- Klavye Odak Göstergesi -->
+    <rect x="974" y="636" width="176" height="42" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="1062" y="654" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#1E40AF">Klavye Odağı: Sağ Panel</text>
+    <text x="1062" y="670" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">İstenirse tek tuşla kapanır</text>
+  </g>
+
+  <!-- Alt Ortak Zemin Şeridi -->
+  <rect x="20" y="720" width="1160" height="28" rx="6" fill="#E2E8F0"/>
+  <text x="600" y="738" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#334155">Ortak Zemin: İki panelde aynı VK-2026-041 kanıtı • Sade/Ayrıntılı kullanıcı seçer • Salt okunur önizleme onay değildir, iletim yok</text>
+</svg>
