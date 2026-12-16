@@ -2,11 +2,15 @@
 
 [NextAgora Home](../README.md)
 
+![Three open paths branch through a sunlit courtyard; movable modules, temporary stations and an unanswered question leave more than one future possible.](../art/dark-center.svg)
+
+*Courtyard of Possibilities.* Editorial concept illustration. [Open the full-resolution SVG](../art/dark-center.svg).
+
 ## Meaning and source
 
-Dark concerns possibility, freedom, plurality, uncertainty and transformation. In *First Vibration*, Darkness is born as something distinct that Light cannot fill or make like itself. Its difference is not evil. When fear tries to close every path, freedom becomes control; possibility is not a license to disrupt others. The lens looks beyond the visible and established rather than compiling a risk register.
+Dark concerns possibility, freedom, plurality, uncertainty and transformation. In *First Vibration*, Darkness is born as something distinct that Light cannot fill or make like itself. Its difference is not a moral category. When fear tries to close every path, freedom becomes control; possibility is not a license to disrupt others. The lens looks beyond the visible and established rather than compiling a risk register.
 
-**Dark does not mean bad, and Light does not mean good. Neither center ranks people or moral worth. In NextAgora, the operational distinction is between what remains provisional and what is verified, authorized, applicable and in force.**
+**We do not label either Dark or Light as good or bad. Neither center ranks people or moral worth. In NextAgora, the operational distinction is between what remains provisional and what is verified, authorized, applicable and in force.**
 
 [Three centers in Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/README.md#human-center) · [First Vibration](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0002/content/en.md) · [Reality Weaving](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/universe/REALITY_WEAVING.md) · [Measurement and the unobserved](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0008/content/en.md) · [Freedom and structural boundaries](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0010/content/en.md)
 
