@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[hidelinks]{hyperref}
+\title{Human-Centered Transformation in Software Development in the Age of AI: Designing the Future with ChatGPT and Gemini, Developing Software with Claude and Codex}
+\author{Murat Delen (Human One)}
+\date{December 2026 \quad Working manuscript; not submitted}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This working manuscript asks how a human-centered software-development workspace can make decisions and evidence easier to inspect without weakening the ability to challenge a decision or the obligation to obtain exact-version human approval. NextDeveloper is the case. The design record contains prototype comparisons and synthetic checks, not findings from human participants. No final design has been selected.
+\end{abstract}
+
+\section{Introduction}
+A human need does not automatically call for new software. A queue for course registration may improve after a simplified instruction even when some people remain unable to enter it. If the interface collapses these into a single resolved status, it can hide the continued access problem. This case treats better evidence, a process change without software, and targeted software development as alternatives.
+
+Research question: can user-selected, reversible views improve access to evidence and decisions while preserving accessible appeal, human control, and approval tied to an exact revision? The working Turkish title, using the author's wording, remains in the \href{https://github.com/human-centered-computing/nextagora/blob/5c44367fb722ed35e5032546af3527aa524bd303/NextArticle/human-centered-transformation-ai-software-development/README.tr.md}{versioned Turkish research record}.
+
+\section{Research and proposed method}
+Design-science research distinguishes construction from evaluation \cite{hevner}. Human--AI interaction guidance suggests making uncertainty visible and enabling correction \cite{amershi}. These sources motivate the design; neither establishes an outcome for this prototype.
+
+Compare a summary view and a detailed evidence view on the same synthetic case with the same permissions and decision rule. Record time, errors, rework, and whether a reviewer can trace a decision to its exact source. Check separately whether users can identify queue status, unresolved access, and approval status. The first safety condition is that an unauthorized or stale-version action must not produce a persistent change. A participant study would need separate ethics, consent and authorization checks before recruitment.
+
+\section{Discussion and evidence limits}
+Earlier rounds preserve design disagreements. The record includes eight alternatives, four separately attributed candidates, then a comparison of their decision policy. R13 recorded 12 of 12 synthetic browser checks. R15 compared Simple and Detailed views on three synthetic cases, observed a keyboard transition, and kept per-case drafts separate within the open page. The views were reversible; stored preferences and restoration after reload were not established. Neither set of checks estimates usability, benefits to people, accessibility in deployment, or completeness of the production workflow. \textbf{No final design has been selected.}
+
+The \href{https://github.com/human-centered-computing/nextagora/blob/a6b0e82/NA-00000000001/rands/rand-13/EVIDENCE.md}{R13 evidence ledger} and \href{https://github.com/human-centered-computing/nextagora/blob/a6b0e82/NA-00000000001/rands/rand-15/EVIDENCE.md}{R15 evidence ledger} record the checks and their limits.
+
+\section{Human contribution and AI assistance}
+Human One, Murat Delen, defined the human-centered objective: a person can change workspace views without changing the shared case, evidence, rights or approval conditions. He remains the human author and accountable final decision-maker. ChatGPT and Gemini assisted design exploration; Claude and Codex contributed development and verification perspectives where recorded. Model contributions are neither human authorship nor independent human review or approval.
+
+\begin{thebibliography}{9}
+\bibitem{amershi} Amershi, S., et al. (2019).
+Guidelines for Human-AI Interaction. \emph{Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems}.
+\url{https://doi.org/10.1145/3290605.3300233}.
+\bibitem{hevner} Hevner, A. R., March, S. T., Park, J., and Ram, S. (2004).
+Design Science in Information Systems Research. \emph{MIS Quarterly}, 28(1), 75--105.
+\url{https://aisel.aisnet.org/misq/vol28/iss1/6/}.
+\end{thebibliography}
+
+\input{round-trace.tex}
+\end{document}
