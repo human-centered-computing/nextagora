@@ -1,5 +1,7 @@
 # Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT ve Gemini ile Geleceğin Tasarımı, Claude ve Codex ile Yazılım Geliştirme
 
+**Konu kimliği: `NA-00000000001`** · [Konu ve tartışma turları](../../NextHome/DiscussionRecord/human-centered-transformation-ai-software-development/README.tr.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Makale dizini](../README.tr.md)
 
 **Durum:** GitHub yan dalında kayıtlı araştırma başlangıcı ve taslak. Başvuru, akademik yayın, hakem daveti veya canlı NextArticle kaydı değildir.

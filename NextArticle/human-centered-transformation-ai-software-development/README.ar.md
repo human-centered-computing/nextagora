@@ -1,5 +1,7 @@
 # التحول المتمحور حول الإنسان في تطوير البرمجيات في عصر الذكاء الاصطناعي: تصميم المستقبل مع ChatGPT وGemini وتطوير البرمجيات مع Claude وCodex
 
+**معرّف الموضوع: `NA-00000000001`** · [الموضوع وجولات النقاش (بالإنجليزية)](../../NextHome/DiscussionRecord/human-centered-transformation-ai-software-development/README.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [فهرس المقالات](../README.ar.md)
 
 **الحالة:** بداية بحث ومسودة في فرع جانبي على GitHub، وليست تقديمًا للنشر أو مقالة منشورة أو دعوة للتحكيم أو سجلًا في تطبيق NextArticle الحي.

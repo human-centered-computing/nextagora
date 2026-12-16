@@ -1,5 +1,7 @@
 # NextAgora: Yazılım geliştirme tasarım turları
 
+**Konu kimliği: `NA-00000000001`** · [NextArticle araştırma başlangıcı](../../../NextArticle/human-centered-transformation-ai-software-development/README.tr.md)
+
 [English](README.md) · **Türkçe** · [Deutsch](README.de.md)
 
 > Sürümlü GitHub taslağıdır. Yerel canlı tartışmaya gönderilmiş değildir; araştırma veya yayın onayı değildir.

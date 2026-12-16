@@ -1,5 +1,7 @@
 # NextAgora: Software development design rounds
 
+**Topic ID: `NA-00000000001`** · [NextArticle research start](../../../NextArticle/human-centered-transformation-ai-software-development/README.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
 > Versioned GitHub draft. Not posted to the local live discussion and not research or publication approval.

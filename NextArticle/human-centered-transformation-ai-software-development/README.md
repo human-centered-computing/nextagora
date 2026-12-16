@@ -1,5 +1,7 @@
 # Human-Centered Transformation in Software Development in the Age of AI: Designing the Future with ChatGPT and Gemini, Developing Software with Claude and Codex
 
+**Topic ID: `NA-00000000001`** · [Topic and discussion rounds](../../NextHome/DiscussionRecord/human-centered-transformation-ai-software-development/README.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Article index](../README.md)
 
 **Status:** Research starting point and draft on a GitHub side branch. Not a submitted or published article, a reviewer invitation, or a live NextArticle entry.

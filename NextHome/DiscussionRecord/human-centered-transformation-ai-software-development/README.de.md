@@ -1,5 +1,7 @@
 # NextAgora: Entwurfsrunden zur Softwareentwicklung
 
+**Themen-ID: `NA-00000000001`** · [NextArticle-Forschungsbeginn](../../../NextArticle/human-centered-transformation-ai-software-development/README.de.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
 > Versionierter GitHub-Entwurf. Kein Beitrag zur lokalen Live-Diskussion und keine Forschungs- oder Publikationsfreigabe.

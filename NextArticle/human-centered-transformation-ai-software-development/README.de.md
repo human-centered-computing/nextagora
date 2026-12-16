@@ -1,5 +1,7 @@
 # Menschenzentrierte Transformation der Softwareentwicklung im KI-Zeitalter: Zukunft gestalten mit ChatGPT und Gemini, Software entwickeln mit Claude und Codex
 
+**Themen-ID: `NA-00000000001`** · [Thema und Diskussionsrunden](../../NextHome/DiscussionRecord/human-centered-transformation-ai-software-development/README.de.md)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Artikelverzeichnis](../README.de.md)
 
 **Status:** Forschungsbeginn und Entwurf auf einem GitHub-Nebenzweig. Keine Einreichung, Veröffentlichung, Einladung zur Begutachtung oder Registrierung im laufenden NextArticle-Dienst.
