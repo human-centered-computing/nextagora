@@ -1,19 +1,22 @@
-# R06 · Doğal dille ihtiyaçtan başlama
+# R06 · Starting from a need in natural language
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Doğal dille ihtiyaçtan başlama.
-- **Güçlü yan:** Yazılım bilgisi olmayan kullanıcı da ilk ihtiyacını açıklayabilir.
-- **Zayıf yan / sınır:** Giriş ekranı tek başına yetkiyi veya otomatik teslim zincirini doğrulamaz.
-- **Karar / çalışma yönü:** İhtiyaçtan başla; yazılımsız yolu açık tut.
-- **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/1b4575ef0100d608f7bf6014de3108b47b5a37ae/prototypes/human-transformation-workspace)
-- **Sonraki soru:** Aynı ihtiyaç farklı uzmanlık düzeylerinde nasıl sunulur?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+[Human One · Murat Delen](../../HUMAN-ONE.md)
 
-- Birleşik görüş kaydı (Gemini ve ChatGPT tasarım, Claude ve Codex geliştirme): İhtiyaçla başlayan yüzeyde yazılımsız çözüm, kanıt toplama ve yazılım taslağını birbirine alternatif olarak tutma yönü incelendi.
-- Bu birleşik sonuç her birinin aynı görüşte olduğu anlamına gelmez; ayrıntılı araç görüşleri aşağıdadır.
-- Sentetik prototipte yazılımsız yol ayrı çalıştı; kanıt planı tek başına önizlemeyi açmadı, gözlem ve gerekçeyle açıldı. Gerçek kurulum veya onay değildi.
-- Gemini: ayrı çözüm kartları; taslak, yerel test ve bekleyen entegrasyonu renge ek olarak metinle ayır. Codex: önce kâğıt kontrol listesi/bekleme listesi; dar yazılımlı seçenek yalnız kanıtlı ihtiyaç varsa. Claude: sahiplik, sıra hakkaniyeti ve veri minimizasyonunu açık tut. HumanAI: yeni ihtiyaçta eski kanıt/taslak önizlemesini temizle. Chrome üç varyantta kütüphane yazılımsız kaldı; sentetik gözlem ve gerekçe yalnız örnek önizleme açtı, NextLife ekleme kapalıydı.
+- **Topic:** Starting from a need in natural language.
+- **Strength:** A person without software knowledge can state the initial need.
+- **Weakness / limitation:** An entry screen alone does not verify authority or an automated delivery chain.
+- **Decision / next direction:** Start from the need and keep the non-software path open.
+- **Evidence type and record:** [Pinned NextDeveloper source](https://github.com/human-centered-computing/nextdeveloper/tree/1b4575ef0100d608f7bf6014de3108b47b5a37ae/prototypes/human-transformation-workspace)
+- **Next question:** How should the same need be presented at different levels of expertise?
 
-[Sabit tur metni](https://github.com/human-centered-computing/nextdeveloper/blob/e689b14d8792d52e94d7a87b5b8b35bed42ae03f/prototypes/human-transformation-workspace/ROUND-06.tr.md)
+## Attributed views and verified counterparts
+
+- Combined discussion (Gemini and ChatGPT in design roles, Claude and Codex in developer roles): Explore a need-first workspace where a non-software solution, evidence gathering and a software draft remain alternatives. This does not mean each participant agreed with every point.
+- Gemini: Separate solution cards; distinguish draft, local test and pending integration through text as well as color. Codex: Start with a paper checklist or waiting list; consider narrow software only when a need is evidenced. Claude: Make ownership, queue fairness and data minimization explicit. HumanAI: Clear old evidence and mock preview when the need changes.
+- In the three Chrome variants, the library path stayed non-software. An evidence plan alone did not open the preview; a synthetic observation and a rationale opened only a sample preview. NextLife integration stayed disabled. This was not an installation or an approval.
+
+[Pinned round report (Turkish)](https://github.com/human-centered-computing/nextdeveloper/blob/e689b14d8792d52e94d7a87b5b8b35bed42ae03f/prototypes/human-transformation-workspace/ROUND-06.tr.md)

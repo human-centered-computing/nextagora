@@ -1,18 +1,20 @@
-# R01 · İlk çalışma alanı prototipi
+# R01 · First workspace prototype
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** İlk çalışma alanı prototipi.
-- **Güçlü yan:** İhtiyacı ve dönüşüm akışını tek yerde gösteriyor.
-- **Zayıf yan / sınır:** Prototip, gerçek kurulum veya kullanım sınaması değil.
-- **Karar / çalışma yönü:** Birleşik yüzeyi karşılaştırma adayı olarak tut.
-- **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/a21afc382d983e5e2ff5b6f0f74f80f7f99d6617/prototypes/human-transformation-workspace)
-- **Sonraki soru:** Üç merkezli ve merkez seçmeden yürütülen çalışmalar nasıl ayırt edilir?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** First workspace prototype.
+- **Strength:** Shows the need and transformation workflow in one place.
+- **Weakness / limitation:** Not a real installation or usage test.
+- **Decision / next direction:** Keep the combined workspace as a comparison candidate.
+- **Evidence type and record:** [Pinned NextDeveloper source](https://github.com/human-centered-computing/nextdeveloper/tree/a21afc382d983e5e2ff5b6f0f74f80f7f99d6617/prototypes/human-transformation-workspace)
+- **Next question:** How should work using three centers and work without named centers be distinguished?
 
-- ChatGPT (tasarım): Yetki, geri alma ve insan kontrolü belli olan küçük bir yazılımsız denemeyi öne aldı; süreç kazanımı ile aracın sağladığı kazanımı iki ayrı ölçüde tutmayı istedi.
-- Gemini (tasarım): Sınav uyarlamasında form ve takvimi sadeleştirmeyi, poliklinik yönlendirmesinde ise kâğıt kartı sınamayı önerdi; hak ve itiraz yolunun kaybolmamasını istedi.
-- Claude (geliştirici): Sosyal destek başvurusunda iade gerekçesini kâğıt/telefon/kontrol listesiyle iyileştirmeyi; mevcut süreç, yazılımsız değişiklik ve değişiklikle birlikte araç kullanımını ayrı karşılaştırmayı önerdi.
-- Codex (geliştirici): Klavyeyle ileri aşamanın önizlenmesinin veri yazmamasını, onay veya yayın oluşturmamasını ve kayıtlı durumun korunmasını istedi.
-- İlk prototip kayıtları ayrıca üç merkezin izini gösterir: Karanlık eski yetkide güvenli duruş, Aydınlık en küçük geri alınabilir yazılımsız adım, İnsan etkilenen kişi ve açık itiraz yolu. Bunlar merkez rol katkılarıdır, ayrı model atfı değildir.
+## Attributed views and verified counterparts
+
+- ChatGPT (design): Prioritized a small non-software trial with clear authority, reversibility and human control; proposed measuring changes in the process and gains from the tool separately.
+- Gemini (design): Suggested simplifying forms and scheduling for exam accommodations and testing a paper card for clinic directions; preserve rights and the appeal route.
+- Claude (developer): Suggested improving the reasons for returning social-support applications using paper, phone or a checklist; compare the existing process, the non-software change, and the change plus the tool separately.
+- Codex (developer): Keyboard preview of a later stage must not write data or create an approval or publication, and must preserve the saved state.
+- Prototype sources also show the three lenses: Dark halts safely on stale authority; Light favors the smallest reversible non-software step; Human keeps affected people and an open appeal route visible. These are role contributions, not separate model attributions.

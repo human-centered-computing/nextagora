@@ -1,20 +1,22 @@
-# R02 · Farklı tartışma yaklaşımlarının bağlanması
+# R02 · Linking different discussion approaches
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Farklı tartışma yaklaşımlarının bağlanması.
-- **Güçlü yan:** İki tartışma yaklaşımının sonuçlarına aynı yerden dönülebiliyor.
-- **Zayıf yan / sınır:** Bağlantı, yöntemlerden birinin daha faydalı olduğunu kanıtlamaz.
-- **Karar / çalışma yönü:** Sonuçları birbirinin yerine koymadan karşılaştır.
-- **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/1db5c8c6365231ed62732f154bcbdbcda9f50980/prototypes/human-transformation-workspace)
-- **Sonraki soru:** Görüş ile gözlem hangi öğelerde karışıyor?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Linking different discussion approaches.
+- **Strength:** Both sets of discussion results are available from one place.
+- **Weakness / limitation:** A link does not prove that either method is more useful.
+- **Decision / next direction:** Compare the results without treating them as interchangeable.
+- **Evidence type and record:** [Pinned NextDeveloper source](https://github.com/human-centered-computing/nextdeveloper/tree/1db5c8c6365231ed62732f154bcbdbcda9f50980/prototypes/human-transformation-workspace)
+- **Next question:** Where do viewpoints and observations get confused?
 
-- Codex: Son onay veya kurum yetkisi ekran açıkken değişebilir; geçiş anında ikisini yeniden doğrula, eski oturumu yazma yapmadan durdur.
-- Claude: İhtiyaç, proje, kurum yetkisi ve tasarım sürümünü sunucuda bağla; süreçle araç etkisini ayrı karşılaştır.
-- Gemini: İki koşul diye anlatılan yöntemde dört kol olmasının neyi ölçtüğünü karıştırdığını belirtti. Ayrı web yanıtı yetki beklerken geçici onayı önerdi; bu güvence zayıflatması benimsenmedi.
-- ChatGPT: Yetki kaybında korunan içeriği de kapatmayı; yalnız eski onay söz konusuysa bekleme nedenini ve erişilebilir itiraz yolunu göstermeyi önerdi.
-- R02 uygulaması: Codex CLI boş gerekçe kapısını işaretledi; Gemini Web (Hidrojen) odağı görünür kılmayı, Claude kanıt eksiği ve risk alanını açık bırakmayı önerdi. HumanAI yalnız geliştirme yolunda gerekçe istedi. Chrome’da boş/boşluk giriş engellendi, metinle yalnız örnek önizleme açılabildi; yazılımsız yol etkilenmedi.
+## Attributed views and verified counterparts
 
-[Sabit tur metni](https://github.com/human-centered-computing/nextdeveloper/blob/0fb35fc69a8c429a138667f80a619d45852ad0e0/prototypes/human-transformation-workspace/ROUND-02.tr.md)
+- Codex: Approval or institutional authority can change while a screen is open. Revalidate both at transition time and block a stale session without writing.
+- Claude: Bind the need, project, institutional authority and design revision server-side; compare the process effect and the tool effect separately.
+- Gemini: Four arms described as two conditions made the measured factor unclear. A separate web response suggested provisional approval while authority was pending; that weaker safeguard was not adopted.
+- ChatGPT: Close protected content when authority is lost. If only the approval is stale, explain the hold and show an accessible appeal route.
+- R02 prototype: Codex CLI identified the blank-rationale gate. Gemini Web (visible label Hidrojen) proposed visible focus; Claude proposed keeping evidence gaps and risks visible. HumanAI required a reason only on the development path. Chrome blocked blank and whitespace-only input; text opened only a sample preview. The non-software path was unaffected.
+
+[Pinned round report (Turkish)](https://github.com/human-centered-computing/nextdeveloper/blob/0fb35fc69a8c429a138667f80a619d45852ad0e0/prototypes/human-transformation-workspace/ROUND-02.tr.md)

@@ -1,19 +1,23 @@
-# R08 · Görüşlerin sınırlarını tartışma
+# R08 · Discussing the limits of viewpoints
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Görüşlerin sınırlarını tartışma.
-- **Güçlü yan:** Tasarım önerisi ile korunacak güvenceyi ayrı ele alıyor.
-- **Zayıf yan / sınır:** Görüş ayrımı, model bağımsızlığı veya doğruluk kanıtı değil.
-- **Karar / çalışma yönü:** Farklı görüşleri tek bir zorunlu tasarıma dönüştürmeden sürdür.
-- **Kanıt türü ve kayıt:** Tartışma türü kaydı; yeni kamusal eser doğrulanmadı.
-- **Sonraki soru:** Bir sonraki örnek hangi gözlemi, hangi bilinmeyeni göstermeli?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+[Human One · Murat Delen](../../HUMAN-ONE.md)
 
-- Gemini: Risk, fırsat ve insan etkisini ayrı gösterdiği için üç merkezliyi tercih etti; parçalı görünümün zihinsel yükünü açık bıraktı.
-- Claude: Yanlış dağıtım ve dışlanmayı ayrı ele aldığı için üç merkezliyi tercih etti; incelemelerin koordinasyon yükünü belirtti.
-- Codex: Kuyruk çözülse bile dışlanmayı görünür bırakan üç merkezli yaklaşımı tercih etti; merkez geçişlerinde olay sırasının kaybolabileceğini söyledi.
-- ChatGPT/HumanAI: Yeni başlayan için tek zaman çizelgeli merkezsiz yaklaşımı tercih etti; erişim ve itiraz ayrıca sorulmazsa görünmez kalabilir. Bunlar oy sonucu veya kullanıcı testi değildir.
+- **Topic:** Limits of viewpoints.
+- **Strength:** Separates design proposals from the safeguards that must be preserved.
+- **Weakness / limitation:** Disagreement does not establish model independence or correctness.
+- **Decision / next direction:** Keep different views open without turning them into one mandatory design.
+- **Evidence type and record:** Discussion record; no new public artifact was verified.
+- **Next question:** Which observation and which unknown should the next example make visible?
 
-[Önceki R06 temel vakaları ve doğrulama kaydı](../round-06/KANITLAR.tr.md); yeni tasarım eseri değildir.
+## Attributed views and verified counterparts
+
+- Gemini: Preferred the three-center approach for separating risk, opportunity and human impact; left the cognitive load of fragmentation open.
+- Claude: Preferred three centers because misallocation and exclusion are considered separately; noted the coordination burden.
+- Codex: Preferred three centers to keep exclusion visible after the queue is resolved, but noted that switching centers can obscure the sequence of events.
+- ChatGPT/HumanAI: Preferred a centerless single timeline for beginners; access and appeal could disappear unless asked about separately. These preferences are not a vote result or user test.
+
+[Earlier R06 baseline cases and checks (Turkish)](../round-06/EVIDENCE.tr.md); this is not a new design artifact.

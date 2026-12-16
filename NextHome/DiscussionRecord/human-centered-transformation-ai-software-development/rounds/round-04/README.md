@@ -1,20 +1,22 @@
-# R04 · İnceleme yetkisi ve klavye yolu
+# R04 · Review authority and the keyboard path
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** İnceleme yetkisi ve klavye yolu.
-- **Güçlü yan:** Kimin inceleyebileceği ve klavye akışı ele alınıyor.
-- **Zayıf yan / sınır:** Tasarım, erişilebilirliğin bağımsız doğrulaması değil.
-- **Karar / çalışma yönü:** İnceleme ile gerçek onayı ayrı tut.
-- **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/6d6118d12afff4ad209c29a2b692fc62ae28e7a2/prototypes/human-transformation-workspace)
-- **Sonraki soru:** Odak sırası ve açık itiraz yolu kullanıcıyla nasıl sınanır?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Review authority and the keyboard path.
+- **Strength:** Addresses who may review and how keyboard focus moves.
+- **Weakness / limitation:** The design is not an independent validation of accessibility.
+- **Decision / next direction:** Keep review separate from real approval.
+- **Evidence type and record:** [Pinned NextDeveloper source](https://github.com/human-centered-computing/nextdeveloper/tree/6d6118d12afff4ad209c29a2b692fc62ae28e7a2/prototypes/human-transformation-workspace)
+- **Next question:** How can the focus order and visible appeal route be tested with users?
 
-- Claude: Önizlemenin onay sanılabileceğini belirtti; plan, yazılı gözlem ve bağımsız inceleme farklı gösterilmeli, dar ekranda ve klavyeyle ayrım kaybolmamalı.
-- Gemini: Risk/fırsat/insan etkisi ile süreç/araç etkisi için görünür ayrım önerdi. Plan kanıt değildir; inceleme yetkisi görünür kalmalı.
-- ChatGPT: Eylem metninde onay verilmediğini açıkça söylemeyi ve gözlemi yazan ile bağımsız inceleyeni farklı etiketlemeyi önerdi.
-- Codex: Gözlem sahibiyle bağımsız inceleyeni ayır; bir Tab ile örnek önizlemeye erişim sınanabilir olsun.
-- R04 uygulaması: Codex, beyan sahibini bağımsız inceleyenden ayırmayı ve gözlemden örnek önizlemeye bir Tab geçişi istedi. Üç düzende sentetik 390×844 Chrome görünümü yatay taşma olmadan açıldı; Escape odağı geri döndürdü. Gerçek telefon, ekran okuyucu veya kullanıcı testi yok.
+## Attributed views and verified counterparts
 
-[Sabit tur metni](https://github.com/human-centered-computing/nextdeveloper/blob/f9fae3222ab5b9ebadf7117ceaf587d8fff706cc/prototypes/human-transformation-workspace/ROUND-04.tr.md)
+- Claude: Preview may be mistaken for approval. Show plans, written observations and independent review separately, including on narrow screens and with keyboard use.
+- Gemini: Separate risk/opportunity/human impact from process/tool effects. A plan is not evidence and review authority should remain visible.
+- ChatGPT: Say explicitly in the action label that no approval is given. Distinguish the observation author from the independent reviewer.
+- Codex: Separate the observation owner from the independent reviewer and make one-Tab access to sample preview testable.
+- R04 prototype: In three layouts, a synthetic 390×844 Chrome viewport had no horizontal overflow and Escape returned focus. The proposal was a one-Tab transition from observation to sample preview. This was not a real phone, screen-reader or participant test.
+
+[Pinned round report (Turkish)](https://github.com/human-centered-computing/nextdeveloper/blob/f9fae3222ab5b9ebadf7117ceaf587d8fff706cc/prototypes/human-transformation-workspace/ROUND-04.tr.md)

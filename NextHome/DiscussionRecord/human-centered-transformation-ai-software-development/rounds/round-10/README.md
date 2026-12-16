@@ -1,17 +1,19 @@
-# R10 · Birleşik yerel önizleme
+# R10 · Combined local preview
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Birleşik yerel önizleme.
-- **Güçlü yan:** Önceki karşılaştırmayı bir yerel çalışma yüzeyinde topluyor.
-- **Zayıf yan / sınır:** Bu tur için açık dağıtım doğrulanmadı.
-- **Karar / çalışma yönü:** Yerel prototipi kamusal sürüm olarak sunma.
-- **Kanıt türü ve kayıt:** Yerel tasarım durumu; kamuya açık sabit artefakt doğrulanmadı.
-- **Sonraki soru:** Birleşik yüzeyden hangi öğeler ayrıntı seviyesine taşınmalı?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Combined local preview.
+- **Strength:** Brings the earlier comparison into one local workspace.
+- **Weakness / limitation:** Public deployment was not verified for this round.
+- **Decision / next direction:** Do not present the local prototype as a public release.
+- **Evidence type and record:** Local design state; no pinned public artifact was verified for this round.
+- **Next question:** Which combined elements should move into the detailed view?
 
-- Gemini, Claude ve Codex önceki dört ekranın doğrulanmış metinsel anlatımını ayrı ayrı inceledi; gerçek arayüz kullanımı diye sayılmadı. ChatGPT/HumanAI görüşleri birleştirdi.
-- Birleşik inceleme: Gemini düzeninde ayrım yararlı ama eşit kutular önceliği bulanıklaştırabilir; ChatGPT çizelgesi izlenebilir fakat uzunluk dışlanmayı saklayabilir; Claude görünümü itirazı açığa çıkarır fakat rutin vakada ek yük getirebilir; Codex’te iki ayrı durum yararlı fakat kimin etkilendiği de gösterilmeli.
-- İlk ortak tablo tek tek dış modellere atfedilemez; ayrı bulunan Claude ve Gemini görüşleri aşağıdadır. Ortak adayda açık erişim/itiraz ve kısa olay sırası tutuldu; genel yayın kanıtı yok.
-- Claude, “Erişim: bilinmiyor” durumunu süreç sonucu iyileşse dahi sabit ayrı metin olarak istedi. Gemini, dışlanmayı ne zaman incelemeye geçileceğinin belirsizliğini ve erişim/itirazın tek isteğe bağlı açıklamada görünmesini belirtti. İkisi de metinsel sentez verdi.
+## Attributed views and verified counterparts
+
+- Gemini, Claude and Codex separately reviewed verified text descriptions of the four earlier screens. This was not direct UI use. ChatGPT/HumanAI synthesized the views.
+- Combined review: Gemini’s distinctions help, but equal cards can obscure priority. ChatGPT’s timeline is traceable, but length can hide exclusion. Claude’s view exposes appeals, but may add work for a routine case. Codex’s separate statuses are useful, but the people affected should also be shown.
+- The combined assessment is not attributable wholesale to each external model. The common candidate retained visible access/appeal information and a short event sequence; no public release was verified.
+- Claude specifically asked to keep “Access: unknown” separate even if the process improves. Gemini noted the unclear trigger for investigating exclusion and proposed one optional access/appeal disclosure. Both contributions were textual.

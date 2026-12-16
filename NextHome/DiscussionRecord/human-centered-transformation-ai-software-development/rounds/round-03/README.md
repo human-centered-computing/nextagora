@@ -1,20 +1,22 @@
-# R03 · Kanıt planı ve gözlemi ayırma
+# R03 · Separating an evidence plan from an observation
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Kanıt planı ve gözlemi ayırma.
-- **Güçlü yan:** Planlanan doğrulamayı eldeki gözlemden ayırıyor.
-- **Zayıf yan / sınır:** Kayda girmeyen kişilerin durumu bilinmiyor.
-- **Karar / çalışma yönü:** Ölçüm yoksa işareti kanıt olarak kullanma.
-- **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/87bdc1004c9ff4516c21e519609bee28819f9245/prototypes/human-transformation-workspace)
-- **Sonraki soru:** Gözlenen ve görülmeyen aynı ekranda nasıl kalır?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Separating planned evidence and observation.
+- **Strength:** Distinguishes planned verification from the observation on hand.
+- **Weakness / limitation:** The situation of people missing from the record is unknown.
+- **Decision / next direction:** Do not use a label as evidence when nothing was measured.
+- **Evidence type and record:** [Pinned NextDeveloper source](https://github.com/human-centered-computing/nextdeveloper/tree/87bdc1004c9ff4516c21e519609bee28819f9245/prototypes/human-transformation-workspace)
+- **Next question:** How can observed and unobserved conditions remain visible together?
 
-- Gemini: Ortak gerekçe ve yanlış listenin insan etkisini görünür tutmayı, kanıt eksikse uyarmayı önerdi. Üç bölümün zorunlu doldurulmasını ilave yük olarak işaretledi.
-- Codex: Gözlem yazan kişinin bağımsız incelemeci sanılmaması gerektiğini belirtti; klavye erişimi için sınanabilir odak geçişleri önerdi. Önerilen sayılar ölçüm değildir.
-- ChatGPT: Üç alanın tıklanmasını kanıt saymamayı, ölçüm planını sonuçtan ayırmayı ve kanıt yoksa araç etkisini “ölçülmedi” bırakmayı önerdi.
-- Claude: Bu tur için doğrulanmış kayıt yok.
-- R03 uygulaması: Gemini’nin perspektif tıklamalarını zorunlu kılma önerisi uygulanmadı. Claude gözlemi desteklenmemiş gerekçeden ayırdı; Codex, belge sayısı/oranı ile süre ve iş yükünün ayrı ölçülmesini istedi. Chrome’da genel iddia ve kanıt planı önizlemeyi açmadı; sentetik gözlem açtı, boşluk yeni denemeyi yeniden engelledi.
+## Attributed views and verified counterparts
 
-[Sabit tur metni](https://github.com/human-centered-computing/nextdeveloper/blob/0ca10bacd824248e17367be086bd6072ec624c91/prototypes/human-transformation-workspace/ROUND-03.tr.md)
+- Gemini: Make the shared rationale and human impact of the inaccurate checklist visible, and flag missing evidence. Making all three sections mandatory would add work.
+- Codex: Do not mistake the observation author for an independent reviewer. Proposed testable keyboard-focus transitions; the suggested numbers are not measurements.
+- ChatGPT: Do not equate clicking three areas with evidence. Separate a measurement plan from an outcome and label tool impact “unmeasured” when evidence is absent.
+- Claude: No separate contribution record was verified for this round; the implementation report credits Claude with distinguishing observation from unsupported rationale.
+- R03 prototype: Requiring clicks on every Gemini perspective was not implemented. Codex proposed separating document counts/rates from time and workload. In Chrome, a general claim or an evidence plan did not open the preview; a synthetic observation did, and replacing it with whitespace blocked it again.
+
+[Pinned round report (Turkish)](https://github.com/human-centered-computing/nextdeveloper/blob/0ca10bacd824248e17367be086bd6072ec624c91/prototypes/human-transformation-workspace/ROUND-03.tr.md)

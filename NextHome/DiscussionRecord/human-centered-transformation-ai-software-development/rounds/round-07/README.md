@@ -1,19 +1,21 @@
-# R07 · Model görüşlerini karşılaştırma
+# R07 · Comparing model viewpoints
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Model görüşlerini karşılaştırma.
-- **Güçlü yan:** Alternatif iş akışlarını karşılaştırmaya açıyor.
-- **Zayıf yan / sınır:** Yeni doğrulanmış görsel veya bağımsız deney yok.
-- **Karar / çalışma yönü:** Model görüşünü kullanıcı sonucu olarak göstermeme.
-- **Kanıt türü ve kayıt:** Tartışma türü kaydı; yeni kamusal eser doğrulanmadı.
-- **Sonraki soru:** Ortak vaka ve karar kuralı nasıl sabitlenir?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Comparing model viewpoints.
+- **Strength:** Makes alternative workflows comparable.
+- **Weakness / limitation:** No new verified visual or independent experiment.
+- **Decision / next direction:** Do not present a model view as a user outcome.
+- **Evidence type and record:** Discussion record; no new public artifact was verified.
+- **Next question:** How should the common case and decision rule be held fixed?
 
-- Claude: Gerçekleşen yönerge değişikliği, gözlenen kuyruk ve henüz sınanmamış neden ayrı kayıtlarda kalsın. Tek ders olduğu gösterilirse geri alınabilir dar taslak düşünülebilir.
-- Gemini: Gerekçe ve insan etkisi görünür olmalı. Diğer dersleri etkilemeyen değişiklik bile sorunun o derse özgü olduğuna ilişkin kanıt beklemeli.
-- Codex: Yazılımsız çözüm sürsün; aynı manuel adımda tekrar gözlenirse dar örnek değerlendirilsin. Üç merkezli kol yönergeyi izleyenleri, merkezsiz kol tüm başvuruları ve gecikme nedenlerini inceliyor.
-- ChatGPT/HumanAI: Darboğazı ve bütün başvuranların deneyimini gösteren iki farklı paydayı görünür tutmayı önerdi. Sayısal model örnekleri ölçüm değildir.
+## Attributed views and verified counterparts
 
-[Önceki R06 temel vakaları ve doğrulama kaydı](../round-06/KANITLAR.tr.md); yeni tasarım eseri değildir.
+- Claude: Record the instruction change, observed queue and untested cause separately. If the problem is shown to be confined to one course, consider a narrow, reversible draft.
+- Gemini: Keep reasons and human impact visible. Even a change that leaves other courses untouched should wait for evidence that the problem is course-specific.
+- Codex: Continue the non-software solution unless a recurring problem is observed at the same manual step; then consider a narrow example. The three-center arm considers those who followed the instruction; the centerless arm considers all applications and their delay causes.
+- ChatGPT/HumanAI: Keep both denominators visible, one for the bottleneck and one for the experience of all applicants. Numeric examples from models are not measurements.
+
+[Earlier R06 baseline cases and checks (Turkish)](../round-06/EVIDENCE.tr.md); this is not a new design artifact.

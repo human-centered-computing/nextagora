@@ -1,16 +1,18 @@
-# R15 · Aynı vaka için iki kişiselleştirilebilir görünüm
+# R15 · Two customizable views for the same case
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Sade ve Ayrıntılı görünümlerin aynı vaka, kanıt ve itiraz güvencelerini koruması; taslağın görünüm ve vaka geçişlerinde doğru yere bağlı kalması.
-- **Güçlü yan:** [Yerel Chrome önizlemesi](http://localhost:8796/r15-personalize/) üzerinden üç sentetik vaka iki görünümde kontrol edildi. Radyo grubunda sağ ok tuşu Sade’den Ayrıntılı’ya geçti. Erişim ve itiraz bilgileri, bağlantı ve KURS-08/r01 kanıt sürümü korundu. Görünüm değiştirilince taslak kaldı; farklı vaka bağımsızdı ve önceki vakaya dönünce o vakanın kendi taslağı ile önizlemesi geri geldi.
-- **Zayıf yan / sınır:** Koruma yalnız açık sayfadaki duruma aittir; kalıcı tercih veya sayfa yenilemesinden sonra veri geri yükleme doğrulanmadı. Test gerçek kullanıcı, gerçek veri, API üzerinden değişiklik veya gerçek onay içermedi. Bu sonuç kullanıcı deneyimi araştırması veya insan faydası kanıtı değildir.
-- **Karar / çalışma yönü:** İki görünümü aynı proje durumunu değiştirmeyen yerel adaylar olarak sürdür. R14 model tasarımı çalışması ayrıdır ve devam ediyor.
-- **Kanıt türü ve kayıt:** Chrome’da sentetik yerel arayüz kontrolü (üç vaka × iki görünüm); GitHub tartışma kaydı bu sonucun özetidir, ham kanıt veya canlı sisteme gönderi değildir. Yerel bağlantı yalnız önizlemenin çalıştığı bilgisayarda açılır.
-- **Sonraki soru:** Kullanıcı tercihleri kalıcı hale getirilecekse, yeni yetki oluşturmadan kişiye ve doğru kuruma nasıl bağlanır; sayfa yenileme sonrası vaka taslakları birbirinden ayrı kalır mı?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Keep the same case, evidence and appeal safeguards in Simple and Detailed views, with drafts tied to the right case across view changes.
+- **Strength:** [Local Chrome preview](http://localhost:8796/r15-personalize/): three synthetic cases checked in both views. ArrowRight moved the radio selection from Simple to Detailed. Access and appeal, their link and evidence revision KURS-08/r01 stayed the same. The draft survived changing view; another case was independent, and returning restored the first case’s own in-page draft and preview.
+- **Weakness / limitation:** Preservation is limited to the open page. Persistent preferences or restoration after reload have not been verified. No real users, real data, API changes or actual approval were involved. Not a user-experience study or evidence of human benefit.
+- **Decision / next direction:** Keep both views as local candidates without changing the shared project state. R14 model design work is separate and remains in progress.
+- **Evidence type and record:** Synthetic local Chrome check (three cases × two views). The GitHub discussion record summarizes the check; it is not raw evidence or a live post. The local URL works only where the preview is running.
+- **Next question:** If preferences become persistent, how can they be tied to the person and the correct institution without creating new rights, and will case drafts remain separate after a reload?
 
-- Murat Delen’in önceki insan yönü: Aynı vaka için iki geri döndürülebilir görünüm ve değişmeyen güvenceler. Bu kayıt yeni bir insan onayı değildir.
-- ChatGPT/HumanAI (uygulama ve doğrulama): Sade görünümde özet, ayrıntılı görünümde ek kanıt sunuldu. Aynı yetki, kaynak sürümü ve itiraz bilgisi korundu. Chrome sağ ok ile Sade→Ayrıntılı geçti; vaka değişimi başka vakanın sayfa içi taslağını etkilemedi.
-- Bu R15 kontrolüne atfedilebilir ayrı Gemini, Claude veya Codex yanıtı için doğrulanmış kayıt yok. Görünüm tercihi, yenileme sonrası veri ve gerçek kullanıcı etkisi bu turda doğrulanmadı.
+## Attributed views and verified counterparts
+
+- Murat Delen’s earlier human direction: Two reversible views of the same case, with unchanged safeguards. This record is not new human approval.
+- ChatGPT/HumanAI (implementation and verification): Simple shows a summary and Detailed additional evidence. Authority, source revision and appeal stay the same. ArrowRight switched Simple to Detailed in Chrome. Changing case did not affect the other case’s in-page draft.
+- There is no verified separate Gemini, Claude or Codex response attributable to this R15 check. Persistent view preference, restoration after reload and impact on real users were not verified in this round.

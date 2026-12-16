@@ -1,17 +1,19 @@
-# R11 · Sekiz tasarımın sabit galerisi
+# R11 · Pinned gallery of eight designs
 
-[Tur dizini](../../README.md) · [Görüş dosyası](GORUSLER.tr.md) · [Kanıt dosyası](KANITLAR.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
-- **Konu:** Sekiz tasarımın sabit galerisi.
-- **Güçlü yan:** Sekiz alternatif ve yaratıcı atıfları ayrı ayrı karşılaştırılabiliyor.
-- **Zayıf yan / sınır:** Görseller aynı anda kullanım kolaylığını veya insan etkisini ölçmez.
-- **Karar / çalışma yönü:** İlk sekiz adayı atıflarıyla koru.
-- **Kanıt türü ve kayıt:** [Sabit NextDeveloper kaynak kaydı](https://github.com/human-centered-computing/nextdeveloper/tree/7acfc5c399740371388631b754708ea9c6d42df3/prototypes/human-transformation-workspace/r11-eight)
-- **Sonraki soru:** Dört ara aday hangi güçlü yönleri koruyor?
+[Round index](../../README.md) · [Views (Turkish)](VIEWS.tr.md) · [Evidence (Turkish)](EVIDENCE.tr.md)
 
-## Atıflı görüşler ve doğrulanan karşılık
+- **Topic:** Pinned gallery of eight designs.
+- **Strength:** Eight alternatives can be compared while keeping creator attributions distinct.
+- **Weakness / limitation:** Images do not measure ease of use or human outcomes.
+- **Decision / next direction:** Preserve the first eight candidates with their attributions.
+- **Evidence type and record:** [Pinned NextDeveloper source](https://github.com/human-centered-computing/nextdeveloper/tree/7acfc5c399740371388631b754708ea9c6d42df3/prototypes/human-transformation-workspace/r11-eight)
+- **Next question:** Which strengths are retained by the four intermediate candidates?
 
-- Murat Delen: İlk dört HumanAI uygulamasıyla araçların dört özgün tasarımı tek yan dalda tutulsun ve sekizi aynı senaryoda karşılaştırılsın; birleşik aday şimdiden kesinleşmesin.
-- Gemini, Claude ve Codex sekiz ekranın metinsel anlatımını ayrı ayrı değerlendirdi. ChatGPT/HumanAI fiziksel görselleri de karşılaştırdı: Gemini’nin risk kutuları hızlı taranıyor fakat karar sırası dağılabilir; ChatGPT çizelgesi izlenebilir fakat erişim uyarısı geri kalabilir; Claude’un itiraz örneği görünür fakat gerçek başvuru sanılabilir; Codex iki durumu ayırıyor fakat kimin etkilendiğini ayrıca açıklamak gerekebilir.
-- Galerinin ilk dördü HumanAI uygulama önizlemesi, ikinci dördü araçların ayrı statik özgün tasarımlarıdır. Görseldeki yüzdeler işlev veya ölçüm sonucu değildir.
-- Birinci grupta dört HumanAI ekranı, ikinci grupta dört özgün statik görsel vardır. Gemini sonradan gerçek sekiz ekle ayrı yorumlar ve yeni bir birleşik SVG üretti. Claude’un Antigravity görselli denemesinde kota nedeniyle sonuç yok; daha sonraki Claude Desktop katkısı R12’de ayrıdır.
+## Attributed views and verified counterparts
+
+- Murat Delen: Keep the first four HumanAI implementations and the four independently generated designs in one side branch. Compare all eight on the same scenario before settling on a combined candidate.
+- Gemini, Claude and Codex each reviewed text descriptions of eight screens. ChatGPT/HumanAI also compared the actual images: Gemini’s risk cards are quick to scan but the decision sequence may fragment; ChatGPT’s sequence is traceable but access may be de-emphasized; Claude’s sample appeal is visible but may be mistaken for a real request; Codex separates the statuses but may need to clarify who was affected.
+- The first four are HumanAI implementation previews; the other four are independent static artwork. Illustrated percentages are not functionality or measurement results.
+- Gemini later supplied separate comments and a new combined SVG using eight actual attachments. Claude’s Antigravity visual attempt produced no result because of quota; the later Claude Desktop contribution is recorded separately in R12.
