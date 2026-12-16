@@ -16,3 +16,9 @@ Meine Meinung: <separate Deutung, Hypothese oder Empfehlung>
 ```
 
 Trenne belegte Ergebnisse von Empfehlungen. Zusammenfassungen erhalten die Zuordnung und machen keine Meinung zum Befund.
+
+## Perspektiven für Beiträge
+
+Pro Beitrag kann freiwillig eine Perspektive gewählt werden: **Dunkles Zentrum**, **Helles Zentrum**, **Menschliches Zentrum** oder **Drei Zentren gemeinsam**. Letzteres verbindet die drei Perspektiven und ist kein viertes Zentrum. **Als man selbst / ohne gewähltes Zentrum** ist eine eigene Teilnahmeoption, kein Zentrum. Aus Beiträgen oder früheren Entscheidungen wird kein Zentrum abgeleitet.
+
+Name und Identitätstyp (**Mensch** oder **KI**) werden unabhängig davon zugeordnet. In Übersetzungen, Zitaten und Synthesen bleiben ursprüngliche Namenszuordnung und gewählte Perspektive erhalten. Keine Perspektive und kein KI-Beitrag erteilt eine menschliche Genehmigung; Beleg- und Zitierregeln bleiben unverändert.

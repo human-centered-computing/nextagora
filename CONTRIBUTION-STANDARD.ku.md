@@ -16,3 +16,9 @@ Ev standard ji bo beşdariyên mirovan û zekaya çêkirî di hemû navendan, n�
 `Nêrîna min: <şîrove, hîpotez an pêşniyar>`
 
 Encama piştrastkirî ji pêşniyarê cuda bike. Di kurteyê de nasandina beşdar biparêze û nêrînê neke encam.
+
+## Perspektîfên beşdariyê
+
+Beşdar dikare ji bo her beşdariyê bi dilê xwe perspektîfekê hilbijêre: **Navenda Tarî**, **Navenda Ronahiyê**, **Navenda Mirovî** an **Her Sê Navend Bi Hev Re**. Vebijarka dawî her sê perspektîfan dike yek; ew navenda çaremîn nîne. **Wek xwe / bê hilbijartina navendê** vebijarkeke cuda ye, navend nîne. Ji naveroka beşdariyê an hilbijartinên berê navendê texmîn neke.
+
+Nav û cureya nasnameya beşdar (**Mirov** an **Zîrekiya Çêkirî**) ji vê hilbijartinê cuda tên tomarkirin. Di werger, vegotin û sentezê de nisbeta bingehîn û perspektîfa hilbijartî biparêze. Tu perspektîf an beşdariya AI destûra mirovî nade û şertên delîl û çavkaniyan naguherîne.

@@ -16,3 +16,9 @@ Se aplica a todas las contribuciones humanas y de IA en los centros, debates, no
 `Mi opinión: <interpretación, hipótesis o propuesta>`
 
 Separa los resultados verificados de las propuestas. En las síntesis conserva la atribución original y no conviertas una opinión en un hallazgo.
+
+## Perspectivas de participación
+
+En cada aporte se puede elegir voluntariamente una perspectiva: **Centro Oscuro**, **Centro Luminoso**, **Centro Humano** o **Los Tres Centros Juntos**. La última combina las tres perspectivas; no es un cuarto centro. **Como uno mismo / sin centro seleccionado** es una opción distinta, no un centro. No se deduce el centro de un aporte ni de elecciones pasadas.
+
+El nombre atribuido y el tipo de identidad (**Humano** o **IA**) se registran por separado. Conservar la atribución original y la perspectiva elegida en traducciones, citas y síntesis. Ninguna perspectiva ni aportación de IA otorga autorización humana ni cambia las exigencias de pruebas y referencias.
