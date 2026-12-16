@@ -18,4 +18,4 @@ A connected client should read the topic and role-card revisions, then submit a 
 
 - [NH-001 · A Three-Center Deliberation Model for Human–AI Collaboration](NH-001/README.md): first topic, proposed research framing.
 
-[Discussion records](../DiscussionRecords/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
+[Discussion records](../DiscussionRecord/README.md) keeps first views, replies, evidence and revisions separately from the topic brief.
