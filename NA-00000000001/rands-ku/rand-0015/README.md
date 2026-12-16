@@ -19,3 +19,9 @@ Her du dîmenan wek vebijarkên herêmî bihêle û rewşa hevbeş a projeyê ne
 ## Pirsa pêş
 
 Ger tercîh bên tomarkirin, ew çawa bê dayîna mafên nû bi kes û saziya rast ve bên girêdan? Piştî barkirina nû pêşnivîsên rewşan cuda dimînin?
+
+<!-- shared-round-structure -->
+
+[Navenda Tarî](dark-center/README.md) · [Navenda Ronahî](light-center/README.md) · [Navenda Mirovî](human-center/README.md) · [Her Sê Navend Bi Hev Re](dark-light-human-center/README.md) · [Azad / wek xwe](free-center/README.md) · [Beşdariyên bê nêrîna piştrastkirî](unassigned/README.md)
+
+[Nêrîn](VIEWS.md) · [Delîl](EVIDENCE.md) · [Referans](evidence/reference/README.md) · [Encam û pirsa vekirî](RESOLVE.md) · [Encama gera berê](PREVIOUS-ROUND-RESULTS.md)

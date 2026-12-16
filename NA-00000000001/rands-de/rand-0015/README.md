@@ -19,3 +19,9 @@ Die beiden Ansichten als lokale Kandidaten weiterführen, die denselben Projektz
 ## Nächste Frage
 
 Falls Nutzereinstellungen dauerhaft gespeichert werden sollen: Wie werden sie der Person und der richtigen Institution zugeordnet, ohne neue Berechtigungen zu schaffen; bleiben Fallentwürfe nach dem Neuladen der Seite voneinander getrennt?
+
+<!-- shared-round-structure -->
+
+[Dunkles Zentrum](dark-center/README.md) · [Helles Zentrum](light-center/README.md) · [Menschliches Zentrum](human-center/README.md) · [Drei Zentren gemeinsam](dark-light-human-center/README.md) · [Frei / als man selbst](free-center/README.md) · [Beiträge ohne bestätigte Perspektivenwahl](unassigned/README.md)
+
+[Sichtweisen](VIEWS.md) · [Belege](EVIDENCE.md) · [Verweise](evidence/reference/README.md) · [Ergebnis und offene Frage](RESOLVE.md) · [Ergebnis der vorherigen Runde](PREVIOUS-ROUND-RESULTS.md)

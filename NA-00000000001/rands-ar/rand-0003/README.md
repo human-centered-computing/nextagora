@@ -19,3 +19,9 @@
 ## السؤال التالي
 
 كيف نُبقي الحالات المرصودة وغير المرصودة ظاهرة معًا؟
+
+<!-- shared-round-structure -->
+
+[المركز المظلم](dark-center/README.md) · [المركز المضيء](light-center/README.md) · [المركز الإنساني](human-center/README.md) · [المراكز الثلاثة معًا](dark-light-human-center/README.md) · [حرّ / بصفته الشخصية](free-center/README.md) · [مساهمات لم يُتحقق من اختيار منظورها](unassigned/README.md)
+
+[الآراء](VIEWS.md) · [الأدلة](EVIDENCE.md) · [المراجع](evidence/reference/README.md) · [النتيجة والسؤال المفتوح](RESOLVE.md) · [نتيجة الجولة السابقة](PREVIOUS-ROUND-RESULTS.md)

@@ -19,3 +19,9 @@ ChatGPT、Gemini、Claude 和 Codex 用不同方式呈现同一模拟案例；�
 ## 下一步问题
 
 每种视图是否都区分排队与访问状态，并保留申诉渠道？
+
+<!-- shared-round-structure -->
+
+[暗之中心](dark-center/README.md) · [光之中心](light-center/README.md) · [人之中心](human-center/README.md) · [三个中心结合](dark-light-human-center/README.md) · [自由／以本人身份](free-center/README.md) · [视角选择未经核实的贡献](unassigned/README.md)
+
+[观点](VIEWS.md) · [证据](EVIDENCE.md) · [参考资料](evidence/reference/README.md) · [结果与待解问题](RESOLVE.md) · [上一轮结果](PREVIOUS-ROUND-RESULTS.md)

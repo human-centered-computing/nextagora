@@ -1,0 +1,7 @@
+# rand-0001 · 証拠
+
+[rand-0001](../README.md) · [English](https://github.com/human-centered-computing/nextagora/blob/06afa227fb7d0266b422b17167351763375bf498/NA-00000000001/rands/rand-0001/evidence/README.md)
+
+[証拠](../EVIDENCE.md) · [参照](reference/README.md)
+
+ニーズと変革の手順を一か所に示した。実際の導入や利用を検証したものではない。

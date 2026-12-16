@@ -19,3 +19,9 @@ Tenê wek delîla lihevhatina di ceribandina çêkirî de tomar bike.
 ## Pirsa pêş
 
 Dema kiryarek wek ya sereke xuya dibe, ma mirov dikarin vebijarkên din bibînin?
+
+<!-- shared-round-structure -->
+
+[Navenda Tarî](dark-center/README.md) · [Navenda Ronahî](light-center/README.md) · [Navenda Mirovî](human-center/README.md) · [Her Sê Navend Bi Hev Re](dark-light-human-center/README.md) · [Azad / wek xwe](free-center/README.md) · [Beşdariyên bê nêrîna piştrastkirî](unassigned/README.md)
+
+[Nêrîn](VIEWS.md) · [Delîl](EVIDENCE.md) · [Referans](evidence/reference/README.md) · [Encam û pirsa vekirî](RESOLVE.md) · [Encama gera berê](PREVIOUS-ROUND-RESULTS.md)

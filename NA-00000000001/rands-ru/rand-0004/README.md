@@ -19,3 +19,9 @@
 ## Следующий вопрос
 
 Как с участием людей проверить порядок фокуса и видимость способа обжалования?
+
+<!-- shared-round-structure -->
+
+[Тёмный центр](dark-center/README.md) · [Светлый центр](light-center/README.md) · [Человеческий центр](human-center/README.md) · [Все три центра вместе](dark-light-human-center/README.md) · [Свободно / от себя](free-center/README.md) · [Вклады без подтверждённого выбора перспективы](unassigned/README.md)
+
+[Взгляды](VIEWS.md) · [Доказательства](EVIDENCE.md) · [Ссылки](evidence/reference/README.md) · [Результат и открытый вопрос](RESOLVE.md) · [Результат предыдущего раунда](PREVIOUS-ROUND-RESULTS.md)
