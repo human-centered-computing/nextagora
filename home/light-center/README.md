@@ -2,11 +2,15 @@
 
 [NextAgora Home](../README.md)
 
+![Three matched measuring benches and ledger tables follow parallel guide lines to a rule board with a visible seam for future revision.](../art/light-center.svg)
+
+*Courtyard of Verifiable Order.* Editorial concept illustration. [Open the full-resolution SVG](../art/light-center.svg).
+
 ## Meaning and source
 
 Light concerns knowledge, order, visibility, protection, coordination and verification. In *First Vibration*, its brightness is an origin, but brightness filling everything initially makes distinction impossible. The story also warns that measuring another being to control it is not understanding it. This lens makes a system intelligible and accountable; it does not turn measuring everything into the goal.
 
-**Dark does not mean bad, and Light does not mean good. Neither center ranks people or moral worth. In NextAgora, the operational distinction is between what remains provisional and what is verified, authorized, applicable and in force.**
+**We do not label either Dark or Light as good or bad. Neither center ranks people or moral worth. In NextAgora, the operational distinction is between what remains provisional and what is verified, authorized, applicable and in force.**
 
 [Three centers in Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/README.md#human-center) · [First Vibration](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0002/content/en.md) · [Reality Weaving](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/universe/REALITY_WEAVING.md) · [Measurement and the unobserved](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0008/content/en.md) · [Before moving a system into reality](https://github.com/human-centered-computing/human-centered-universe/blob/809a1297f84f3307d8306abb76264ef754a0a7d8/stories/bridges/BRG-0013/content/en.md)
 

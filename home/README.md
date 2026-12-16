@@ -29,6 +29,14 @@ The centers do not classify people or make good/evil judgments. **Dark and Light
 
 For example, where no rule covers credit for an AI-assisted contribution, Dark opens attribution and visibility alternatives; the first analysis identifies who originated what and what evidence and consent are needed; a responsible owner can adopt a narrow and checkable rule in Light; Human asks whether people receive meaningful credit without forced disclosure and can correct a mistaken record. No byline or visibility status changes just because a discussion occurred.
 
+## Center illustrations
+
+These are three independent landscape scenes imagined within the same sunlit courtyard tradition. They illustrate behaviors and are not evidence or a completed controlled visual test. Each guide includes the illustration and its description.
+
+- [Courtyard of Possibilities](art/dark-center.svg) · [center guide](dark-center/README.md)
+- [Courtyard of Verifiable Order](art/light-center.svg) · [center guide](light-center/README.md)
+- [Courtyard of Shared Agency](art/human-center.svg) · [center guide](human-center/README.md)
+
 ## Controlled visual comparison
 
 An instruction about a center is not satisfied by a dark, bright or warm mood. For a comparative visual test, **make three independent representations of one synthetic threshold**: a person is trying to enter an enrollment process; queue data describe only people already inside; accessible entry and appeal remain material. The render should not claim that this happened. For each center use the same motif (one approach, same doorway, two persistent guardrail marks), single-panel landscape canvas, view and visual scale. Use high-contrast monochrome with at most one optional accent, common line weights, no photographic cues, a static fallback for movement, and a short alt text. Keep symbols readable at phone width. Do not add explanatory titles or color labels to the unlabeled test export. Render the center-specific logic from its guide rather than merging the three into one image.

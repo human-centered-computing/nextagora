@@ -2,6 +2,10 @@
 
 [NextAgora Home](../README.md)
 
+![People co-design a prototype around a ramp-accessible table, with open trial and verification areas, a way to leave and a return route to a feedback desk.](../art/human-center.svg)
+
+*Courtyard of Shared Agency.* Editorial concept illustration. [Open the full-resolution SVG](../art/human-center.svg).
+
 ## Meaning and source
 
 Human concerns lived meaning, dignity, identity, memory, relationships, wellbeing, agency and responsibility. In *First Vibration*, a third place allows a wound to be seen without reducing the wounded person to the wound. It does not erase harm or responsibility. The Human Center is not a mathematical midpoint between order and freedom; it asks what matters to real people in this context, including those the system does not see.
