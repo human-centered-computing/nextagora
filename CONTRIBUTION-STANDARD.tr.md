@@ -16,3 +16,12 @@ Benim fikrim: <ayrı yorum, hipotez veya öneri>
 ```
 
 Bir paragrafta doğrulanmış bulgu ile öneri birlikteyse ayır. Özetler asıl katkının kime ait olduğunu korur; bir görüşü bulguya dönüştürmez.
+
+## NextAgora → NextArticle çıkış koşulu
+
+Bu koşul, **NextAgora’dan NextArticle’a aktarılacak her makale adayına** uygulanır; SCIE hedefiyle sınırlı değildir. Atıfsız görüş, felsefi düşünce, soru veya hipotez açıkça etiketlenerek Agora’da kalabilir ve tartışılabilir. Akademik makaleye aktarım bir tartışma turunun varsayılan sonucu değildir.
+
+1. **Önce kaynağın kimliği ve geçerliliği.** Başlık, yazar veya kurum, tarih, kalıcı tanımlayıcı ya da sabit sürüm, asıl içerik ve ilgili pasaj doğrulanır. Düzeltme ve geri çekme kayıtları incelenir. Salt URL, arama özeti veya DOI eşleşmesi yeterli değildir.
+2. **Sonra konu ve iddia uyumu.** Kaynağın tam olarak hangi iddiayı, hangi bağlam ve sınırlar içinde desteklediği kayda alınır. Kaynakla desteklenmeyen sonuç, sayı, yöntem veya nedensellik doğruymuş gibi aktarılmaz. Kaynağı doğrulanamayan, gerekli atfı eksik olan veya iddiayı desteklemeyen belge **bloklanır ve Agora’da kalır**. Yazar kaynak ekler, ifadeyi düzeltir veya desteklenmeyen iddiayı çıkarır; ardından tam sürüm yeniden doğrulanır.
+3. **Her çevrim ve dilde yeniden kontrol.** Kaynak ve iddia izlenebilirliği tartışma turu, sentez, değişiklik, çeviri ve makale adayının kesin sürümünde korunur. Yazar ilk kontrolü yapar; bağımsız inceleyici kendi kontrolünü ancak ilgili inceleme izni sonrasında yapar. Otomatik kontrol yardımcıdır, tek başına kabul veya yayın izni değildir.
+4. **Başarılı kontrol yalnız aktarım koşuludur.** Belge için kaynak ve iddia bazında doğrulama kaydı, kesin belge/dil sürümü, erişim yetkisi ve uygun insan kararı bulunur. Kabul edilmeyen kayıt otomatik olarak taşınmaz. SCIE hazırlık, hakemlik ve yayın kuralları ayrıca geçerlidir; atıf doğrulaması bu kapıları açmaz.
