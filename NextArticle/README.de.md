@@ -24,3 +24,7 @@ Für ein Unterthema zuerst die verlinkte README öffnen. Wenn keine Übersetzung
 - [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.de.md)
 
 [Zum übergeordneten Ordner](../README.de.md)
+
+## Artikelverzeichnis
+
+- [Menschenzentrierte Transformation der Softwareentwicklung im KI-Zeitalter](human-centered-transformation-ai-software-development/README.de.md) — Forschungsbeginn für die NextDeveloper-Fallstudie; Entwurf, nicht eingereicht.

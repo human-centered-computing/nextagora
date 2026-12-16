@@ -24,3 +24,7 @@
 - [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.ar.md)
 
 [العودة إلى المجلد الأعلى](../README.ar.md)
+
+## فهرس المقالات
+
+- [التحول المتمحور حول الإنسان في تطوير البرمجيات في عصر الذكاء الاصطناعي](human-centered-transformation-ai-software-development/README.ar.md) — بداية بحث لحالة NextDeveloper؛ مسودة لم تُقدَّم.

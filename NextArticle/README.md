@@ -32,17 +32,19 @@ The existing [Participatory Governance → Institutional Transformation article]
 
 ## Article index
 
+- [Human-Centered Transformation in Software Development in the Age of AI](human-centered-transformation-ai-software-development/README.md) — Research starting point for the NextDeveloper case; draft, not submitted.
+
 - [Harran advising research pilot](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-PILOT.md) · [Analysis input example](../NextDiscussion/human-centered-transformation-architecture/human-centered-education/university/harran-advising-pilot/HARRAN-ADVISING-INPUT.md).
 
 - [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim research on NextVoice individual feedback and impact measurement, NextVote group surveys/decisions, three institutional impacts and human–AI-assisted NextResult evidence validation. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md) · [AR](participatory-governance-to-institutional-transformation/README.ar.md)
 
 - [Industry 5.0 — Human-centric, Sustainable and Resilient Industry](industry-5-0/README.md) — a distinct literature-and-article workspace with [13 annotated official and academic sources](industry-5-0/references.md) (including the European Commission's foundational reports); early research stage, no manuscript yet. [TR](industry-5-0/README.tr.md) · [TR references](industry-5-0/references.tr.md) · [DE](industry-5-0/README.de.md) · [AR](industry-5-0/README.ar.md)
 
-**Status:** Two article workspaces are registered: an early participatory-governance manuscript outline and a new Industry 5.0 reference-only research folder. No verified studies, submissions or publications are claimed.
+**Status:** Three article workspaces are registered: an early participatory-governance manuscript outline, an Industry 5.0 reference workspace, and a software-development research starting point. No verified studies, submissions or publications are claimed.
 
 [Return to NextAgora](../README.md)
 
-**Status:** Two separately documented workspaces; no publication, migration or automated workflow is implied.
+**Status:** Separate workspaces; no publication, migration or automated workflow is implied.
 
 Related Agora workspaces: [preliminary analysis](../NextRoadmap/README.md) and [project candidates](../NextProject/README.md).
 

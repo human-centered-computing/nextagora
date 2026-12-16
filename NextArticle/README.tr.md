@@ -24,3 +24,7 @@ Alt konu için bağlantıdaki README’den başlayın. Belgenin bu klasörde çe
 - [`participatory-governance-to-institutional-transformation/`](participatory-governance-to-institutional-transformation/README.tr.md)
 
 [Üst klasöre dön](../README.tr.md)
+
+## Makale dizini
+
+- [Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm](human-centered-transformation-ai-software-development/README.tr.md) — NextDeveloper vakasının araştırma başlangıcı; taslak, başvurulmadı.
