@@ -36,3 +36,5 @@ Kaynak: NextRoadmap / NextDeveloper çalışma alanı analizi https://github.com
 - [Gemini](assets/gemini.png)
 - [Claude](assets/claude.png)
 - [Codex](assets/codex.png)
+
+[Önceki tasarım tartışmasından devralınanlar](2026-12-16-previous-discussion-handoff.tr.md)
