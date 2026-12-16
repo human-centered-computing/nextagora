@@ -22,3 +22,4 @@ Her tur, yeni kamusal çıktı olup olmadığına bakılmaksızın kanıt türü
 | [R12](rounds/round-12/README.md) | Dört ayrı ara aday |
 | [R13](rounds/round-13/README.md) | Karar kuralı eşitliği |
 | [R14](rounds/round-14/README.md) | İki geri döndürülebilir görünüm |
+| [R15](rounds/round-15/README.md) | Aynı vaka için iki kişiselleştirilebilir görünüm |
