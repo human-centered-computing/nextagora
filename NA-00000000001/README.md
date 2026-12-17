@@ -1,6 +1,10 @@
 # NA-00000000001
 
-# Human-Centered Transformation in Software Development in the Age of AI
+# Human-Centered Transformation in Software Development in the AI Era: Designing the Future from Problem to Solution with ChatGPT, Gemini, Claude, and Codex
+
+**Türkçe başlık:** Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT, Gemini, Claude ve Codex ile Sorundan Çözüme Geleceğin Tasarımı
+
+Working title updated in [Round 18](protocols/r16-r20/r18/README.tr.md).
 
 One verified topic record. The article is a research draft, not submitted or published; the discussion archive records design work, not a live discussion.
 
