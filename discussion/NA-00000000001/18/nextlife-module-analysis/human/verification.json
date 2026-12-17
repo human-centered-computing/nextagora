@@ -1,13 +1,47 @@
 {
-  "revision": "local-nextdesign-fce05b9ca7c7bf",
-  "module": "NextHumanAI",
-  "syntheticScenario": "ÖR-0142 · r2 (Örnek veri)",
+  "revision": "r18-human-en",
+  "browser": "Chrome",
   "checks": {
-    "simpleClosed": true,
-    "detailedAutoOpened": true,
-    "sameSummary": true,
-    "sameScenario": true,
-    "simpleClosedAgain": true
+    "entryPoint": {
+      "link": "./r18-workspaces/index.html#NextHumanAI",
+      "lang": "en"
+    },
+    "simpleAndDetailed": {
+      "sameSummary": true,
+      "sameScenario": true,
+      "detailsToggle": true
+    },
+    "catalog": {
+      "uniqueViews": 66,
+      "analysisCoverage": true,
+      "turkishCopyScan": true
+    },
+    "entryFlows": 3,
+    "sampleData": {
+      "aggregateAnalysis": true,
+      "referencesAreFlowSpecific": true
+    },
+    "connectionPreview": {
+      "syntheticOnly": true,
+      "deniedShowsNoTransfer": true
+    },
+    "responsive": [
+      {
+        "width": 390,
+        "horizontalOverflowPixels": 0,
+        "keyboardOpenedDetails": true
+      },
+      {
+        "width": 768,
+        "horizontalOverflowPixels": 0,
+        "keyboardOpenedDetails": true
+      },
+      {
+        "width": 1240,
+        "horizontalOverflowPixels": 0,
+        "keyboardOpenedDetails": true
+      }
+    ]
   },
-  "scope": "Local preview interaction only; no service integration or participant outcome verified."
+  "scope": "English, synthetic preview only. Service integration, participant outcomes, and publication were not verified."
 }

@@ -6,19 +6,19 @@
   else Object.defineProperty(root, 'NextDesignIntegration', { value: model });
 })(typeof window === 'undefined' ? globalThis : window, () => {
   const explicit = [
-    ['NextVoice','NextDeveloper','İnsan ihtiyacını incelemeye al; otomatik proje açma.'],
-    ['NextSupport','NextDeveloper','Destek konusu, izinli inceleme için ayrıca seçilir.'],
-    ['NextProject','NextDeveloper','Proje bağlamı ve açık adım referansla taşınır.'],
-    ['NextWater','NextData','Yetkili, kişisel olmayan su ölçümünün kaynağı ve revizyonu korunur.'],
-    ['NextData','NextEvidence','Seçilen veri ve kaynağı kanıta bağlanır.'],
-    ['NextEvidence','NextApproval','İnsan, yalnız kanıtın bağlı olduğu tam revizyonu onaylar.'],
-    ['NextEvidence','NextVote','Bağlayıcı topluluk kararı için aynı revizyon oylamaya açılır.'],
-    ['NextVote','NextProject','Yetkili topluluğun bağlayıcı sonucu adım onayı olabilir; anket olamaz.'],
-    ['NextApproval','NextProject','Yalnız yetkili tek kişinin verdiği güncel onay aktarılır.'],
-    ['NextProject','NextResult','Teslim ve insandaki etki ayrı ölçülür.'],
-    ['NextAI','NextShield','Korunan veri için filtre yoksa gönderim durur.'],
-    ['NextRole','NextAI','Etkin ajanın kişi veya grup yetkisi çalıştırma anında yeniden kontrol edilir.'],
-    ['NextID','NextRole','İmzalı kurum ve kimlik bilgisi gevşetilmeden denetlenir.']
+    ['NextVoice','NextDeveloper','Review the human need without opening a project automatically.'],
+    ['NextSupport','NextDeveloper','Select the support issue separately for authorized review.'],
+    ['NextProject','NextDeveloper','Carry over the project context and current step by reference.'],
+    ['NextWater','NextData','Preserve the source and revision of authorized, non-personal water measurements.'],
+    ['NextData','NextEvidence','Link the selected data and its source to the evidence.'],
+    ['NextEvidence','NextApproval','A person approves only the exact revision linked to the evidence.'],
+    ['NextEvidence','NextVote','Open the same revision to a vote for a binding community decision.'],
+    ['NextVote','NextProject','A binding decision by the authorized group can approve a step; a survey cannot.'],
+    ['NextApproval','NextProject','Transfer only a current approval from the authorized individual.'],
+    ['NextProject','NextResult','Measure delivery and impact on people separately.'],
+    ['NextAI','NextShield','Block transmission when no filter is available for protected data.'],
+    ['NextRole','NextAI','Recheck the active agent’s individual or group permissions at runtime.'],
+    ['NextID','NextRole','Strictly verify the signed institution and identity claims.']
   ];
   const canonical = (value) => value.normalize('NFKC').toLowerCase().replace(/[^a-z0-9]/g, '');
   function connections(items) {
@@ -32,14 +32,14 @@
     for (const item of items) {
       const contacts = item.contacts.replace(/NextID\s*\/\s*Role/g,'NextID, NextRole');
       for (const c of contacts.matchAll(/\bNext[A-Z][A-Za-z0-9]*(?:-Framework)?\b/g)) {
-        add(item.name,resolve(c[0]),item.handoff,'katalog');
+        add(item.name,resolve(c[0]),item.handoff,'catalog');
       }
     }
-    for (const [from,to,rule] of explicit) add(resolve(from),resolve(to),rule,'karar');
+    for (const [from,to,rule] of explicit) add(resolve(from),resolve(to),rule,'decision');
     return [...edges.values()];
   }
   function preview(edge, input) {
-    if (!edge || !input || typeof input.caseId !== 'string' || !input.caseId.startsWith('ÖR-')) return {state:'invalid'};
+    if (!edge || !input || typeof input.caseId !== 'string' || !input.caseId.startsWith('EX-')) return {state:'invalid'};
     if (input.fromInstitution !== input.toInstitution || !input.permitted) return {state:'denied'};
     if (input.currentRevision !== input.requestedRevision) return {state:'stale'};
     if (input.personal && !input.specialPermission) return {state:'private'};

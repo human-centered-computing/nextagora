@@ -1,7 +1,7 @@
 {
-  "revision": "local-nextdesign-ef8ce2465d4337",
+  "revision": "r18-human-en",
   "browser": "Chrome",
-  "case": "Longest catalogue module name",
+  "case": "Longest catalog module name",
   "viewports": [
     {
       "width": 390,
@@ -19,5 +19,5 @@
       "keyboardOpenedDetails": true
     }
   ],
-  "scope": "Synthetic preview only; service integration and participant outcomes not verified."
+  "scope": "English, synthetic preview only. Service integration, participant outcomes, and publication were not verified."
 }

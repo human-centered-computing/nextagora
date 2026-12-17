@@ -1,4 +1,4 @@
-mobile · CSS viewport 390×844
+mobile · Chrome CSS viewport 390×844 · lang=en
 PASS A parity
 PASS B parity
 PASS C parity
