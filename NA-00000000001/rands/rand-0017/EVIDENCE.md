@@ -1,5 +1,8 @@
 # Evidence and decision trace
 
+- **Evidence type and record:** Four attributed model module proposals and one editorial SVG illustrating the same synthetic enrollment report.
+- **Weakness / limitation:** No deployed integration, human outcome, comparative task result, or publication decision is demonstrated.
+
 The independent module responses were produced from one frozen Round 17 brief (SHA-256 `f519587f10b7c80692a75a2ff75d6356f13c60d6082fcf2e4cc97e1ac68c744c`). It contains the human design requirements, a catalog and the [Round 16 design record](../rand-0016/EVIDENCE.md). The SHA identifies the reviewed input, not a public download. Model responses inform hypotheses, not independent human evidence. This is a curated round record, not a transcript of private sessions.
 
 | Contribution | Design choice traced to this response | Open question |
