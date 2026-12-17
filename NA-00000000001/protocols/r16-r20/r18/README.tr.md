@@ -26,3 +26,7 @@ Taslaklar yalnız açık sayfanın belleğindedir. Yeniden yükleme, kalıcı te
 ## Ek tasarım kanıtı: NextDesign birleşik çalışma alanları
 
 [Yerel önizleme ve tarayıcı kanıtı](evidence/nextdesign-workspaces/EVIDENCE.tr.md): 60 katalog girdisi, kırmızı örnek veri uyarıları, aynı vakada Sade/Ayrıntılı geçişi ve modül sınırları. Bulgular sentetik ve görsel/etkileşim tasarımına ilişkindir; etkinleştirme veya kullanıcı araştırması değildir.
+
+## İnsan görüşü ve modül analizi
+
+[17 turun karar izi, insan görüşü ve NextLife modül analizi](evidence/NEXTLIFE-MODULE-ANALYSIS.tr.md). Murat Delen üç bağımsız girişin aynı localhost denemesinde yer almasını seçti. Bu kayıt kullanıcı araştırması veya etkinleştirme onayı değildir.
