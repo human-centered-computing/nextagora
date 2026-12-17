@@ -22,3 +22,17 @@ grep 'id="test"' result.html
 ## Sınırlar
 
 Taslaklar yalnız açık sayfanın belleğindedir. Yeniden yükleme, kalıcı tercihler, gerçek kurum kimliği/rol değişimi, yetki iptali, kaynak sürümünün sunucuda eskimesi ve gerçek kayıt/onay uygulanmadı ve sınanmadı. Gerçek veri, kullanıcı, görevli, API veya onay yok. Yardım ve itiraz metinleri kurgusal yerel açıklamalar; destek hizmeti değildir. Aynı iş kurallarının başka sunumlarda değişmediğini göstermek, anlayış veya fayda kanıtı değildir. R19 kullanıcı çalışması, R20 seçim ve makale sonuçları hâlâ açık.
+
+## Ek tasarım kanıtı: NextDesign birleşik çalışma alanları
+
+[Yerel önizleme ve tarayıcı kanıtı](evidence/nextdesign-workspaces/EVIDENCE.tr.md): 60 katalog girdisi, kırmızı örnek veri uyarıları, aynı vakada Sade/Ayrıntılı geçişi ve modül sınırları. Bulgular sentetik ve görsel/etkileşim tasarımına ilişkindir; etkinleştirme veya kullanıcı araştırması değildir.
+
+## İnsan görüşü ve modül analizi
+
+[17 turun karar izi, insan görüşü ve NextLife modül analizi](evidence/NEXTLIFE-MODULE-ANALYSIS.tr.md). Murat Delen üç bağımsız girişin aynı localhost denemesinde yer almasını seçti. Bu kayıt kullanıcı araştırması veya etkinleştirme onayı değildir.
+
+[Üç giriş ve NextData: insan kararı ve 18 yerel tarayıcı kontrolü](evidence/THREE-ENTRY-NEXTDATA-TRIAL.tr.md). Yalnızca kurgusal verilerle denenmiştir.
+
+## İnsan önerisi · bağımsız yeniden tasarım
+
+[İnsan önerisi](evidence/HUMAN-PROPOSAL.tr.md) · [Tüm modüllerin analizleri](evidence/NEXTLIFE-ALL-MODULES-ANALYSIS.tr.md) · [Ortak yeniden tasarım görevi](evidence/REDESIGN-BRIEF.md) · [Çalışan başlangıç tasarımı](evidence/nextlife-module-analysis-chatgpt.zip).

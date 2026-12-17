@@ -1,0 +1,43 @@
+{
+  "formatVersion": 1,
+  "sourcePullRequest": 68,
+  "scope": "Local static UI using synthetic cases. No identities, backend calls, activation, user study or deployment.",
+  "outcomes": [
+    {
+      "id": "all-60-menu-and-non-menu-design-surfaces",
+      "result": "passed"
+    },
+    {
+      "id": "per-module-synthetic-red-labels-offline",
+      "result": "passed"
+    },
+    {
+      "id": "simple-detailed-preserve-case-revision-rights",
+      "result": "passed"
+    },
+    {
+      "id": "case-switch-updates-revision-and-preserves-module",
+      "result": "passed"
+    },
+    {
+      "id": "reload-preserves-view-and-selected-case",
+      "result": "passed"
+    },
+    {
+      "id": "preview-is-not-an-approval-and-cannot-submit",
+      "result": "passed"
+    },
+    {
+      "id": "direct-help-and-appeal-without-project",
+      "result": "passed"
+    },
+    {
+      "id": "catalog-search-finds-exact-module",
+      "result": "passed"
+    },
+    {
+      "id": "narrow-layout-without-horizontal-overflow",
+      "result": "passed"
+    }
+  ]
+}
