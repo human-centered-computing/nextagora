@@ -1,5 +1,7 @@
 # NextLife Module Analysis · tüm modüllerin analiz raporu
 
+**İnsan önerisi ve analiz:** Murat Delen. **Teknik derleme ve doğrulama:** ChatGPT (HumanAI).
+
 **Tarih:** 17 Aralık 2026. **Kapsam:** 66 tasarım görünümü, 266 yönlü tasarım bağlantısı. Bu sayı çalışan servis sayısı değildir. NextVoiceCenter / NextVoiceResponse gibi alt yüzeyler ayrı Docker servisi sayılmaz. NextCall kaynak seçicisinde kişisel olmayan kurgusal veri örneği olarak bulunur; 66 görünüm içinde ayrı modül ekranı veya çalışan hizmet kanıtı yoktur.
 
 ## Ortak kararlar
