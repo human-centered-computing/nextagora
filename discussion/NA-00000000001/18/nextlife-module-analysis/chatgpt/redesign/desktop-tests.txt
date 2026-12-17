@@ -1,0 +1,13 @@
+desktop · CSS viewport 1440×1000
+PASS A parity
+PASS B parity
+PASS C parity
+PASS source and revision
+PASS support isolation
+PASS requires benefit
+PASS proposal only
+PASS route restore
+PASS case isolation
+PASS case restore
+PASS no horizontal overflow
+PASS no loaded dependencies

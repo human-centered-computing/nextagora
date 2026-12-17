@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>NextLife · Vaka masası</title>
+<style>
+:root{--ink:#152b34;--muted:#485d64;--paper:#f6f2e8;--line:#d3d3c5;--dark:#153e3c;--lime:#e3ee98}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}button,select{font:inherit;color:inherit}button,select{border:1px solid #73908a;border-radius:8px;background:#fff;padding:.62rem .85rem;cursor:pointer}button[aria-pressed=true],.primary{background:var(--dark);color:white}button:disabled{opacity:.64;cursor:not-allowed}a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid #ac3b00;outline-offset:4px}.mast,.wrap{width:min(1152px,calc(100% - 32px));margin:auto}.top{border-bottom:1px solid var(--line)}.mast,.hero-line,.switcher,.controls{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}.mast{padding:13px 0}.brand{font-weight:850;font-size:1.1rem}.brand b{color:#286654}.badge{color:#8c2723;background:#fbe1db;padding:.18rem .58rem;border-radius:4px;font-size:.76rem;font-weight:800;letter-spacing:.06em}.edition,.eyebrow{font-size:.74rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase}.hero{background:var(--dark);color:#fff;padding: clamp(1rem,3vw,2.15rem) 0}.hero .eyebrow,.hero a{color:var(--lime)}h1{font:normal clamp(2.4rem,5vw,4.4rem)/1.04 Georgia,serif;margin:.35rem 0 .55rem;letter-spacing:-.045em}h2{font:normal 1.85rem/1.12 Georgia,serif;margin:0 0 .68rem}h3{font-size:1rem;margin:.2rem 0}.hero p,p{margin:.3rem 0 .8rem}.hero-line{align-items:end}.hero select{color:#173e3d}main.wrap{padding:1.35rem 0 2.5rem}.factgrid,.routes,.bodygrid{display:grid;gap:12px}.factgrid,.routes{grid-template-columns:repeat(3,minmax(0,1fr))}.fact{background:#fff;border:1px solid var(--line);border-radius:9px;padding:.65rem .9rem}.fact strong{display:block}.fact:last-child{background:#f5e4b4;border-color:#bd9e4e}.muted,.module{color:var(--muted)}.bodygrid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);margin-top:1.15rem;align-items:start}.panel{background:#fffefa;border:1px solid var(--line);border-radius:12px;padding:clamp(.85rem,2.5vw,1.45rem);min-width:0}.side{background:#e9eee4}.route{text-align:left;min-height:78px;overflow-wrap:anywhere}.route span{display:block;font-size:.74rem}.route[aria-pressed=true] span{color:var(--lime)}.flow{margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line)}.flow strong{display:block}.rights{display:flex;gap:.7rem 1rem;flex-wrap:wrap;align-items:center;margin:.85rem 0}.rights a{font-weight:700}summary{cursor:pointer;font-weight:750;padding:.42rem 0}details{border-top:1px solid var(--line);margin-top:.65rem}details p,output{overflow-wrap:anywhere}output{display:block;margin-top:.65rem;white-space:pre-line}.choices{display:grid;gap:.4rem;margin:.7rem 0}.choices label{display:flex;gap:.5rem;align-items:start}.choices input{margin-top:.4rem}.detail{border-left:3px solid #688777;padding-left:.75rem}.switcher{justify-content:flex-start}.switcher button{padding:.42rem .65rem}footer{border-top:1px solid var(--line);padding:.9rem 0;font-size:.8rem}[hidden]{display:none!important}@media(max-width:760px){.bodygrid,.routes{grid-template-columns:1fr}.route{min-height:0}.hero select{max-width:100%}}@media(max-width:460px){.factgrid{grid-template-columns:1fr}.fact{display:flex;flex-wrap:wrap;column-gap:.5rem;align-items:baseline}.mast{justify-content:flex-start}}
+</style></head><body>
+<header class="top"><div class="mast"><div class="brand">Next<b>Life</b> / Çalışma Alanım</div><span class="badge">SENTETİK VERİ · YALNIZCA ÖNİZLEME</span><span class="edition">R18 / ChatGPT</span></div></header>
+<section class="hero"><div class="wrap"><div class="hero-line"><div><span class="eyebrow">Vaka masası · Öğrenci kayıt erişimi</span><h1>Kuyruk, erişim değildir.</h1><p>Gözlemi, açık soruyu ve insan kararını ayrı görün.</p></div><label>Örnek durum <select id="case"><option value="A">A · Kuyruk kısaldı</option><option value="B">B · Kontenjan yok</option><option value="C">C · Erişim işareti var</option></select></label></div></div></section>
+<main class="wrap">
+<section aria-label="Vaka özeti"><div class="controls"><span id="ref" class="eyebrow"></span><div class="switcher" role="group" aria-label="Görünüm"><button data-mode="simple" aria-pressed="true">Sade</button><button data-mode="detailed" aria-pressed="false">Ayrıntılı</button></div></div>
+<div class="rights"><a href="#evidence">Kanıt ve kaynak</a><a href="#appeal">İnsan desteği ve itiraz</a><span class="muted">Yetkili insan kararı bekleniyor</span></div>
+<div class="factgrid"><div class="fact">Kuyruk<strong id="queue"></strong></div><div class="fact">Kontenjan<strong id="capacity"></strong></div><div class="fact">Erişim<strong id="access"></strong></div></div></section>
+<div class="bodygrid"><section class="panel" aria-labelledby="routes-title">
+<p class="eyebrow muted">01 / Başlangıcı seç</p><h2 id="routes-title">Ne yapmak istiyorsunuz?</h2><div class="routes" role="group" aria-label="Bağımsız giriş yolları">
+<button class="route" data-route="voice" aria-pressed="true">İhtiyacı bildir<span>NextVoice</span></button><button class="route" data-route="support" aria-pressed="false">Yardım al<span>NextSupport</span></button><button class="route" data-route="project" aria-pressed="false">Proje öner<span>NextProject</span></button></div>
+<div class="flow"><strong id="route-title"></strong><p id="route-desc"></p><p id="route-detail" class="detail" hidden></p>
+<div id="sample"></div><div id="impact" hidden><label class="choices"><span><input id="benefit" type="checkbox"> Örnek fayda hedefi ekle: Kuyruğu değil, başarıyla kayıt yapabilenlerin oranını ölç.</span></label></div>
+<details id="data"><summary>NextData · Kurgusal kaynak ekle</summary><p>İzinli, kişisel olmayan örnekten başka veri alınamaz. Değer, seçip ekleyene kadar taslağa girmez.</p><label>Örnek veri <select id="dataset"><option value="">Seçin</option><option value="water">NextWater · Depo ölçümü</option><option value="energy">NextEnergy · Enerji üretimi</option><option disabled>Yetkisiz kaynak · erişim yok</option></select></label><output id="data-info"></output></details>
+<div class="rights"><button id="preview" class="primary">Taslağı önizle</button><button disabled>Gönder / onayla</button></div><output id="result" role="status"></output></div></section>
+<aside class="panel side" aria-labelledby="notes"><p class="eyebrow muted">02 / Karar dayanağı</p><h2 id="notes">Kanıt ve haklar</h2>
+<section id="evidence" tabindex="-1"><h3>Kaynak ve sınır</h3><p id="source"></p></section>
+<section id="appeal" tabindex="-1"><h3>İnsan desteği ve itiraz</h3><p>Projeye dönüştürmeden NextSupport üzerinden yardım yolu ayrı tutulur. Karara itiraz veya düzeltme, yetkili bağımsız insan incelemesine gider. Buradan gerçek talep gönderilmez.</p></section>
+<details id="alternatives"><summary>Üç çözüm seçeneği</summary><ol><li>Yazılımsız: kayıt saatini ve yardım kanalını netleştir.</li><li>Kanıtı tamamla: erişim ve tahsis durumunu ayrı değerlendir.</li><li>Yazılımı karşılaştır: ancak ihtiyaç ve başarı ölçütü doğrulanırsa.</li></ol></details>
+<div id="detail" class="detail" hidden><h3>Yetki ve devir</h3><p>NextRole kurum ve yetkiyi, NextEvidence sürümü doğrular. Tek yetkili insan: NextApproval. Bağlayıcı yetkili kurul: NextVote; anket onay değildir. NextHumanAI önerir, karar vermez. NextResult teslimi ve insan etkisini ayrı tutar.</p></div></aside></div>
+<pre id="test" hidden></pre></main>
+<footer><div class="wrap">ChatGPT · 17.12.2026 · Bağımsız tasarım prototipi. Taslaklar açık sekmenin belleğindedir.</div></footer>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const cases={A:['İyileşti','Bilinmiyor','Doğrulanmadı'],B:['Bilinmiyor','Yok','Dışlanma doğrulanmadı'],C:['Bilinmiyor','Yok','Dışlanma veya yanlış tahsis işareti var']};
+const routes={
+voice:['NextVoice','Öğrencinin ifadesi olduğu gibi korunur. Hata nedeni, destek bileti veya proje kararı değildir.','NextVoice sahipliği sürer; yetkili inceleme NextDeveloper’a ayrı referansla geçebilir.','Kuyruk kısaldı ama kayıt olamadım; nedenini bilmiyorum.','ÖR-VOICE-01'],
+support:['NextSupport','Uygulama yardımı için ayrı taslak. Kurumsal bildirim veya proje açmaz.','Destek, uygulama sorununun sahibi; kurumsal karar, izin veya proje yetkisi vermez.','Kayıt ekranında işlemi tamamlayamıyorum. Kayıt adımlarını incelemek için uygulama yardımı istiyorum.','ÖR-SUPPORT-01'],
+project:['NextProject','İnceleme için proje önerisi. Fayda hedefi olmadan önizleme oluşturulmaz.','Kapsamı NextProject taşır; uygulama, görev atama ve kod deposu açılışı değildir.','İki kayıt döneminde mevcut süreç, yazılımsız deneme ve gerekirse uygulama değişikliğini karşılaştır.','ÖR-PROJECT-01']
+};
+const data={water:['ND-WATER-01/r2','Depo seviyesi ortalaması: %62 (58, 62, 66)'],energy:['ND-ENERGY-02/r1','Günlük üretim ortalaması: 24 kWh (21, 24, 27)']};
+let route='voice',mode='simple';const drafts=Object.create(null),caseId=()=>by('case').value;
+const draft=()=>drafts[caseId()+':'+route]??=( {data:'',benefit:false,result:''} );
+function render(){
+ const id=caseId(),c=cases[id],r=routes[route],d=draft();
+ by('ref').textContent='ÖR-0142 / r2 · Senaryo '+id; 
+ ['queue','capacity','access'].forEach((k,i)=>by(k).textContent=c[i]);
+ by('source').textContent='R18-TOY-'+id+'/r01 · '+c[2]+'. Kurgusal gözlem; neden, erişim başarısı ve gerçek insan faydası kanıtı değildir.';
+ by('route-title').textContent=r[0];by('route-desc').textContent=r[1];by('route-detail').textContent=r[2];by('sample').textContent='“'+r[3]+'”';
+ by('impact').hidden=route!=='project';by('benefit').checked=d.benefit;by('dataset').value=d.data;by('data-info').textContent=d.data?data[d.data].join(' · ')+' · Erişim kanıtı değil.':'';
+ by('result').textContent=d.result;by('detail').hidden=by('route-detail').hidden=mode!=='detailed';
+ document.querySelectorAll('[data-route]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.route===route));document.querySelectorAll('[data-mode]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.mode===mode));
+}
+function edit(){draft().result='';render()}
+document.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>{route=b.dataset.route;render()});
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;render()});
+by('case').onchange=render;
+by('dataset').onchange=()=>{draft().data=by('dataset').value;edit()};
+by('benefit').onchange=()=>{draft().benefit=by('benefit').checked;edit()};
+by('preview').onclick=()=>{
+ const d=draft(),r=routes[route];d.result=route==='project'&&!d.benefit?'Önce örnek fayda hedefini ekleyin.':r[4]+' · ÖR-0142/r2 · Senaryo '+caseId()+'\n'+r[3]+(route==='project'?'\nHedef: Başarıyla kayıt yapabilenlerin oranı.':'')+(d.data?'\nNextData: '+data[d.data].join(' · '):'')+'\nİnsan incelemesi bekleniyor. Gönderim veya onay yapılmadı.';render();
+};
+render();
+if(new URLSearchParams(location.search).has('selftest')){
+ const results=[],assert=(condition,label)=>results.push((condition?'PASS ':'FAIL ')+label),button=s=>document.querySelector(s);
+ const invariant=()=>['ref','queue','capacity','access','source','appeal'].map(k=>by(k).textContent).join('|');
+ for(const id of Object.keys(cases)){by('case').value=id;render();button('[data-mode=simple]').click();let before=invariant();button('[data-mode=detailed]').click();assert(before===invariant()&&!by('detail').hidden,id+' parity');}
+ by('case').value='A';render();button('[data-mode=simple]').click();
+ button('[data-route=voice]').click();by('dataset').value='water';by('dataset').onchange();by('preview').click();assert(by('result').textContent.includes('ND-WATER-01/r2'),'source and revision');const voice=by('result').textContent;
+ button('[data-route=support]').click();by('preview').click();assert(by('result').textContent.includes('ÖR-SUPPORT-01')&&!by('result').textContent.includes('ND-WATER'),'support isolation');
+ button('[data-route=project]').click();by('preview').click();assert(by('result').textContent.startsWith('Önce'),'requires benefit');by('benefit').click();by('preview').click();assert(by('result').textContent.includes('ÖR-PROJECT-01')&&button('button:disabled').disabled,'proposal only');
+ button('[data-route=voice]').click();assert(by('result').textContent===voice,'route restore');by('case').value='B';render();assert(!by('result').textContent,'case isolation');by('case').value='A';render();assert(by('result').textContent===voice,'case restore');
+ assert(document.documentElement.scrollWidth<=innerWidth,'no horizontal overflow');
+ assert(performance.getEntriesByType('resource').length===0,'no loaded dependencies');
+ by('test').hidden=false;by('test').textContent=results.join('\n');
+}
+</script></body></html>
