@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1160" viewBox="0 0 1800 1160" role="img" aria-labelledby="title desc"><title id="title">NextDeveloper — İhtiyaçtan çözüme, insanın seçtiği yol</title><desc id="desc">Statik Türkçe çalışma alanı önerisi. Tek kurgusal vaka, kişinin ifadesi, düzeltilebilir AI özeti, yazılımsız destek, açık kanıt soruları, itiraz ve yetkili insan kararı. İş veya sonuç tamamlanmış değildir.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#193c3e}.muted{fill:#546b6c}</style>
+<rect x="0" y="0" width="1800" height="1160" rx="0" fill="#eef2ee" stroke="none"/>
+<rect x="0" y="0" width="1800" height="84" rx="0" fill="#163c3d" stroke="none"/>
+<text x="38" y="51" font-size="29" font-weight="700" fill="#ffffff" style="fill:#ffffff">NextDeveloper</text>
+<text x="355" y="49" font-size="19" font-weight="700" fill="#ffffff" style="fill:#ffffff">Çalışma alanım</text>
+<text x="560" y="49" font-size="19" font-weight="400" fill="#cadbd6" style="fill:#cadbd6">İhtiyaçlarım</text>
+<text x="720" y="49" font-size="19" font-weight="400" fill="#cadbd6" style="fill:#cadbd6">Projeler</text>
+<text x="1490" y="49" font-size="18" font-weight="400" fill="#ffffff" style="fill:#ffffff">Türkçe  ·  Erişilebilirlik</text>
+<text x="42" y="125" font-size="16" font-weight="700" fill="#193c3e" style="fill:#193c3e">İHTİYAÇ / KAYIT-01 · r01</text>
+<text x="42" y="166" font-size="32" font-weight="700" fill="#193c3e" style="fill:#193c3e">Kayıt olamadım. Birlikte açıklığa kavuşturalım.</text>
+<rect x="1285" y="106" width="470" height="64" rx="14" fill="#e0e9e3" stroke="none"/>
+<rect x="1293" y="114" width="113" height="48" rx="14" fill="#ffffff" stroke="none"/>
+<text x="1312" y="145" font-size="18" font-weight="700" fill="#193c3e" style="fill:#193c3e">Sade</text>
+<text x="1430" y="145" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Ayrıntılı</text>
+<text x="1580" y="145" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Araçlar  +</text>
+<text x="43" y="207" font-size="19" font-weight="600" fill="#193c3e" style="fill:#193c3e">Açık ihtiyaç · Henüz proje değil</text>
+<text x="1170" y="207" font-size="18" font-weight="600" fill="#193c3e" style="fill:#193c3e">Kurgusal örnek · Taslak · Onay verilmedi</text>
+<rect x="32" y="230" width="1736" height="755" rx="20" fill="#ffffff" stroke="#d8e2dc"/>
+<text x="62" y="272" font-size="18" font-weight="700" fill="#193c3e" style="fill:#193c3e">1  Senin sözün</text>
+<text x="62" y="313" font-size="27" font-weight="700" fill="#193c3e" style="fill:#193c3e">Hangi sorunu çözmek istiyorsun?</text>
+<rect x="62" y="335" width="1055" height="159" rx="12" fill="#fafbf8" stroke="#9eb5aa"/>
+<text x="86" y="379" font-size="29" font-weight="400" fill="#193c3e" style="fill:#193c3e">Kuyruk kısaldı ama kayıt olamadım.</text>
+<text x="86" y="420" font-size="25" font-weight="400" fill="#193c3e" style="fill:#193c3e">Nedenini bilmiyorum.</text>
+<text x="86" y="471" font-size="17" font-weight="400" fill="#546b6c" style="fill:#546b6c">Kendi cümleni değiştirebilir, paylaşmadan vazgeçebilirsin.</text>
+<rect x="62" y="510" width="210" height="44" rx="14" fill="#205e55" stroke="#205e55"/>
+<text x="78" y="538" font-size="17" font-weight="600" fill="#ffffff" style="fill:#ffffff">İhtiyaç taslağını tut</text>
+<rect x="286" y="510" width="146" height="44" rx="14" fill="#ffffff" stroke="#205e55"/>
+<text x="302" y="538" font-size="17" font-weight="600" fill="#205e55" style="fill:#205e55">Vazgeç</text>
+<text x="453" y="538" font-size="17" font-weight="400" fill="#546b6c" style="fill:#546b6c">Henüz gönderilmedi.</text>
+<rect x="1150" y="256" width="586" height="302" rx="14" fill="#f0f5f0" stroke="none"/>
+<text x="1174" y="290" font-size="16" font-weight="700" fill="#193c3e" style="fill:#193c3e">AI YARDIMCISI · ÖNERİ</text>
+<text x="1174" y="328" font-size="23" font-weight="700" fill="#193c3e" style="fill:#193c3e">2  Seni böyle anladım</text>
+<text x="1174" y="368" font-size="20" font-weight="400" fill="#193c3e" style="fill:#193c3e">Kayıt işlemini tamamlamak ve neden</text>
+<text x="1174" y="398" font-size="20" font-weight="400" fill="#193c3e" style="fill:#193c3e">tamamlanmadığını öğrenmek istiyorsun.</text>
+<text x="1174" y="435" font-size="17" font-weight="400" fill="#546b6c" style="fill:#546b6c">Bu özet senin sözünün yerine geçmez.</text>
+<rect x="1174" y="465" width="145" height="44" rx="14" fill="#ffffff" stroke="#205e55"/>
+<text x="1190" y="493" font-size="17" font-weight="600" fill="#205e55" style="fill:#205e55">Özeti düzelt</text>
+<rect x="1332" y="465" width="154" height="44" rx="14" fill="#ffffff" stroke="#205e55"/>
+<text x="1348" y="493" font-size="17" font-weight="600" fill="#205e55" style="fill:#205e55">Özeti kullanma</text>
+<text x="1174" y="538" font-size="17" font-weight="600" fill="#193c3e" style="fill:#193c3e">AI seçenek sunar; karar vermez, onaylamaz.</text>
+<path d="M62 580H1736" stroke="#d9e2df"/>
+<text x="62" y="615" font-size="24" font-weight="700" fill="#193c3e" style="fill:#193c3e">3  Nasıl ilerlemek istersin?</text>
+<text x="1180" y="615" font-size="17" font-weight="400" fill="#546b6c" style="fill:#546b6c">Seçenekler · Henüz seçim yapılmadı</text>
+<rect x="62" y="637" width="530" height="142" rx="14" fill="#fafbf8" stroke="#d8e2dc"/>
+<text x="82" y="674" font-size="21" font-weight="700" fill="#193c3e" style="fill:#193c3e">Kod yazmadan yardım al</text>
+<text x="82" y="710" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Kayıt sorumlusu ile mevcut durumu incele.</text>
+<text x="82" y="738" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Telefon veya yüz yüze destek de seçenek.</text>
+<rect x="610" y="637" width="530" height="142" rx="14" fill="#fafbf8" stroke="#d8e2dc"/>
+<text x="630" y="674" font-size="21" font-weight="700" fill="#193c3e" style="fill:#193c3e">Eksik bilgiyi açıklığa kavuştur</text>
+<text x="630" y="710" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Hangi adımda kaldın? Ne biliniyor?</text>
+<text x="630" y="738" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Yalnız gerekli ve izinli bilgi incelensin.</text>
+<rect x="1158" y="637" width="578" height="142" rx="14" fill="#fafbf8" stroke="#d8e2dc"/>
+<text x="1178" y="674" font-size="21" font-weight="700" fill="#193c3e" style="fill:#193c3e">Gerekirse dönüşüm projesi</text>
+<text x="1178" y="710" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Tekrarlayan engel doğrulanırsa değerlendir.</text>
+<text x="1178" y="738" font-size="18" font-weight="400" fill="#193c3e" style="fill:#193c3e">Süreç değişikliği, mevcut modül veya yeni modül.</text>
+<text x="62" y="818" font-size="15" font-weight="700" fill="#193c3e" style="fill:#193c3e">BİLDİRİLEN</text>
+<text x="62" y="850" font-size="20" font-weight="600" fill="#193c3e" style="fill:#193c3e">Kuyruk kısaldı · Kayıt tamamlanmadı</text>
+<text x="62" y="880" font-size="17" font-weight="400" fill="#546b6c" style="fill:#546b6c">Kaynak: bu kurgusal ifade / r01 · Bağımsız doğrulama yok</text>
+<text x="760" y="818" font-size="15" font-weight="700" fill="#193c3e" style="fill:#193c3e">HENÜZ BİLİNMİYOR</text>
+<text x="760" y="850" font-size="20" font-weight="600" fill="#193c3e" style="fill:#193c3e">Neden · Erişim engeli · Kontenjan · Dağıtım</text>
+<text x="760" y="880" font-size="17" font-weight="400" fill="#546b6c" style="fill:#546b6c">Kısa kuyruk, herkesin kayıt olabildiğini kanıtlamaz.</text>
+<path d="M62 904H1736" stroke="#d9e2df"/>
+<text x="62" y="940" font-size="17" font-weight="600" fill="#193c3e" style="fill:#193c3e">Sonraki iz:</text>
+<text x="170" y="940" font-size="19" font-weight="400" fill="#193c3e" style="fill:#193c3e">İhtiyaç  →  Seçenekler  →  Gerekirse yetkili proje  →  Yapılan iş  →  Gözlenen fayda</text>
+<text x="62" y="969" font-size="16" font-weight="400" fill="#546b6c" style="fill:#546b6c">Şu an: ihtiyaç açık. Yapılan iş ve fayda henüz yok; plan, sonuç değildir.</text>
+<rect x="32" y="1006" width="1736" height="128" rx="16" fill="#dfe9e1" stroke="none"/>
+<text x="58" y="1040" font-size="15" font-weight="700" fill="#193c3e" style="fill:#193c3e">HER GÖRÜNÜMDE AYNI</text>
+<text x="58" y="1074" font-size="19" font-weight="600" fill="#193c3e" style="fill:#193c3e">Kanıt r01 · Yalnız gerekli bilgi · Karar: yetkili kayıt makamı · Onay: yok</text>
+<text x="58" y="1105" font-size="17" font-weight="400" fill="#435e58" style="fill:#435e58">Görünüm tercihi hakları ve yetkiyi değiştirmez. Bu statik öneride hiçbir kontrol işlem yapmaz.</text>
+<rect x="1273" y="1033" width="216" height="44" rx="14" fill="#ffffff" stroke="#205e55"/>
+<text x="1289" y="1061" font-size="17" font-weight="600" fill="#205e55" style="fill:#205e55">İnsana ulaş / itiraz</text>
+<rect x="1503" y="1033" width="236" height="44" rx="14" fill="#ffffff" stroke="#205e55"/>
+<text x="1519" y="1061" font-size="17" font-weight="600" fill="#205e55" style="fill:#205e55">Kanıt ve yetkiyi incele</text>
+</svg>

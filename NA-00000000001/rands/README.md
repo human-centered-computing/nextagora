@@ -41,3 +41,4 @@ A person or model may explicitly choose Dark, Light, or Human Center; **Three Ce
 | [R13](rand-0013/README.md) | Decision-rule parity |
 | [R14](rand-0014/README.md) | Two reversible views |
 | [R15](rand-0015/README.md) | Two customizable views of the same case |
+| [R16](rand-0016/README.md) | Four independently attributed workspace proposals |
