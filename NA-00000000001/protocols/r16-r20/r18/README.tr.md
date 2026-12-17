@@ -32,3 +32,7 @@ Taslaklar yalnız açık sayfanın belleğindedir. Yeniden yükleme, kalıcı te
 [17 turun karar izi, insan görüşü ve NextLife modül analizi](evidence/NEXTLIFE-MODULE-ANALYSIS.tr.md). Murat Delen üç bağımsız girişin aynı localhost denemesinde yer almasını seçti. Bu kayıt kullanıcı araştırması veya etkinleştirme onayı değildir.
 
 [Üç giriş ve NextData: insan kararı ve 18 yerel tarayıcı kontrolü](evidence/THREE-ENTRY-NEXTDATA-TRIAL.tr.md). Yalnızca kurgusal verilerle denenmiştir.
+
+## İnsan önerisi · bağımsız yeniden tasarım
+
+[İnsan önerisi](evidence/HUMAN-PROPOSAL.tr.md) · [Tüm modüllerin analizleri](evidence/NEXTLIFE-ALL-MODULES-ANALYSIS.tr.md) · [Ortak yeniden tasarım görevi](evidence/REDESIGN-BRIEF.md) · [Çalışan başlangıç tasarımı](evidence/nextlife-module-analysis-chatgpt.zip).
