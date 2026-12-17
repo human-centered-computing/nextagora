@@ -13,6 +13,8 @@ Redesign the working NextLife workspace independently. Do not merely restyle the
 
 ## Deliverables and comparison
 
+- Use English only for the visible interface and sample copy in this round. Keep an extensible English (`en`) string catalogue for future locales; do not claim other translations are available yet.
+
 - Deliver one working, self-contained `index.html` (HTML, CSS, and JavaScript, like the baseline), desktop/mobile screenshots, a short decision log and reproducible tests. Do not submit only mockups. The baseline proposal and analysis are attributed to Murat Delen; keep your independent contribution separate. Label it with the actual model and date. Use separate folders `chatgpt`, `gemini`, `claude`, and `codex`; mark missing submissions honestly.
 - Keep the same synthetic student case, module boundaries and consent/authorization constraints. Distinguish NextVoice, NextSupport and NextProject; keep personal data out and real actions disabled. Keep the same evidence, appeal and human decision rights in Simple and Detailed views.
 - Compare with the working baseline and a non-software checklist. Document what your design improves, what it makes harder and how it could be disproved. Do not equate synthetic checks with user impact. The human comparison and decision precede article writing.
