@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" width="1600" height="980" role="img" aria-labelledby="title desc">
+  <title id="title">NextDeveloper · İnsan Merkezli Dönüşüm Çalışma Alanı (R16 Bağımsız Gemini Tasarımı)</title>
+  <desc id="desc">Kuyruk kısaldı ama kayıt olamadım sentetik vakası üzerinde geniş ve sade Türkçe çalışma ekranı: doğal dil girişi, eksik kanıt ayrımı, yazılımsız seçenek, yalnızca yardımcı yapay zekâ özeti, sabit itiraz yolu ve taslak/onay sınırı.</desc>
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .h1 { font-size: 21px; font-weight: 700; fill: #14242B; }
+      .h2 { font-size: 16px; font-weight: 700; fill: #14242B; }
+      .h3 { font-size: 14px; font-weight: 700; fill: #14242B; }
+      .body { font-size: 13.5px; font-weight: 400; fill: #263840; }
+      .muted { font-size: 12px; font-weight: 400; fill: #586B75; }
+      .small { font-size: 11.5px; font-weight: 500; fill: #52656F; }
+      .label { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; fill: #4E636D; }
+      .teal { fill: #135A52; }
+      .amber { fill: #8F5310; }
+      .indigo { fill: #1F4775; }
+      .quote { font-size: 15px; font-weight: 500; fill: #14242B; }
+    </style>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#14242B" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1600" height="980" fill="#F4F6F4"/>
+
+  <!-- Top Navigation & View/Governance Bar -->
+  <rect x="0" y="0" width="1600" height="68" fill="#FFFFFF"/>
+  <line x1="0" y1="68" x2="1600" y2="68" stroke="#DCE3E0" stroke-width="1"/>
+
+  <!-- Brand -->
+  <rect x="40" y="18" width="32" height="32" rx="8" fill="#135A52"/>
+  <path d="M50 40 L50 28 L62 40 L62 28" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="32" class="sans" font-size="15.5" font-weight="700" fill="#14242B">NextDeveloper</text>
+  <text x="84" y="48" class="sans" font-size="11.5" fill="#586B75">İnsan Merkezli Dönüşüm Çalışma Alanı</text>
+
+  <!-- Familiar Minimal Navigation -->
+  <text x="360" y="39" class="sans" font-size="13.5" font-weight="700" fill="#135A52">1. İhtiyaç</text>
+  <rect x="358" y="64" width="68" height="4" rx="2" fill="#135A52"/>
+  <text x="458" y="39" class="sans" font-size="13.5" font-weight="500" fill="#586B75">2. Kanıt ve Sınır</text>
+  <text x="598" y="39" class="sans" font-size="13.5" font-weight="500" fill="#586B75">3. Karar ve İtiraz</text>
+  <text x="742" y="39" class="sans" font-size="13.5" font-weight="500" fill="#586B75">4. Fayda</text>
+
+  <!-- Reversible View Switcher (Simple / Detailed) -->
+  <rect x="920" y="17" width="268" height="34" rx="17" fill="#EDF2F0" stroke="#D1DBD7" stroke-width="1"/>
+  <rect x="923" y="20" width="130" height="28" rx="14" fill="#135A52"/>
+  <text x="988" y="39" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#FFFFFF">Sade görünüm</text>
+  <text x="1119" y="39" text-anchor="middle" class="sans" font-size="12.5" font-weight="500" fill="#394E57">Ayrıntılı görünüm</text>
+
+  <!-- Right Panel Toggle + Case Revision + Draft Badge -->
+  <rect x="1202" y="18" width="140" height="32" rx="7" fill="#FFFFFF" stroke="#CFD9D5" stroke-width="1"/>
+  <text x="1272" y="38" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#2A4049">Panel açık · Alt+Shift+A</text>
+
+  <rect x="1354" y="18" width="206" height="32" rx="7" fill="#EEF2F4" stroke="#C5D0D6" stroke-width="1"/>
+  <text x="1457" y="38" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#2F434D">KAYIT-01/r01 · TASLAK</text>
+
+  <!-- Invariant 4-Status Strip (Queue != Access != Capacity != Outcome) -->
+  <g filter="url(#cardShadow)">
+    <!-- Cell 1: Queue -->
+    <rect x="40" y="86" width="368" height="78" rx="10" fill="#FFFFFF" stroke="#D5DFDC" stroke-width="1"/>
+    <text x="58" y="108" class="sans label">SÜREÇ / KUYRUK</text>
+    <circle cx="384" cy="104" r="5" fill="#135A52"/>
+    <text x="58" y="131" class="sans h3">Kısaldığı bildirildi</text>
+    <text x="58" y="150" class="sans muted">Tekil beyan; ölçüm yöntemi doğrulanmadı</text>
+
+    <!-- Cell 2: Access (Missing Evidence) -->
+    <rect x="424" y="86" width="368" height="78" rx="10" fill="#FFFBF2" stroke="#D9A441" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="442" y="108" class="sans label amber">KUYRUĞA ERİŞİM · EKSİK KANIT</text>
+    <text x="442" y="131" class="sans h3 amber">Bilinmiyor (doğrulanmadı)</text>
+    <text x="442" y="150" class="sans muted">Sıraya hiç giremeyenler bu kayıtta görünmüyor</text>
+
+    <!-- Cell 3: Capacity & Allocation (Missing Evidence) -->
+    <rect x="808" y="86" width="368" height="78" rx="10" fill="#FFFBF2" stroke="#D9A441" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="826" y="108" class="sans label amber">KONTENJAN VE DAĞITIM · EKSİK KANIT</text>
+    <text x="826" y="131" class="sans h3 amber">Bilinmiyor (veri yok)</text>
+    <text x="826" y="150" class="sans muted">Boş yer yokluğu ve yanlış tahsis birlikte olabilir</text>
+
+    <!-- Cell 4: Enrollment Outcome -->
+    <rect x="1192" y="86" width="368" height="78" rx="10" fill="#FFFFFF" stroke="#C7D2D9" stroke-width="1"/>
+    <text x="1210" y="108" class="sans label indigo">BU KİŞİNİN KAYIT SONUCU</text>
+    <text x="1210" y="131" class="sans h3">Kayıt tamamlanamadı</text>
+    <text x="1210" y="150" class="sans muted">Neden belirlenmedi · Çözüldü işaretlenemez</text>
+  </g>
+
+  <!-- LEFT MAIN WIDE WORKSPACE (x=40..1072, y=182..862) -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="182" width="1032" height="680" rx="14" fill="#FFFFFF" stroke="#DCE3E0" stroke-width="1"/>
+  </g>
+
+  <!-- Section A: Natural-Language Wide Writing Area -->
+  <text x="68" y="216" class="sans h1">Hangi sorunu çözmek istiyorsun?</text>
+  <text x="68" y="237" class="sans muted">Kendi cümlelerinle yaz; yazılım bilgisi gerekmez. Özgün ifaden değiştirilmez ve rızan olmadan kimliğin paylaşılmaz.</text>
+  <rect x="936" y="198" width="108" height="24" rx="12" fill="#EAF4F2"/>
+  <text x="990" y="214" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#135A52">Doğal Dil Girişi</text>
+
+  <!-- Wide Input Box -->
+  <rect x="68" y="250" width="976" height="96" rx="10" fill="#FAFBFA" stroke="#B7C8C2" stroke-width="1.5"/>
+  <text x="88" y="281" class="sans quote">“Kuyruk kısaldı ama kayıt olamadım. Nedenini bilmiyorum; sistemde anlaşılır bir gerekçe görünmüyor.”</text>
+  <text x="88" y="308" class="sans muted">Kayıt türü: Sentetik örnek bildirim (gerçek öğrenci verisi değil) · İhtiyaç değişirse eski kanıt taslağı otomatik sıfırlanır.</text>
+  <line x1="88" y1="322" x2="1024" y2="322" stroke="#E5ECE9" stroke-width="1"/>
+  <text x="88" y="338" class="sans small">Bildiren kişinin sözü sabit kalır · İnceleme veya yardım için ek kişisel belge zorunlu değildir.</text>
+
+  <!-- Section B: AI Assistant Summary (Strictly Helper, Editable/Removable) -->
+  <rect x="68" y="364" width="976" height="114" rx="10" fill="#F4F8F7" stroke="#C5D8D3" stroke-width="1"/>
+  <rect x="86" y="378" width="248" height="22" rx="4" fill="#DCECE8"/>
+  <text x="96" y="393" class="sans" font-size="11" font-weight="700" fill="#135A52">AI YARDIMCI ÖZETİ · KARAR VERMEZ</text>
+  <text x="348" y="393" class="sans muted">Yalnızca özetler, eksik kanıtı işaretler; onay yetkisi yoktur.</text>
+
+  <text x="86" y="421" class="sans body"><tspan font-weight="700">Anlaşılan ihtiyaç:</tspan> Kayıt sürecine erişebilmek, kayıt olamama nedenini öğrenmek ve gerekirse inceleme/itiraz edebilmek.</text>
+  <text x="86" y="444" class="sans body amber"><tspan font-weight="700">Eksik kanıt notu:</tspan> Neden henüz bilinmiyor. Erişim, kontenjan ve dağıtım doğrulanmadan yeni yazılım projesi açılmamalı.</text>
+  <text x="86" y="466" class="sans muted">Bu özet senin sözünün yerine geçmez; dilediğin an değiştirebilir veya kaldırabilirsin.</text>
+
+  <!-- Human Edit/Reject Controls for AI Summary -->
+  <rect x="812" y="376" width="102" height="28" rx="6" fill="#FFFFFF" stroke="#9EB5AE" stroke-width="1"/>
+  <text x="863" y="394" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#163036">Özeti düzelt</text>
+  <rect x="922" y="376" width="104" height="28" rx="6" fill="#FFFFFF" stroke="#C5A7A7" stroke-width="1"/>
+  <text x="974" y="394" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#7A3232">Özet kullanma</text>
+
+  <!-- Section C: Equal Options (Non-Software First, No Pre-Selection, No Fake Checkmark) -->
+  <text x="68" y="508" class="sans h2">Seçenekler — Yazılım varsayılan değildir</text>
+  <text x="378" y="508" class="sans muted">Hiçbir seçenek ön-seçili değildir; seçimi ve onayı yetkili insan yapar.</text>
+
+  <!-- Option 1: Non-Software & Immediate Support -->
+  <rect x="68" y="522" width="314" height="196" rx="10" fill="#F6FBF9" stroke="#135A52" stroke-width="1.5"/>
+  <rect x="84" y="538" width="168" height="22" rx="4" fill="#135A52"/>
+  <text x="168" y="553" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">YAZILIMSIZ SEÇENEK</text>
+  <text x="84" y="584" class="sans h3">1. Yazılımsız Çözüm ve Destek</text>
+  <text x="84" y="606" class="sans" font-size="12.5" fill="#263840">• Yetkili görevliyle tekil manuel inceleme</text>
+  <text x="84" y="627" class="sans" font-size="12.5" fill="#263840">• Öğrenciye açık ret ve durum gerekçesi</text>
+  <text x="84" y="648" class="sans" font-size="12.5" fill="#263840">• Mevcut sade yönergeyi koruma</text>
+  <line x1="84" y1="668" x2="366" y2="668" stroke="#D5E6E1" stroke-width="1"/>
+  <text x="84" y="688" class="sans small teal">Kod yazmadan hemen uygulanabilir</text>
+  <text x="84" y="705" class="sans muted">Geri dönüş: Eski işleyiş korunur</text>
+
+  <!-- Option 2: Gather Missing Evidence / Hold -->
+  <rect x="399" y="522" width="314" height="196" rx="10" fill="#FFFDF7" stroke="#D9A441" stroke-width="1.5"/>
+  <rect x="415" y="538" width="174" height="22" rx="4" fill="#F6E5BE"/>
+  <text x="502" y="553" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#8F5310">KANIT TOPLA / BEKLET</text>
+  <text x="415" y="584" class="sans h3">2. Eksik Kanıtı Doğrula</text>
+  <text x="415" y="606" class="sans" font-size="12.5" fill="#263840">• Anonimleştirilmiş erişim/log kontrolü</text>
+  <text x="415" y="627" class="sans" font-size="12.5" fill="#263840">• Kontenjan ve tahsis kaydını ayır</text>
+  <text x="415" y="648" class="sans" font-size="12.5" fill="#263840">• Tekil mi tekrarlayan mı kontrol et</text>
+  <line x1="415" y1="668" x2="697" y2="668" stroke="#EFE2C4" stroke-width="1"/>
+  <text x="415" y="688" class="sans small amber">Neden bilinmiyorsa projeyi beklet</text>
+  <text x="415" y="705" class="sans muted">Acil insan desteği bu adımı beklemez</text>
+
+  <!-- Option 3: Narrow Software Module (Locked until Observed Evidence + Rationale) -->
+  <rect x="730" y="522" width="314" height="196" rx="10" fill="#F8F9FA" stroke="#BFC8CE" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="746" y="538" width="186" height="22" rx="4" fill="#E3E8EC"/>
+  <text x="839" y="553" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#465863">DAR YAZILIM · KİLİTLİ</text>
+  <text x="746" y="584" class="sans h3" fill="#465863">3. Yeni / Uyarlanmış Modül</text>
+  <text x="746" y="606" class="sans" font-size="12.5" fill="#52646E">• Yalnızca kanıtlı tekrarlayan teknik</text>
+  <text x="746" y="625" class="sans" font-size="12.5" fill="#52646E">  engel varsa açılır</text>
+  <text x="746" y="648" class="sans" font-size="12.5" fill="#52646E">• Yazılı gerekçe + yetkili onay şart</text>
+  <line x1="746" y1="668" x2="1028" y2="668" stroke="#DCE2E6" stroke-width="1"/>
+  <text x="746" y="688" class="sans small" fill="#586B75">Kilit nedeni: Gözlenen kanıt eksik</text>
+  <text x="746" y="705" class="sans muted">Önizleme kod/yayım başlatmaz</text>
+
+  <!-- Section D: Benefit & Rollback Measurement Bar -->
+  <rect x="68" y="736" width="976" height="106" rx="10" fill="#F9FAFB" stroke="#DCE3E6" stroke-width="1"/>
+  <text x="86" y="759" class="sans label">SOMUT FAYDA VE GERİ ALMA İZİ (NextResult — BEKLENEN / GÖZLENEN AYRI)</text>
+
+  <text x="86" y="784" class="sans small" font-weight="700">Beklenen (hipotez)</text>
+  <text x="86" y="803" class="sans muted">Kayıt olamayan kişi süre bitmeden</text>
+  <text x="86" y="819" class="sans muted">anlaşılır gerekçe veya çözüm alır.</text>
+
+  <line x1="390" y1="772" x2="390" y2="828" stroke="#DCE3E6" stroke-width="1"/>
+  <text x="410" y="784" class="sans small amber" font-weight="700">Gözlenen / Doğrulanan Etki</text>
+  <text x="410" y="803" class="sans h3 amber">Ölçülmedi (sentetik örnek)</text>
+  <text x="410" y="819" class="sans muted">Kuyruk ortalaması dışlanmayı kapatmaz.</text>
+
+  <line x1="715" y1="772" x2="715" y2="828" stroke="#DCE3E6" stroke-width="1"/>
+  <text x="735" y="784" class="sans small" font-weight="700">Geri Alma ve Yeniden Açma</text>
+  <text x="735" y="803" class="sans muted">Personel yükü artar veya yeni dışlanma</text>
+  <text x="735" y="819" class="sans muted">bildirilirse vaka 1. adıma geri açılır.</text>
+
+  <!-- RIGHT OPTIONAL PANEL (x=1094..1560, y=182..862) -->
+  <g filter="url(#cardShadow)">
+    <rect x="1094" y="182" width="466" height="680" rx="14" fill="#FFFFFF" stroke="#DCE3E0" stroke-width="1"/>
+  </g>
+
+  <text x="1120" y="214" class="sans h2">İsteğe Bağlı Yardımcı Panel</text>
+  <rect x="1454" y="196" width="82" height="24" rx="6" fill="#F2F5F4" stroke="#D1DBD7" stroke-width="1"/>
+  <text x="1495" y="212" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#3B4E57">Kapat [Esc]</text>
+  <line x1="1120" y1="230" x2="1536" y2="230" stroke="#E5ECE9" stroke-width="1"/>
+
+  <!-- Right Block 1: Competing Hypotheses (AI Helper, Not Findings) -->
+  <text x="1120" y="256" class="sans label">AI YARDIMCI · RAKİP OLASILIKLAR (BULGU DEĞİL)</text>
+  <text x="1120" y="279" class="sans body">1. Erişim / form / yardımcı teknoloji engeli</text>
+  <text x="1120" y="301" class="sans body">2. Boş kontenjan yokluğu veya yanlış tahsis</text>
+  <text x="1120" y="323" class="sans body">3. Önkoşul / kural / ret iletişimi eksikliği</text>
+  <text x="1120" y="345" class="sans body">4. Yazılımsız süreç darboğazı (danışman / saat)</text>
+
+  <rect x="1120" y="362" width="416" height="58" rx="8" fill="#F4F8F7" stroke="#D1E2DD" stroke-width="1"/>
+  <text x="1136" y="383" class="sans small teal" font-weight="700">AI tarafından önerilen ayırt edici soru:</text>
+  <text x="1136" y="404" class="sans body">“Başvuru tam olarak hangi adımda durdu?”</text>
+
+  <line x1="1120" y1="438" x2="1536" y2="438" stroke="#E5ECE9" stroke-width="1"/>
+
+  <!-- Right Block 2: Invariant Governance Guarantees -->
+  <text x="1120" y="464" class="sans label">SABİT GÜVENCELER (HER GÖRÜNÜMDE AYNI)</text>
+  <text x="1120" y="489" class="sans body"><tspan font-weight="700">• Görünüm ≠ Yetki:</tspan> Sade/Ayrıntılı seçimi</text>
+  <text x="1132" y="508" class="sans muted">hakları, kanıtı veya karar kurallarını değiştirmez.</text>
+  <text x="1120" y="534" class="sans body"><tspan font-weight="700">• Tam Revizyon Kilidi:</tspan> Metin veya kanıt</text>
+  <text x="1132" y="553" class="sans muted">değişirse önceki onay taşınmaz (KAYIT-01/r01).</text>
+  <text x="1120" y="579" class="sans body"><tspan font-weight="700">• Rol Ayrımı:</tspan> Bildiren ≠ İnceleyici ≠ Onaylayıcı.</text>
+  <text x="1132" y="598" class="sans muted">Kurum ek kural koyabilir, etik tabanı düşüremez.</text>
+
+  <line x1="1120" y1="618" x2="1536" y2="618" stroke="#E5ECE9" stroke-width="1"/>
+
+  <!-- Right Block 3: Fixed Human Recourse & Appeal Card -->
+  <rect x="1120" y="636" width="416" height="206" rx="10" fill="#EDF3FA" stroke="#234B7A" stroke-width="1.5"/>
+  <text x="1140" y="662" class="sans label indigo">SABİT İNSAN DESTEĞİ VE İTİRAZ YOLU</text>
+  <text x="1140" y="687" class="sans h2 indigo">İnsana Ulaş ve İtiraz Et</text>
+  <text x="1140" y="710" class="sans body">Analizi veya projeyi beklemeden doğrudan</text>
+  <text x="1140" y="730" class="sans body">yetkili görevliye ulaşabilir, karar veya özete</text>
+  <text x="1140" y="750" class="sans body">itiraz edebilirsin.</text>
+  <text x="1140" y="776" class="sans small indigo"><tspan font-weight="700">Sorumlu rol:</tspan> Kayıt Sorumlusu · Masa / Telefon / Form</text>
+
+  <rect x="1140" y="790" width="376" height="36" rx="7" fill="#234B7A"/>
+  <text x="1328" y="813" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#FFFFFF">İtiraz / İnceleme İste (Önizleme — İletim Yok)</text>
+
+  <!-- BOTTOM FIXED HUMAN AUTHORITY & DRAFT BOUNDARY BAR -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="882" width="1520" height="72" rx="12" fill="#182A32"/>
+  </g>
+  <rect x="62" y="901" width="214" height="34" rx="6" fill="#2A444F" stroke="#4D6E7C" stroke-width="1"/>
+  <text x="169" y="923" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#F4D38B">TASLAK · ONAY DEĞİLDİR</text>
+
+  <text x="294" y="914" class="sans" font-size="13.5" font-weight="600" fill="#FFFFFF">Karar ve onay yetkisi yalnızca yetkili insandadır.</text>
+  <text x="294" y="934" class="sans" font-size="12" fill="#B6C7CE">Bu ekran sentetik tasarım önerisidir; otomatik onay, kayıt, veri aktarımı veya yayım yapılmaz.</text>
+
+  <!-- Bottom Action Controls -->
+  <rect x="1038" y="899" width="104" height="38" rx="8" fill="#243A44" stroke="#4E6A75" stroke-width="1"/>
+  <text x="1090" y="923" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E3ECEF">Vazgeç</text>
+
+  <rect x="1154" y="899" width="174" height="38" rx="8" fill="#1E6B62"/>
+  <text x="1241" y="923" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#FFFFFF">Taslağı Önizle (Kayıt Yok)</text>
+
+  <rect x="1340" y="899" width="200" height="38" rx="8" fill="#2C3E47" stroke="#536B76" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="1440" y="923" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#9BB0B8">İnsan Onayına Sun (Kapalı)</text>
+</svg>

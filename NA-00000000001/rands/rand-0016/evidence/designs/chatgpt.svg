@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1020" role="img" aria-labelledby="t d"><title id="t">NextDeveloper: Açık vaka, ortak karar izi</title><desc id="d">Kurgusal kayıt vakasına ait sade çalışma ekranı; kişiye yardım ve kurumsal dönüşüm aynı dosyada ayrı izlenir.</desc>
+<rect x="0" y="0" width="1320" height="1020" rx="0" fill="#F7F4ED" stroke="none"/>
+<rect x="0" y="0" width="1320" height="76" rx="0" fill="#193249" stroke="none"/>
+<text x="52" y="46" font-family="system-ui, sans-serif" font-size="25" font-weight="750" fill="#FFFFFF">NextDeveloper</text>
+<text x="278" y="45" font-family="system-ui, sans-serif" font-size="17" font-weight="450" fill="#E1EAF0">Çalışma alanım / Açık vaka</text>
+<text x="994" y="43" font-family="system-ui, sans-serif" font-size="17" font-weight="550" fill="#E1EAF0">R16 · Bağımsız ChatGPT tasarımı</text>
+<text x="52" y="112" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#152C40">KAYIT-01 / r01 · Kurgusal örnek</text>
+<rect x="919" y="88" width="102" height="34" rx="12" fill="#F2DBA3" stroke="none"/>
+<text x="932" y="111" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#152C40">Sade</text>
+<rect x="1027" y="88" width="104" height="34" rx="12" fill="#E8EFE9" stroke="none"/>
+<text x="1040" y="111" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#152C40">Ayrıntılı</text>
+<rect x="1138" y="88" width="128" height="34" rx="12" fill="#E8EFE9" stroke="none"/>
+<text x="1151" y="111" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#152C40">Araçlar (+)</text>
+<text x="52" y="163" font-family="system-ui, sans-serif" font-size="38" font-weight="700" fill="#152C40">Hangi sorunu çözmek istiyorsun?</text>
+<rect x="52" y="189" width="1216" height="86" rx="12" fill="#FFFCF7" stroke="#B5C0C9"/>
+<text x="74" y="226" font-family="system-ui, sans-serif" font-size="26" font-weight="650" fill="#152C40">Kuyruk kısaldı ama kayıt olamadım.</text>
+<text x="74" y="253" font-family="system-ui, sans-serif" font-size="16" font-weight="400" fill="#152C40">Senin bildirimin · Neden henüz bilinmiyor.</text>
+<rect x="52" y="290" width="1216" height="97" rx="12" fill="#E7EEF1" stroke="none"/>
+<text x="75" y="321" font-family="system-ui, sans-serif" font-size="18" font-weight="750" fill="#152C40">NextAI · Düzenlenebilir öneri</text>
+<text x="75" y="352" font-family="system-ui, sans-serif" font-size="20" font-weight="400" fill="#152C40">İhtiyaç: Kayıt olmaya yardım ve olası erişim engelinin açıklanması.</text>
+<text x="920" y="351" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#152C40">Düzelt   ·   Kullanma</text>
+<rect x="52" y="405" width="1216" height="98" rx="12" fill="#FFFCF7" stroke="#B5C0C9"/>
+<text x="74" y="435" font-family="system-ui, sans-serif" font-size="20" font-weight="730" fill="#152C40">Kanıt durumu  /  r01</text>
+<text x="74" y="464" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#152C40">Kuyruk: kısaldığı bildirildi     Erişim: bilinmiyor     Kontenjan: bilinmiyor</text>
+<text x="74" y="488" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#152C40">Tahsis: bilinmiyor     Kayıt: tamamlanamadığı bildirildi     Bağımsız gözlem: yok</text>
+<rect x="52" y="520" width="1216" height="98" rx="12" fill="#F7E7BC" stroke="none"/>
+<text x="75" y="552" font-family="system-ui, sans-serif" font-size="22" font-weight="750" fill="#152C40">Önce kişiye yardım · Yazılım gerekmiyor</text>
+<text x="75" y="582" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#152C40">Kayıt görevlisi denemeyi incelesin; alternatif başvuru yolunu birlikte deneyin.</text>
+<rect x="1008" y="546" width="229" height="34" rx="12" fill="#FFFCF7" stroke="none"/>
+<text x="1021" y="569" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#152C40">İnsana ulaş / İtiraz et</text>
+<rect x="52" y="637" width="1216" height="198" rx="12" fill="#FFFCF7" stroke="#B5C0C9"/>
+<text x="75" y="673" font-family="system-ui, sans-serif" font-size="23" font-weight="750" fill="#152C40">Sorun tekrarlanıyorsa dönüşümü incele</text>
+<text x="75" y="707" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#152C40">01   Yazılımsız adım: yönergeyi veya görev devrini düzelt.</text>
+<text x="75" y="740" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#152C40">02   Kanıt topla: başarısız girişleri, tahsisi ve tamamlanan kaydı ayır.</text>
+<text x="75" y="773" font-family="system-ui, sans-serif" font-size="18" font-weight="400" fill="#152C40">03   Yazılım taslağı: ancak gözlem + gerekçe varsa. Şimdi kilitli.</text>
+<text x="75" y="805" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#152C40">Yetkili proje: yok  ·  Yapılan iş: yok  ·  Gözlenen insan faydası: ölçülmedi</text>
+<rect x="52" y="854" width="1216" height="92" rx="12" fill="#193249" stroke="none"/>
+<text x="76" y="889" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Onay yok · Önizleme karar değildir</text>
+<text x="76" y="917" font-family="system-ui, sans-serif" font-size="17" font-weight="400" fill="#E1EAF0">Sorumlu rol: Kayıt görevlisi   |   Bağımsız inceleme: İtiraz sorumlusu</text>
+<text x="1100" y="900" font-family="system-ui, sans-serif" font-size="18" font-weight="750" fill="#FFFFFF">Vazgeç</text>
+<text x="52" y="982" font-family="system-ui, sans-serif" font-size="17" font-weight="600" fill="#152C40">Ölçüt: Süre içinde kayıt tamamlandı mı veya erişilebilir bir gerekçe alındı mı? Hayırsa vakayı yeniden aç.</text>
+</svg>
