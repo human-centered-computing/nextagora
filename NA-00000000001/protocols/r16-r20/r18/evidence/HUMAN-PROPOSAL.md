@@ -1,9 +1,9 @@
 # Round 18 · Human Proposal
 
-**Proposer and analysis author:** Murat Delen · 17 December 2026. This is an English summary of the human proposal, not a verbatim transcript.
+**Proposer and analysis author:** Murat Delen · 17 December 2026. English summary, not a verbatim transcript.
 
-Use the working NextLife workspace as a shared starting point. Give ChatGPT, Gemini, Claude, and Codex the same full NextAgora discussion, module analysis, working application, and source code. Ask each participant to independently redesign and rebuild the workspace. They may challenge the baseline and propose a genuinely different solution, as long as they explain their reasoning and preserve consent, evidence, and human decision rights.
+We reviewed the first 17 rounds of NextAgora, updated the analysis of all 66 NextLife module and supporting workspace views, and built the interactive NextLife workspace from that analysis. This working design is the baseline. The assignment is to improve this existing design, not to replace it with a new design or a separate application.
 
-Use English only in this round. Record each working HTML/CSS/JavaScript design under the actual contributor's name. Compare the designs before beginning the article. Publish actual submitted and verified work as design evidence, not as production service integration or evidence of human benefit.
+Give ChatGPT, Gemini, Claude, and Codex the same discussion record, analysis, running design, and source code. Each participant should make focused improvements on a separate copy of the existing design, show what changed and why, and verify the result. Keep the visual identity, module structure, and the three existing entry paths: NextVoice, NextSupport, and NextProject. Compare the improvements before deciding together which to carry into NextLife.
 
-[Human-proposed working application](https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/index.html) · [English analysis of all modules](NEXTLIFE-ALL-MODULES-ANALYSIS.md) · [Shared redesign brief](REDESIGN-BRIEF.md).
+[Working English design](https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/index.html?v=75aeb3d) · [Frozen source](https://github.com/human-centered-computing/nextagora/tree/75aeb3db2605e0308c8634aa4fa53caeb1f4ebfb/discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces) · [English analysis of all modules](NEXTLIFE-ALL-MODULES-ANALYSIS.md) · [Shared improvement brief](REDESIGN-BRIEF.md).
