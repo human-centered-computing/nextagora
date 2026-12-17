@@ -2,14 +2,14 @@
 
 **Article working title (Turkish):** Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT, Gemini, Claude ve Codex ile Sorundan Çözüme Geleceğin Tasarımı
 
-Redesign the working NextLife workspace independently. Do not merely restyle the reference. Review the same discussion record, module analysis and runnable baseline before proposing a new layout. Do not look at other participants’ new outputs before submitting your own.
+Redesign the working NextLife workspace independently. Do not merely restyle the reference; you can challenge its assumptions and propose a different solution. Explain what you preserved, what you changed, and why. Review the same discussion record, module analysis and runnable baseline before proposing a new layout. Do not look at other participants’ new outputs before submitting your own.
 
 ## Same input for each participant
 
 1. [Frozen Round 1–17 discussion, decisions, views and evidence](https://github.com/human-centered-computing/nextagora/tree/22a98989fe5fcda1a94acda5d6a2d737166e08cf/NA-00000000001/rands).
-2. [Round 18 discussion and evidence index](../README.tr.md), including the [human proposal](HUMAN-PROPOSAL.tr.md).
-3. [All module analyses](NEXTLIFE-ALL-MODULES-ANALYSIS.tr.md): 66 design views and 266 modelled relationships; not a count of operating services.
-4. [Runnable baseline source and interface evidence](nextlife-module-analysis-chatgpt.zip). Extract, run `python3 -m http.server 8765 --bind 127.0.0.1` in the extracted directory, and open `http://localhost:8765/`.
+2. [Round 18 discussion and evidence index](../README.tr.md), including the [human proposal](HUMAN-PROPOSAL.md).
+3. [All module analyses](NEXTLIFE-ALL-MODULES-ANALYSIS.md): 66 design views and 266 modelled relationships; not a count of operating services.
+4. [Published English working application](https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/human/r18-workspaces/index.html), [English source tree](https://github.com/human-centered-computing/nextagora/tree/gh-pages/discussion/NA-00000000001/18/nextlife-module-analysis/human), and [published evaluation index](https://human-centered-computing.github.io/nextagora/discussion/NA-00000000001/18/nextlife-module-analysis/).
 
 ## Deliverables and comparison
 
