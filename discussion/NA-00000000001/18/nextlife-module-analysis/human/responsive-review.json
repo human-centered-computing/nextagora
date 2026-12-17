@@ -1,0 +1,23 @@
+{
+  "revision": "local-nextdesign-ef8ce2465d4337",
+  "browser": "Chrome",
+  "case": "Longest catalogue module name",
+  "viewports": [
+    {
+      "width": 390,
+      "horizontalOverflowPixels": 0,
+      "keyboardOpenedDetails": true
+    },
+    {
+      "width": 768,
+      "horizontalOverflowPixels": 0,
+      "keyboardOpenedDetails": true
+    },
+    {
+      "width": 1240,
+      "horizontalOverflowPixels": 0,
+      "keyboardOpenedDetails": true
+    }
+  ],
+  "scope": "Synthetic preview only; service integration and participant outcomes not verified."
+}
