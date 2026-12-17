@@ -1,0 +1,10 @@
+--- a/discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/index.html
++++ b/discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/index.html
+@@ -26,1 +26,1 @@
+- <section class="scope" aria-labelledby="scope-label"><div><h2 id="scope-label">From problem to outcome</h2><p>You can get human support without opening a project. Develop software only when needed.</p></div><ol id="route" class="route" aria-label="Cross-module process"></ol></section>
++ <section class="scope" aria-labelledby="scope-label"><div><h2 id="scope-label">From problem to outcome</h2><p>Explore possible steps, not a required sequence. NextVoice records needs and feedback; NextSupport helps with app problems; NextProject drafts project proposals. Human support does not require a project. Develop software only when needed.</p></div><ol id="route" class="route" aria-label="Cross-module process"></ol></section>
+--- a/discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/workspace.js
++++ b/discussion/NA-00000000001/18/nextlife-module-analysis/codex/improved/r18-workspaces/workspace.js
+@@ -173,1 +173,1 @@
+-    description.append(el('div','view-summary',viewSummary),el('div','eyebrow',groups[m.family]||'Workspace'),el('h2',null,d.title),boundary);
++    description.append(el('div','view-summary',viewSummary),el('div','eyebrow',groups[m.family]||'Workspace'),el('h2',null,d.title),el('p','analysis-summary',analysisCopy.summaries[m.name]),boundary);

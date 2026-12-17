@@ -1,0 +1,16 @@
+--- a/discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/workspace.js
++++ b/discussion/NA-00000000001/18/nextlife-module-analysis/claude/improved/r18-workspaces/workspace.js
+@@ -61,10 +61,11 @@
+   };
+   function searchKey(s){return s.toLocaleLowerCase(lang).normalize('NFD').replace(/\p{Diacritic}/gu,'').replaceAll(/[^a-z0-9]/g,'');}
+   function renderList(){
+-    const q=searchKey($('search').value), fam=$('family').value;
++    const qs=$('search').value.split(/\s+/).map(searchKey).filter(Boolean), fam=$('family').value;
++    const ac=(typeof analysisCopy!=='undefined'&&analysisCopy)||{}, rl=ac.roles||{}, sm=ac.summaries||{};
+     const existing=$('module-list'), selectedButton=existing.querySelector('[aria-current="page"]');
+     let oldTop=existing.scrollTop;
+-    const filtered=list.filter(m=>(!fam||m.family===fam)&&(!q||searchKey(m.name+' '+m.design.title).includes(q)));
++    const filtered=list.filter(m=>{if(fam&&m.family!==fam)return false;if(!qs.length)return true;const h=searchKey([m.name,m.design.title,rl[m.name],sm[m.name]].filter(x=>typeof x==='string').join(' '));return qs.every(t=>h.includes(t));});
+     $('match').textContent=filtered.length+' / '+list.length+' design views';
+     existing.replaceChildren();
+     if(!filtered.length)existing.append(el('p','muted','No modules match this filter.'));
