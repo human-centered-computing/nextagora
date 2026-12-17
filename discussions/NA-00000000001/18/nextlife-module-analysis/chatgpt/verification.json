@@ -1,0 +1,13 @@
+{
+  "revision": "local-nextdesign-fce05b9ca7c7bf",
+  "module": "NextHumanAI",
+  "syntheticScenario": "ÖR-0142 · r2 (Örnek veri)",
+  "checks": {
+    "simpleClosed": true,
+    "detailedAutoOpened": true,
+    "sameSummary": true,
+    "sameScenario": true,
+    "simpleClosedAgain": true
+  },
+  "scope": "Local preview interaction only; no service integration or participant outcome verified."
+}
