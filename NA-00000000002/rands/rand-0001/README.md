@@ -13,3 +13,5 @@ English: How can AI help us personalize and improve an educational model?
 - What would disconfirm the proposal? Define a reviewable method and distinguish a draft, an approved study, findings, and journal submission. SCIE is a target, not a status or guarantee.
 
 No AI contribution, result, or later round has been recorded.
+
+[Round 1 draft and evidence artifacts](EVIDENCE.md)
