@@ -1,0 +1,12 @@
+# R16–R20: recovered historical records
+
+This is an archival index, not a new round, an active workspace, a user study, or a publication or release decision. It does not replace the current [topic](../../README.md) or its [canonical rounds](../../rands/README.md). Turkish documents retain their source-era claims and show their pinned provenance.
+
+| Source | Preserved | Limits |
+| --- | --- | --- |
+| [#63](https://github.com/human-centered-computing/nextagora/pull/63) | [R16 views and four R17 text wireframes; R18–R20 proposed protocol](README.tr.md) | Labelled AI views are not four independently verified provider responses. The R18 plan then said “not run”; that describes this earlier checkpoint, not the later bounded prototype checks. |
+| [#65](https://github.com/human-centered-computing/nextagora/pull/65) | [R18 synthetic design record and limits](r18/README.tr.md), [archived test result](r18/TEST-RESULT.txt), [original offline prototype](https://github.com/human-centered-computing/nextagora/blob/58200ce0176c1353255ddef854f9d57a0c5af0f7/NA-00000000001/protocols/r16-r20/r18/index.html) | Historical 60 synthetic checks, not 60 people, authorization, persisted preferences, accessibility validation or a launch. |
+| [#66](https://github.com/human-centered-computing/nextagora/pull/66) | [Single attributable ChatGPT contribution, feedback-to-transformation R16–R20](../feedback-to-transformation/r16-r20/chatgpt/README.tr.md) | A separate discussion thread, not five new canonical rounds or independent human approval. |
+| [#70](https://github.com/human-centered-computing/nextagora/pull/70) | [Human proposal](r18/evidence/HUMAN-PROPOSAL.md), [module analysis](r18/evidence/NEXTLIFE-ALL-MODULES-ANALYSIS.md), [brief](r18/evidence/REDESIGN-BRIEF.md), [three-entry local trial](r18/evidence/THREE-ENTRY-NEXTDATA-TRIAL.tr.md), [workspace evidence](r18/evidence/nextdesign-workspaces/EVIDENCE.tr.md) | Historical design and synthetic verification only; catalog surfaces do not count as independently installed services. The then-current topic index was not restored. |
+
+Original HTML/JavaScript, screenshots, ZIP and [historical model-assisted manuscript versions](https://github.com/human-centered-computing/nextagora/blob/e94c4c7fc3165d7dd5fefbdd6f01c798a8ab58b2/NA-00000000001/protocols/r16-r20/r18/evidence/manuscript-revisions/README.md) stay linked to their source revisions; this recovery does not republish them or modify the active research manuscripts. Reported checks for distinct fixtures are not interchangeable.
