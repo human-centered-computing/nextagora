@@ -13,3 +13,5 @@
 [English draft](NA-00000000001.en.html) · [Türkçe taslak](NA-00000000001.tr.html) · [Public evidence / Açık kanıtlar](EVIDENCE.md)
 
 Round opening only. No AI replies, adjudication, test outcome or later round is recorded here.
+
+[Manuscript language editions / Makale dil sürümleri](TRANSLATIONS.md)
