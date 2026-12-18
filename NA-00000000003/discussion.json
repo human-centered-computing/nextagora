@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000003",
+  "no": "00000000003",
+  "origin": "NextArticle",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "Human-accountable AI in academic work",
+    "tr": "Akademik çalışmada insan sorumluluğunu koruyan yapay zekâ"
+  },
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md"
+  }
+}

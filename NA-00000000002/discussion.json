@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000002",
+  "no": "00000000002",
+  "origin": "NextArticle",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "AI-assisted personalized education",
+    "tr": "Yapay zekâ ile kişiselleştirilmiş eğitim"
+  },
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md"
+  }
+}
