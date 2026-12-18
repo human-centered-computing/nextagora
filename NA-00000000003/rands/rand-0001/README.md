@@ -15,3 +15,5 @@ English: How can we improve academic production, evaluation, and learning with A
 No AI contribution, result, or later round has been recorded.
 
 [English manuscript (default)](ARTICLE.en.html) · [Türkçe taslak](ARTICLE.tr.html) · [Source versions and evidence](EVIDENCE.md)
+
+[Manuscript language editions / Makale dil sürümleri](TRANSLATIONS.md)
