@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000001",
+  "no": "00000000001",
+  "origin": "NextAgora",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "Human-Centered Transformation in Software Development in the Age of AI",
+    "tr": "Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm"
+  },
+  "discussionStatus": "ongoing",
+  "summary": {
+    "en": "Documents design proposals and human decisions for the NextLife modules. Model contributions are advisory and are not deployment, participant results, or publication approval.",
+    "tr": "NextLife modüllerine ilişkin tasarım önerileri ve insan kararlarını kaydeder. Model katkıları danışma niteliğindedir; uygulama, katılımcı sonucu veya yayın onayı değildir."
+  },
+  "article": {
+    "status": "draft",
+    "publicationStatus": "not_published",
+    "titleRevisionRound": 18,
+    "title": {
+      "tr": "Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT ve Gemini ile Geleceğin Tasarımı, Claude ve Codex ile Yazılım Geliştirme, NextLife Modüllerinin İnsan Tarafından Kararlaştırılması",
+      "en": "Human-Centered Transformation in Software Development in the Age of AI: Designing the Future with ChatGPT and Gemini, Developing Software with Claude and Codex, and Human Decision-Making on NextLife Modules"
+    },
+    "titleHistory": [
+      {
+        "tr": "Yapay Zekâ Çağında Yazılım Geliştirme Alanında İnsan Merkezli Dönüşüm: ChatGPT ve Gemini ile Geleceğin Tasarımı, Claude ve Codex ile Yazılım Geliştirme",
+        "en": "Human-Centered Transformation in Software Development in the Age of AI: Designing the Future with ChatGPT and Gemini, Developing Software with Claude and Codex",
+        "source": "https://github.com/human-centered-computing/nextagora/blob/5c44367fb722ed35e5032546af3527aa524bd303/NextArticle/human-centered-transformation-ai-software-development/README.tr.md"
+      }
+    ]
+  },
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "article": "article/README.md",
+    "rounds": "rands/README.md",
+    "evidence": "evidence/README.md"
+  }
+}
