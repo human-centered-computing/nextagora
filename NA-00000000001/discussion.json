@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "NA-00000000001",
+  "no": "0001",
+  "origin": "NextAgora",
   "defaultLanguage": "en",
   "title": {
     "en": "Human-Centered Transformation in Software Development in the Age of AI",
