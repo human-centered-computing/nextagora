@@ -14,4 +14,4 @@ English: How can AI help us personalize and improve an educational model?
 
 No AI contribution, result, or later round has been recorded.
 
-[Round 1 draft and evidence artifacts](EVIDENCE.md)
+[English manuscript (default)](ARTICLE.en.html) · [Türkçe taslak](ARTICLE.tr.html) · [Source versions and evidence](EVIDENCE.md)
