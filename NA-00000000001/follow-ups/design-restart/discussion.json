@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000001",
+  "no": "00000000001",
+  "track": "design-restart",
+  "origin": "NextArticle",
+  "parentDiscussion": "NA-00000000001",
+  "defaultLanguage": "en",
+  "discussionStatus": "round_1_opening_recorded",
+  "activeRound": "rands/rand-0001",
+  "opening": {
+    "recordType": "human_direction",
+    "attribution": "Human record",
+    "intent": "Return the first draft to NextAgora for a fresh discussion without deleting prior rounds."
+  },
+  "manuscripts": {
+    "en": "rands/rand-0001/NA-00000000001.en.html",
+    "tr": "rands/rand-0001/NA-00000000001.tr.html",
+    "nextArticleSourceRevision": "19f4ed77a2af3adf332ed92328ce48734d6118b9"
+  },
+  "records": {
+    "overview": "README.md",
+    "opening": "rands/rand-0001/README.md",
+    "evidence": "rands/rand-0001/EVIDENCE.md"
+  }
+}
