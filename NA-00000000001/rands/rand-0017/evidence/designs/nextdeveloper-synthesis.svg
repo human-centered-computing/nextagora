@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
+<title id="title">NextDeveloper · Bir ihtiyaç, iki yol</title>
+<desc id="desc">Kurgusal öğrenci kaydı vakası. Kişinin kendi sözü hem acil insan desteğine hem ayrı yapısal incelemeye açılır. Kanıt durumu metin ve kenar çizgisiyle ayrılır. Yapay zekâ önerir; insan karar verir. Koşullu devirler ve yeniden açma bağlantısı görünür. Bu statik öneri, çalışır uygulama veya ölçülmüş fayda değildir.</desc>
+<style>
+text { font-family: Helvetica, Arial, sans-serif; fill:#172e42 }
+.muted { fill:#41596d } .white { fill:#fff } .pale { fill:#dae6ed }
+.tag { font-size:14px; font-weight:700; letter-spacing:1.3px }
+.h { font-size:21px; font-weight:700 } .small { font-size:15px }
+.body { font-size:17px } .bold { font-weight:700 }
+</style>
+<rect width="1440" height="920" fill="#f6f2e9"/>
+<rect x="36" y="30" width="1368" height="76" rx="14" fill="#152f45"/>
+<text x="60" y="76" class="white" font-size="28" font-weight="700">NextDeveloper</text>
+<text x="277" y="76" class="pale body">İnsan merkezli dönüşüm alanı</text>
+<rect x="1012" y="52" width="81" height="32" rx="9" fill="#f4d696"/>
+<text x="1052" y="73" text-anchor="middle" class="small bold">Sade</text>
+<text x="1146" y="73" text-anchor="middle" class="pale small">Ayrıntılı</text>
+<text x="1284" y="73" text-anchor="middle" class="white small bold">Araç paneli</text>
+<text x="39" y="147" class="tag muted">17. TUR TASARIM ÖNERİSİ  /  KURGUSAL VAKA KAYIT-01 · r01</text>
+<text x="1397" y="147" text-anchor="end" class="tag">TASLAK · ONAYLANMADI</text>
+<rect x="36" y="174" width="1368" height="121" rx="13" fill="#fffdf9" stroke="#9eb0bd"/>
+<text x="60" y="205" class="tag muted">NEXTVOICE  /  KİŞİNİN KENDİ SÖZÜ</text>
+<text x="60" y="250" font-size="35" font-weight="700">“Kuyruk kısaldı ama kayıt olamadım.”</text>
+<text x="61" y="277" class="small muted">Özgün ifade ayrı korunur. Kişi taslağını paylaşmadan önce düzeltebilir veya vazgeçebilir.</text>
+<rect x="1056" y="223" width="318" height="43" rx="9" fill="#edf3f5"/>
+<text x="1215" y="250" text-anchor="middle" class="small bold">Erişim henüz doğrulanmadı.</text>
+<rect x="36" y="315" width="936" height="125" rx="13" fill="#fff2d7" stroke="#ad8141"/>
+<text x="60" y="347" class="tag">YOL A  /  HEMEN İNSAN DESTEĞİ</text>
+<text x="60" y="380" class="h">Yetkili kayıt görevlisine ulaş</text>
+<text x="60" y="409" class="small muted">Masa, telefon veya erişilebilir form. Bu yol analizi beklemez.</text>
+<rect x="761" y="359" width="184" height="42" rx="8" fill="#152f45"/>
+<text x="853" y="386" text-anchor="middle" class="white small bold">Yardım al / İtiraz et</text>
+<rect x="36" y="456" width="936" height="273" rx="13" fill="#fffdf9" stroke="#9eb0bd"/>
+<text x="60" y="488" class="tag muted">YOL B  /  YAPISAL SORUNU İNCELE</text>
+<text x="60" y="520" class="h">Çözüm seçeneklerini karşılaştır</text>
+<text x="60" y="548" class="small muted">NextDeveloper seçenekleri karşılaştırır; analiz kaydı NextRoadmap’te kalır.</text>
+<rect x="60" y="568" width="423" height="50" rx="8" fill="#edf4f2" stroke="#839f9e"/>
+<text x="74" y="599" class="body bold">Süreci yazılımsız düzelt</text>
+<rect x="493" y="568" width="451" height="50" rx="8" fill="#edf4f2" stroke="#839f9e"/>
+<text x="507" y="599" class="body bold">Kanıt topla; vaka şimdilik açık</text>
+<rect x="60" y="627" width="423" height="50" rx="8" fill="#f3f3f3" stroke="#9aabb5"/>
+<text x="74" y="658" class="body bold">Değişiklik yapma; gerekçeyi kaydet</text>
+<rect x="493" y="627" width="451" height="50" rx="8" fill="#f3f3f3" stroke="#718796" stroke-dasharray="5 4"/>
+<text x="507" y="658" class="body bold">Yalnız gerekirse yazılım geliştir</text>
+<text x="60" y="707" class="small muted">Ön seçim yok. Yazılım gerekçesi kayda alınır; projeye yetkili insan karar verir.</text>
+<rect x="993" y="315" width="411" height="414" rx="13" fill="#eef3f3" stroke="#9eb0bd"/>
+<text x="1017" y="347" class="tag muted">İSTEĞE BAĞLI ARAÇ PANELİ</text>
+<text x="1017" y="378" class="h">Kanıt ve yapay zekâ desteği</text>
+<rect x="1017" y="395" width="363" height="51" rx="7" fill="#fffdf9" stroke="#839f9e"/>
+<text x="1031" y="416" font-size="13" class="bold">BİLDİRİLDİ · BAĞIMSIZ İNCELEME YOK</text>
+<text x="1031" y="436" class="small muted">Kuyruk kısaldı; kişi kayıt olamadı.</text>
+<rect x="1017" y="457" width="363" height="60" rx="7" fill="#fffdf9" stroke="#718796" stroke-dasharray="5 4"/>
+<text x="1031" y="481" font-size="13" class="bold">BİLİNMİYOR · KANIT EKSİK</text>
+<text x="1031" y="502" class="small muted">Erişim, kontenjan ve dağıtım.</text>
+<text x="1017" y="554" class="h">NextAI · Düzeltilebilir öneri</text>
+<text x="1017" y="581" class="small muted">Kayıt engelini ve mevcut yardım</text>
+<text x="1017" y="602" class="small muted">yolunu araştır. Yapay zekâ onay vermez.</text>
+<text x="1017" y="636" class="small bold">Öneriyi düzelt     ·     Kullanma</text>
+<text x="1017" y="671" class="small muted">Kanıt revizyonu değişirse taslak kalır;</text>
+<text x="1017" y="693" class="small muted">önceki onay yeni revizyona geçmez.</text>
+<rect x="36" y="748" width="1368" height="54" rx="11" fill="#e5eeec" stroke="#9cafaf"/>
+<text x="60" y="781" class="small"><tspan class="bold">Koşullu devirler</tspan><tspan>   ·   NextProject: yetkili çalışma  ·  NextCode: gerekirse geliştirme  ·  NextResult: insan sonucu  ↶  Eksikse NextVoice’a dön</tspan></text>
+<rect x="36" y="815" width="1368" height="55" rx="11" fill="#152f45"/>
+<text x="60" y="849" class="white small"><tspan font-weight="700">İki görünümde sabit</tspan><tspan>   ·   Aynı vaka ve revizyon  ·  Yetkili insan  ·  Mahremiyet  ·  Rıza ve itiraz  ·  Önizleme onay değildir</tspan></text>
+<text x="38" y="899" class="small muted">Statik tasarım önerisi. Düğmeler çalışmaz; insan faydası ölçülmedi.</text>
+</svg>
