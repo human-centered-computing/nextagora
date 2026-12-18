@@ -18,3 +18,7 @@ English is the default reading index. The nine localized directories mirror the 
 ## Participant identifiers
 
 Identifiers are stable labels, not selected perspectives, permission roles, or human approval: `human-0001` Human One · Murat Delen; `ai-0001` ChatGPT/HumanAI where evidenced; `ai-0002` Gemini; `ai-0003` Claude; `ai-0004` Codex. A historical contribution without an independently recorded choice remains unassigned; the only verified explicit choice in these records is Human One in R06, as himself. Using a centered prototype is not proof that a contributor chose that lens.
+
+## Article follow-up / Makaleden tartışmaya dönüş
+
+- [Design study: new Round 1 opening / Tasarım makalesi için yeni ilk tur](follow-ups/design-restart/README.md).
