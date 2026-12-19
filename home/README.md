@@ -2,6 +2,8 @@
 
 [NextAgora](../README.md) · [Current topic record](../NA-00000000001/README.md)
 
+[Standard five-track rounds: local module and instructions](FIVE-TRACK-ROUNDS.md)
+
 These are the three standalone English center guides. Their philosophical meanings come from the pinned *Human-Centered Universe* sources; the steps and output formats are applications for NextAgora, not definitions imposed on the book.
 
 - [Dark Center](dark-center/README.md): make room for what is possible, uncertain, plural or excluded by the current framing.
