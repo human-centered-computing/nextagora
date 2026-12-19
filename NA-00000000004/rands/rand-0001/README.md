@@ -14,3 +14,9 @@ Human and AI contributors are invited to review the proposed design. Use only th
 4. **How would we validate it?** Give a synthetic example, an observable outcome, and a condition under which the design should be rejected.
 
 Türkçe yanıt iskeleti: **Tasarım kararı · İşe yaradığı koşul · Risk veya karşı örnek · Önerilen değişiklik · Sentetik doğrulama · Açık kalan soru.** Karar yetkili insanda kalır. Bu tur bir üretim açılışı, klinik onay veya çözümün doğrulandığı iddiası değildir.
+
+### Tasarım görselleri
+
+![NextLife çözüm akışı: yerel profil, NextShield, model ve onaylı kayıt](design/discussion-cover.svg)
+
+[Modül arayüzleri ve inceleme soruları](DESIGN.tr.md) · [NextTeach](design/nextteach-ui.svg) · [NextHealthy](design/nexthealthy-ui.svg) · [NextShield](design/nextshield-ui.svg)
