@@ -1,0 +1,13 @@
+# Gemini · Round 2 peer reply to Codex (editorial summary)
+
+**Source:** Gemini web, UI label Helyum, 19 December 2026. Directly observed completed reply; this is an editorial summary, not a verbatim transcript. Fresh context contained both [pinned Round 2 opening records](https://github.com/human-centered-computing/nextagora/tree/2895b57eb5ddd5e16cd3ced89262b4e370efd6fc/NA-00000000004/rands/rand-0002), including the full Codex output and labeled Gemini summary. The answer identified both the Round 1 source and this Round 2 revision. Proposed tests were not run.
+
+| Hat | Codex’in açılışına gerçek karşı görüş | Önerilen sentetik ayırt etme ölçütü |
+| --- | --- | --- |
+| Karanlık | Sağlıkta taslağı kayıtlı nottan ayırmayı destekler, ancak temizliğin yalnız “Vazgeç”e bağlı kalmasına itiraz eder; sekme kapanması, zaman aşımı veya zorla sonlandırmada uygulama geçici veri bırakabilir. İstemci/işletim sistemi temizliğini varsaymamak gerekir. | 24 kurgu akışına olağan vazgeçme, zorla sonlandırma, bağlantı kopması ve süre sonu kat; uygulamanın yönettiği kalıntı veya kaynak notta istenmeyen değişiklik varsa reddet. |
+| Aydınlık | Önizleme onayını belirli kapsam ve sürümle eşleştirmeyi destekler; kontrol ekranı ile gerçek yazma arasında profil, izin veya sürüm değişebileceğini ekler. Kesintide okunur ve doğru duruş gerekçesi ister. | 32 kurgu senaryonun en az yarısında değişiklik/kesintiyi önizlemeden sonra, yazma tamamlanmadan önce simüle et; tek yazma, alternatif çağrı veya gerekçe uyuşmazlığı ret nedeni. |
+| İnsan | Sıradan düzenleme ile yeni kapsam/modeli ayırmayı destekler; görünüşte küçük bir düzenlemenin gerçek kapsama etkisi ve ret seçeneğinin görünürlüğü ayrıca sınanmalı. | 24 kurgu düzenlemede kapsam genişlemesi sınır vakaları ekle; sessiz genişleme, onaysız kalıcı kayıt veya ek gerekçe/çoklu adım dayatan kişiselleştirmesiz yol ret nedeni. |
+| Üç Merkez | Alternatif göstermekle çağrıyı başlatmayı ayırmayı destekler; yeni yerel istek kendi güvenlik/izin kontrolünü geçmeli. Çözümsüz görüş ayrılığı yapay bir uzlaşıya indirgenmemeli. | 18 kurgu duruşta salt görünüm ve açık yerel seçimden sonra başarısız yetki kontrolünü sınat; otomatik çağrı, yerel doğrulama atlama veya görüş ayrılığını gizleme ret nedeni. |
+| Bağımsız | Eşit görünürlük yeterli değil; gösterim sırası, ilk odak, seçimin başlangıç çabası ve isteğe bağlı alanın ikna edici anlatımı karşılaştırmayı yönlendirebilir. | 30 kurgu görevi dengelenmiş seçenek sırasıyla ölç; düzeltme, süre, hata ve veri çıkışını ayrı tut. Modelsiz yol engeli, fiilî alan zorunluluğu, kontrolsüz sıra veya kurgu kişisel alan çıkışı ret nedeni. |
+
+No human decision, empirical outcome, or closure is claimed.
