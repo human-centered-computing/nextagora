@@ -1,3 +1,3 @@
 # Outcome / Sonuç
 
-**Open.** No round synthesis or final decision yet. Do not open Round 2 until the public round record and synthesis are frozen, approved for the next handoff, and missing coverage is dealt with explicitly.
+**Round 1 discussion record complete** for the two actual participating providers, each with five opening and five peer replies. [Synthesis and unresolved questions](ROUND-REPORT.tr.md). Model views are draft advice and no engineering, research or release approval. Round 2 work requires this exact public record as the prior packet.
