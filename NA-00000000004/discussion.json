@@ -12,6 +12,8 @@
   "decisionAuthority": "human",
   "records": {
     "discussion": "README.md",
-    "rounds": "rands/rand-0001/README.md"
-  }
+    "rounds": "rands/rand-0002/README.md",
+    "previousRound": "rands/rand-0001/README.md"
+  },
+  "activeRound": "rand-0002"
 }

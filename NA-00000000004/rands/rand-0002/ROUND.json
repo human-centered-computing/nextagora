@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "topic": "NA-00000000004",
+  "round": "rand-0002",
+  "status": "open",
+  "previousRound": "rand-0001",
+  "sourceCommit": "faeb430a2ff0177c75f36ef890130f48a6ab7502"
+}
