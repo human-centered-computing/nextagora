@@ -32,3 +32,5 @@ Türkçe yanıt iskeleti: **Tasarım kararı · İşe yaradığı koşul · Risk
 [Ortak paket ve ikinci tura devir](ROUND-PACKET.md) · [Görüşler](VIEWS.md) · [Sonuç](RESOLVE.md)
 
 İnsanlar her turda bir hattı kendileri seçebilir ve yapay zekâ kullanmadan katılabilir. Önceki turun raporu ve paylaşılabilir görüşleri yeni turun girişinde olur; her turda seçiminizi değiştirebilirsiniz. Serbest, bir merkez seçmeden katkı sunmaktır.
+
+**İlk turun sonucu:** [Birinci tur analiz raporu](ROUND-REPORT.tr.md). Rapor ve beş görüş hattı bir sonraki turda aynı sabit sürümden okunur.
