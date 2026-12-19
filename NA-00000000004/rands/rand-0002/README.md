@@ -13,3 +13,5 @@ Her insan önceki görüşleri ve raporu okuyup bu turda istediği tek hattı se
 **Bu tur:** Geçici not ile kalıcı notu ayırma; modelsiz ve yerel seçenekleri karşılaştırma; anlamlı onay ile kolay reddi birlikte tasarlama. Önceki görüşe açıkça yanıt ver, tasarım/kanıt ayrımını ve somut sentetik reddetme ölçütünü koru.
 
 [Görüşler](VIEWS.md) · [Sonuç](RESOLVE.md)
+
+**İkinci tur özeti:** [Beş hatlı analiz raporu](ROUND-REPORT.tr.md). Model görüşleri özetlendi; insan kararı ve katılım açık. Üçüncü tur başlatılmadı.
