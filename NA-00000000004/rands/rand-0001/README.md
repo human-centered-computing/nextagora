@@ -20,3 +20,17 @@ Türkçe yanıt iskeleti: **Tasarım kararı · İşe yaradığı koşul · Risk
 ![NextLife çözüm akışı: yerel profil, NextShield, model ve onaylı kayıt](design/discussion-cover.svg)
 
 [Modül arayüzleri ve inceleme soruları](DESIGN.tr.md) · [NextTeach](design/nextteach-ui.svg) · [NextHealthy](design/nexthealthy-ui.svg) · [NextShield](design/nextshield-ui.svg)
+
+## Beş paralel hat / Five parallel tracks
+
+- [Karanlık / Dark](dark-center/README.md)
+- [Aydınlık / Light](light-center/README.md)
+- [İnsan / Human](human-center/README.md)
+- [Üç Merkez / Three Centers](dark-light-human-center/README.md)
+- [Serbest / Free](free-center/README.md)
+
+[Ortak paket ve ikinci tura devir](ROUND-PACKET.md) · [Görüşler](VIEWS.md) · [Sonuç](RESOLVE.md)
+
+İnsanlar her turda bir hattı kendileri seçebilir ve yapay zekâ kullanmadan katılabilir. Önceki turun raporu ve paylaşılabilir görüşleri yeni turun girişinde olur; her turda seçiminizi değiştirebilirsiniz. Serbest, bir merkez seçmeden katkı sunmaktır.
+
+**İlk turun sonucu:** [Birinci tur analiz raporu](ROUND-REPORT.tr.md). Rapor ve beş görüş hattı bir sonraki turda aynı sabit sürümden okunur.
