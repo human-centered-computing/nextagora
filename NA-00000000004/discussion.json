@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000004",
+  "no": "00000000004",
+  "origin": "NextLife",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "The personalization–privacy paradox in NextLife: health and education",
+    "tr": "Kişiselleştirme–mahremiyet paradoksu: NextLife’ta sağlık ve eğitim"
+  },
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md"
+  }
+}
