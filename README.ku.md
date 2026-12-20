@@ -1,6 +1,8 @@
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 # NextAgora
+
+![Mirov di çemberê de rûniştine; têlên ronî beşdariyên wan girê didin.](NextArchive/2026-12-16/assets/nextagora-open-circle.webp)
 
 NextAgora bi delîl, nîqaş û vekolîna serbixwe ramanan pêş dixe. Beşdariyên mirovan û AI cuda tên tomarkirin; desthilata biryarê li cem mirovên destûrdar dimîne.
 
@@ -12,6 +14,10 @@ NextAgora bi delîl, nîqaş û vekolîna serbixwe ramanan pêş dixe. Beşdariy
 - **NA-00000000004** · [Kesane kirin û taybetî di perwerde û tenduristiyê de](NA-00000000004/README.md)
 - **NA-00000000005** · [Pîvandina sûda mirovan bi NextVote, NextVoice û NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [Peymana hevkariyê ya mirov-navendî](NA-00000000006/README.md)
+
+## Beşdariyan binirxînin, ne navlêkirinan
+
+Niyeta baş dikare zirarê jî bîne. Bipirsin kî sûd werdigire, kî dikare zirar bibîne û delîl çi ne. Ya bi sûd biparêzin lê zirarê rewa nekin; nerazîbûnê tomar bikin.
 
 ## Ji pirsê ber bi delîlê
 

@@ -1,6 +1,8 @@
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 # NextAgora
+
+![İnsanlar bir çemberde oturuyor; ışıklı iplikler katkılarını birbirine bağlıyor.](NextArchive/2026-12-16/assets/nextagora-open-circle.webp)
 
 NextAgora, fikirleri kanıt, tartışma ve bağımsız incelemeyle geliştirir. İnsan ve yapay zekâ katkılarını ayrı kaydeder; karar yetkisi yetkili insanda kalır.
 
@@ -12,6 +14,10 @@ NextAgora, fikirleri kanıt, tartışma ve bağımsız incelemeyle geliştirir. 
 - **NA-00000000004** · [Eğitim ve sağlıkta kişiselleştirme ve mahremiyet](NA-00000000004/README.md)
 - **NA-00000000005** · [NextVote, NextVoice ve NextSupport ile insana faydanın ölçülmesi](NA-00000000005/rands-tr/rand-0001/README.md)
 - **NA-00000000006** · [İnsan Merkezli Birlikte Çalışma Sözleşmesi](NA-00000000006/rands-tr/rand-0001/README.md)
+
+## Etiketleri değil, katkıları değerlendirin
+
+İyi niyetli bir katkı da zarar verebilir. Kimin yararlandığını, kimin zarar görebileceğini ve bunları hangi kanıtların gösterdiğini sorun. Yararlı fikri korurken zararı mazur görmeyin; karşı görüşleri silerek uzlaşı görüntüsü yaratmayın.
 
 ## Sorudan kanıta
 

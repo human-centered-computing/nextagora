@@ -1,6 +1,8 @@
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 # NextAgora
+
+![أناس يجلسون في دائرة، وتصل خيوط مضيئة بين مساهماتهم.](NextArchive/2026-12-16/assets/nextagora-open-circle.webp)
 
 يطوّر NextAgora الأفكار بالأدلة والنقاش والمراجعة المستقلة. ويسجّل مساهمات البشر والذكاء الاصطناعي كلًّا على حدة، وتبقى سلطة القرار لدى الأشخاص المخوّلين.
 
@@ -12,6 +14,10 @@
 - **NA-00000000004** · [التخصيص والخصوصية في التعليم والصحة](NA-00000000004/README.md)
 - **NA-00000000005** · [قياس المنفعة للإنسان عبر NextVote وNextVoice وNextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [اتفاق التعاون المتمحور حول الإنسان](NA-00000000006/README.md)
+
+## قيّم المساهمات لا الأشخاص
+
+قد يسبب العمل حسن النية ضررًا. اسأل من يستفيد، ومن قد يتضرر، وما الأدلة على ذلك. احتفظ بما يفيد دون تبرير الضرر، وسجّل الخلاف بدل ادعاء الإجماع.
 
 ## من السؤال إلى الدليل
 

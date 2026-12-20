@@ -1,6 +1,8 @@
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 # NextAgora
+
+![人们围坐成一圈，发光的丝线将各自的贡献连接起来。](NextArchive/2026-12-16/assets/nextagora-open-circle.webp)
 
 NextAgora 通过证据、讨论和独立审查完善构想。人和人工智能的贡献分别记录；决策权归经授权的人。
 
@@ -12,6 +14,10 @@ NextAgora 通过证据、讨论和独立审查完善构想。人和人工智能�
 - **NA-00000000004** · [教育和健康中的个性化与隐私](NA-00000000004/README.md)
 - **NA-00000000005** · [通过 NextVote、NextVoice 和 NextSupport 衡量人类受益](NA-00000000005/README.md)
 - **NA-00000000006** · [以人为中心的协作协议](NA-00000000006/README.md)
+
+## 评估贡献，不给人贴标签
+
+善意的贡献也可能造成伤害。要问谁得到益处、谁可能受损，以及有哪些证据。保留有益的想法而不为伤害开脱，如实记录分歧而非制造共识。
 
 ## 从问题到证据
 

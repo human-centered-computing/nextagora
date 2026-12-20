@@ -1,6 +1,8 @@
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 # NextAgora
+
+![Personas sentadas en círculo, con hilos luminosos que unen sus aportaciones.](NextArchive/2026-12-16/assets/nextagora-open-circle.webp)
 
 NextAgora desarrolla ideas mediante pruebas, diálogo y revisión independiente. Separa las aportaciones humanas y de IA y conserva la autoridad de decisión en personas autorizadas.
 
@@ -12,6 +14,10 @@ NextAgora desarrolla ideas mediante pruebas, diálogo y revisión independiente.
 - **NA-00000000004** · [Personalización y privacidad en educación y salud](NA-00000000004/README.md)
 - **NA-00000000005** · [Medición del beneficio humano con NextVote, NextVoice y NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [Acuerdo de colaboración centrada en las personas](NA-00000000006/README.md)
+
+## Evaluar aportaciones, no etiquetas
+
+Una aportación bien intencionada puede causar daño. Pregunte quién se beneficia, quién podría resultar perjudicado y qué pruebas lo respaldan. Conserve lo útil sin justificar el daño y registre los desacuerdos.
 
 ## De la pregunta a la evidencia
 

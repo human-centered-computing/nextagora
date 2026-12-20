@@ -1,6 +1,8 @@
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Русский](README.ru.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
 # NextAgora
+
+![Люди сидят в кругу, а светящиеся нити соединяют их вклады.](NextArchive/2026-12-16/assets/nextagora-open-circle.webp)
 
 NextAgora развивает идеи с помощью доказательств, обсуждения и независимой проверки. Вклад людей и ИИ фиксируется отдельно; решение остаётся за уполномоченными людьми.
 
@@ -12,6 +14,10 @@ NextAgora развивает идеи с помощью доказательст
 - **NA-00000000004** · [Персонализация и конфиденциальность в образовании и здравоохранении](NA-00000000004/README.md)
 - **NA-00000000005** · [Оценка пользы для людей с NextVote, NextVoice и NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [Соглашение о человекоцентричном сотрудничестве](NA-00000000006/README.md)
+
+## Оценивайте вклад, а не ярлыки
+
+Доброе намерение не исключает вреда. Спросите, кто получит пользу, кому может быть причинён вред и какие есть доказательства. Сохраняйте полезные идеи, не оправдывая вред, и фиксируйте разногласия.
 
 ## От вопроса к доказательствам
 
