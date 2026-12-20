@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000006",
+  "no": "00000000006",
+  "origin": "NextEthics foundational collaboration agreement",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "Evolving the Human-Centered Collaboration Agreement",
+    "tr": "İnsan Merkezli Birlikte Çalışma Sözleşmesini geliştirmek"
+  },
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md",
+    "turkish": "rands-tr/rand-0001/README.md"
+  },
+  "activeRound": "rand-0001"
+}
