@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "topic": "NA-00000000006",
+  "round": "rand-0001",
+  "status": "open",
+  "mode": "multi-model",
+  "commonInput": "INPUT.md",
+  "prior": null,
+  "participants": [],
+  "providerAttempts": [],
+  "contributions": [],
+  "lanes": {
+    "dark-center": {
+      "status": "no-verified-contribution"
+    },
+    "light-center": {
+      "status": "no-verified-contribution"
+    },
+    "human-center": {
+      "status": "no-verified-contribution"
+    },
+    "dark-light-human-center": {
+      "status": "no-verified-contribution"
+    },
+    "free-center": {
+      "status": "no-verified-contribution"
+    }
+  },
+  "closure": null
+}
