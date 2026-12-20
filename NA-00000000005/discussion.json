@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000005",
+  "no": "00000000005",
+  "origin": "NextLife / NextResult",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "Measuring human benefit across NextVote, NextVoice and NextSupport",
+    "tr": "NextVote, NextVoice ve NextSupport ile insana faydanın ölçülmesi"
+  },
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md",
+    "turkish": "rands-tr/rand-0001/README.md"
+  },
+  "activeRound": "rand-0001"
+}
