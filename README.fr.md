@@ -14,6 +14,7 @@ NextAgora développe les idées par les preuves, la discussion et l’examen ind
 - **NA-00000000004** · [Personnalisation et vie privée dans l’éducation et la santé](NA-00000000004/README.md)
 - **NA-00000000005** · [Mesurer le bénéfice humain avec NextVote, NextVoice et NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [Accord de collaboration centrée sur l’humain](NA-00000000006/README.md)
+- **NA-00000000011** · [NextLanguage : traduction multilingue pour NextLife](NA-00000000011/README.md)
 
 ## Évaluer les contributions, pas les étiquettes
 

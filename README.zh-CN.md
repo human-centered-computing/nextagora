@@ -14,6 +14,7 @@ NextAgora 通过证据、讨论和独立审查完善构想。人和人工智能�
 - **NA-00000000004** · [教育和健康中的个性化与隐私](NA-00000000004/README.md)
 - **NA-00000000005** · [通过 NextVote、NextVoice 和 NextSupport 衡量人类受益](NA-00000000005/README.md)
 - **NA-00000000006** · [以人为中心的协作协议](NA-00000000006/README.md)
+- **NA-00000000011** · [NextLanguage：NextLife 多语言翻译](NA-00000000011/README.md)
 
 ## 评估贡献，不给人贴标签
 

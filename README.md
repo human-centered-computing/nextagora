@@ -14,6 +14,7 @@ NextAgora develops ideas through evidence, discussion and independent review. It
 - **NA-00000000004** · [Personalization and privacy in education and health](NA-00000000004/README.md)
 - **NA-00000000005** · [Measuring human benefit across NextVote, NextVoice and NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [The Human-Centered Collaboration Agreement](NA-00000000006/README.md)
+- **NA-00000000011** · [NextLanguage: multilingual translation for NextLife](NA-00000000011/README.md)
 
 ## Evaluate contributions, not labels
 
