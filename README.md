@@ -15,6 +15,8 @@ NextAgora develops ideas through evidence, discussion and independent review. It
 - **NA-00000000005** · [Measuring human benefit across NextVote, NextVoice and NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [The Human-Centered Collaboration Agreement](NA-00000000006/README.md)
 
+- **NA-00000000007** · [NextLife 1.0: first sign-in and personal data notice](NA-00000000007/README.md)
+
 ## Evaluate contributions, not labels
 
 A well-intended contribution can still cause harm. Ask who benefits, who might be harmed, and what evidence supports both. Keep useful ideas without excusing harm; preserve disagreement rather than manufacturing consensus.

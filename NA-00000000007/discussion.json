@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000007",
+  "no": "00000000007",
+  "origin": "NextEthics HCC-ID-001",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "NextLife 1.0: first sign-in and personal data notice",
+    "tr": "NextLife 1.0: ilk giriş ve kişisel veri bilgilendirmesi"
+  },
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md",
+    "turkish": "rands-tr/rand-0001/README.md"
+  },
+  "activeRound": "rand-0001"
+}
