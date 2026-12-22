@@ -35,11 +35,24 @@ The original MADLAD paper describes 419-language data and a larger MT model trai
 | Docker candidate image built | Yes |
 | Mock API/validation tests | 7/7 |
 | Tokenizer target codes found | 10/10 checked |
-| Full precision download/checksum | In progress; checksum not yet verified |
-| Actual translations / semantic quality / latency / memory | Not measured yet |
+| Full precision download/checksum | Complete; expected SHA256 matched |
+| Actual translations / semantic quality / latency / memory | 14/14 HTTP 200; 13/14 marker checks; semantic failure and wrong Kurdish variety identified |
 | Model superiority / final selection | Not established |
 
 Do not convert expected results into observed figures. Add date, checkpoint, test inputs/outputs (synthetic only), hardware, failures and human review after each run. A successful smoke test does not establish research-grade quality. Prefer fidelity over resource savings; critical meaning changes block acceptance, including errors in negation, authority and personal-data restrictions.
+
+## Observed smoke run at 15:42–15:44 TRT, 22 December 2026
+
+[All 14 synthetic input/output pairs, timings and marker results](NL-E01-2026-12-22-smoke.jsonl). No private texts. Original FP32 checkpoint checksum matched the stated SHA256; runtime used Torch 2.8.0, Transformers 4.57.3, SentencePiece 0.2.1 and protobuf 5.29.5. After Docker address-pool exhaustion (resolved with an explicit isolated subnet) and a missing tokenizer dependency (resolved), container health reported ready. Host loopback port 8216 remained unreachable; measurements used the HTTP API **inside** the isolated container, not a public or host-connected deployment.
+
+- 14/14 HTTP 200; 13/14 simple marker checks. Warm serial latency min 4.460 s, median 9.765 s, max 12.602 s. Docker reported 10.57 GiB RAM after the run; cgroup peak 11,371,495,424 bytes (10.59 GiB), current 11,356,176,384 bytes (10.58 GiB, includes cache). The 32 GiB limit is not the measured need. No concurrent throughput, cold-start benchmark, or total NextLife load measured.
+- **Critical omission:** EN→TR sample 4, “The rule version is 1.0. The person did not approve the request.” became only “Kural sürümü 1.0.” The marker passed despite losing denial of permission. No output-limit error was emitted. Reject for consent/ethics use until independently demonstrated safe.
+- Samples 5 and 12 TR→KU produced Sorani-script/variety output, not the intended Latin-script Kurmanji. Sample 12 marker failed because it used Arabic-Indic digit ٣; this does not establish numerical omission. Sample 6 Kurmanji→EN conveyed the simple sentence; not evidence for reverse-direction support. Current API aliases kmr to ku, and the model uses a target tag rather than a source tag. Neither establishes true dialect-specific translation.
+- Additional preliminary concerns: “explicit permission” became “özel izin”; QR code became “barcode”; German “Entscheidung” became “Seçim.” The English/Arabic withdrawal examples retained version and subsequent-use stop. These are exploratory observations, not bilingual expert ratings or a statistically valid quality score. All independent semantic reviews remain pending.
+
+Decision: technical feasibility proven for this small run only. **Not accepted as the quality model.** Compare 7B/10B and language-pair alternatives using independently reviewed references, explicitly distinguish Kurmanji (kmr_Latn) and Sorani (ckb_Arab) in [FLORES+](https://huggingface.co/datasets/openlanguagedata/flores_plus/blob/main/README.md); test multi-sentence omission and negation, exact numbers normalized across scripts, glossary and sentence-level strategy vs intact context. Do not silently claim Kurmanji support through the generic tag. Test every candidate on the same corpus and report failures. No external requests, production activation or model selection implied.
+
+Reproduction: in the NextLanguage checkout with the verified local container healthy, run `docker compose exec -T -e NEXTLANGUAGE_TEST_URL=http://127.0.0.1:8080 api python - < benchmark.py`. Preserve earlier startup and host-loopback failure logs locally.
 
 ## Article handoff
 
