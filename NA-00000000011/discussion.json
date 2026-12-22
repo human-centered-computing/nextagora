@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000011",
+  "no": "00000000011",
+  "origin": "NextLanguage NL-E01 experimental design",
+  "defaultLanguage": "en",
+  "title": {"en": "NextLanguage: multilingual translation for NextLife", "tr": "NextLanguage: NextLife için çok dilli çeviri"},
+  "discussionStatus": "open",
+  "decisionAuthority": "human",
+  "records": {"discussion":"README.md","rounds":"rands/rand-0001/README.md","turkish":"rands-tr/rand-0001/README.md"},
+  "activeRound":"rand-0001"
+}

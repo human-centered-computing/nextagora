@@ -14,6 +14,7 @@ NextAgora bi delîl, nîqaş û vekolîna serbixwe ramanan pêş dixe. Beşdariy
 - **NA-00000000004** · [Kesane kirin û taybetî di perwerde û tenduristiyê de](NA-00000000004/README.md)
 - **NA-00000000005** · [Pîvandina sûda mirovan bi NextVote, NextVoice û NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [Peymana hevkariyê ya mirov-navendî](NA-00000000006/README.md)
+- **NA-00000000011** · [NextLanguage: wergera pirzimanî ji bo NextLife](NA-00000000011/README.md)
 
 ## Beşdariyan binirxînin, ne navlêkirinan
 
