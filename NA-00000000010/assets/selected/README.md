@@ -16,3 +16,5 @@ The final selected symbol is the Round 8 HumanAI color synthesis of Rising Court
 - [Round 8 candidate comparison](Color-Comparison.png)
 
 Archive all earlier candidates separately; visual identity selection is not necessarily a legal trademark registration or website publication.
+
+[Approved 5 × 1 m headquarters sign, 22 December 2026](signage/README.md).
