@@ -15,6 +15,8 @@ NextAgora, fikirleri kanıt, tartışma ve bağımsız incelemeyle geliştirir. 
 - **NA-00000000005** · [NextVote, NextVoice ve NextSupport ile insana faydanın ölçülmesi](NA-00000000005/rands-tr/rand-0001/README.md)
 - **NA-00000000006** · [İnsan Merkezli Birlikte Çalışma Sözleşmesi](NA-00000000006/rands-tr/rand-0001/README.md)
 
+- **NA-00000000007** · [NextLife 1.0: ilk giriş ve kişisel veri bilgilendirmesi](NA-00000000007/rands-tr/rand-0001/README.md)
+
 ## Etiketleri değil, katkıları değerlendirin
 
 İyi niyetli bir katkı da zarar verebilir. Kimin yararlandığını, kimin zarar görebileceğini ve bunları hangi kanıtların gösterdiğini sorun. Yararlı fikri korurken zararı mazur görmeyin; karşı görüşleri silerek uzlaşı görüntüsü yaratmayın.
