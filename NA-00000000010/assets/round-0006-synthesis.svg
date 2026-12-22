@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="512" height="512" role="img" aria-label="Genişleyen Meydan – Açık Katılım">
+  <circle cx="128" cy="102" r="21" fill="#C85A32"/>
+  <g fill="none" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 38 C42 84 48 110 98 155" stroke="#2B6E5B"/>
+    <path d="M156 31 C211 78 205 108 158 155" stroke="#222930"/>
+    <path d="M22 147 C72 204 99 230 128 229 C166 228 201 184 234 140" stroke="#DF9A28"/>
+  </g>
+</svg>

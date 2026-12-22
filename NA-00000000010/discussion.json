@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "NA-00000000010",
+  "no": "00000000010",
+  "origin": "Human-Centered Transformation shared visual identity",
+  "defaultLanguage": "en",
+  "title": {
+    "en": "The Symbol of Tomorrow: Human-Centered Transformation",
+    "tr": "Geleceğin Simgesi: İnsan Merkezli Dönüşüm",
+    "de": "Das Symbol von morgen: Menschenzentrierte Transformation"
+  },
+  "discussionStatus": "decided",
+  "decisionAuthority": "human",
+  "activeRound": "rand-0008",
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0001/README.md",
+    "turkish": "rands-tr/rand-0001/README.md",
+    "german": "rands-de/rand-0001/README.md",
+    "round2": "rands/rand-0002/README.md",
+    "round2Turkish": "rands-tr/rand-0002/README.md",
+    "round2German": "rands-de/rand-0002/README.md",
+    "round3": "rands/rand-0003/README.md",
+    "round3Turkish": "rands-tr/rand-0003/README.md",
+    "round3German": "rands-de/rand-0003/README.md",
+    "round4": "rands/rand-0004/README.md",
+    "round4Turkish": "rands-tr/rand-0004/README.md",
+    "round5": "rands/rand-0005/README.md",
+    "round5Turkish": "rands-tr/rand-0005/README.md",
+    "round6": "rands/rand-0006/README.md",
+    "round6Turkish": "rands-tr/rand-0006/README.md",
+    "round7": "rands/rand-0007/README.md",
+    "round7Turkish": "rands-tr/rand-0007/README.md",
+    "round7German": "rands-de/rand-0007/README.md",
+    "round8": "rands/rand-0008/README.md",
+    "round8Turkish": "rands-tr/rand-0008/README.md",
+    "round8German": "rands-de/rand-0008/README.md"
+  },
+  "roundArtifacts": [
+    "logo",
+    "meaning",
+    "five-perspective-report"
+  ],
+  "externalProviderResponses": "Round 8 independent Gemini and Claude color proposals received; historical round 2 Gemini cross-critique pending",
+  "humanPreference": "Human explicitly selected the Round 8 HumanAI synthesis on 2026-12-22",
+  "decision": {
+    "date": "2026-12-22",
+    "selected": "assets/selected/Human-Centered-Transformation-Logo.svg",
+    "rationale": "User selected after the Round 8 color comparison; shared identity for human-center.org and human-center.tr",
+    "authority": "human",
+    "websiteDeployment": "not performed",
+    "trademarkClearance": "not verified"
+  }
+}

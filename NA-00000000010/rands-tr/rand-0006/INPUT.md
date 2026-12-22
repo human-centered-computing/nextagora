@@ -1,0 +1,2 @@
+# Geliştirme 3/3 — Genel tur 6
+Her iki gerçek SVG gönderildi: [A Açık Ufuk](../../assets/round-0005-synthesis.svg) ve [B 45° Açık Avlu](../../assets/round-0004-gemini-right45.svg). Beş açı, en iyi yönleri koruyan son kendi SVG tasarımı, anlamı ve sürmekte olan itirazı. İnsan B yönünü görmek istedi ama nihai seçim yapmadı. Dört sade öğe, renkler, yuvarlatılmış uçlar, insan onuru, yerelden dünyaya ortak katılım. İnsan ve teknik test ayrımı, marka benzerliği doğrulanmadı.

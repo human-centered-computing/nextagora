@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="na-v2-title na-v2-desc">
+  <title id="na-v2-title">NextAgora — Genişleyen Meydan V2 (Açık Avlu)</title>
+  <desc id="na-v2-desc">Açık alanda duran kiremit renkli insan noktası ve onun çevresinde farklı merkezlerden dışa doğru kademeli açılan üç yumuşak köşeli teras.</desc>
+  <circle cx="105" cy="108" r="21" fill="#C85A32" />
+  <path d="M39 84 V130 A40 40 0 0 0 79 170 H127" fill="none" stroke="#2B6E5B" stroke-width="18" stroke-linecap="round" />
+  <path d="M73 40 H125 A46 46 0 0 1 171 86 V136" fill="none" stroke="#222930" stroke-width="18" stroke-linecap="round" />
+  <path d="M51 216 H165 A52 52 0 0 0 217 164 V68" fill="none" stroke="#DF9A28" stroke-width="18" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,2 @@
+# Genişleyen Meydan geliştirme — 1/3 (genel tur 4)
+İnsan katılımcı tasarımı beğendi, üç yeni iyileştirme turu istedi. İki dış model aynı [gerçek başlangıç SVG'sini](../../assets/gemini-expanded-refinement.svg) aldı. Beş açı (Aydınlık, Karanlık, İnsan, merkezsiz, teknik), en güçlü itiraz, kendi geliştirilmiş logo SVG'si, anlamı ve sınama önerisi. İnsanın amaç ve ölçüt oluşu, yerelden dünyaya büyüme, açık katılım, özgür irade. Yörünge, otorite ve Wi-Fi çağrışımlarını azalt. Her turda yeni aday ve açıklama raporu; son karar insanın.

@@ -1,0 +1,2 @@
+# Geliştirme 2/3 — Genel tur 5
+Önceki turdaki iki öneri yumuşak köşeli, eşit ağırlıklı teras idi. Ortak [Açık Akış sentezi](../../assets/round-0004-synthesis.svg) beğenilen akışı koruyarak eşit ağırlıklı, kaydırılmış yay merkezleri denedi. İki model birbirlerinin fikirlerini beş açıdan eleştirecek, özgün üç akıcı katmanla dört öğeli kendi SVG tasarımlarını geliştirecek. İnsan isteğiyle beğenilen V1.1'in saat yönünde 45° çevrilmiş örneği ayrı kayıtta. Karar yetkisi insan.

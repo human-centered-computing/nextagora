@@ -1,0 +1,2 @@
+# Tur 3 — Örneksiz özgür tasarım
+Sadece anlam: geleceğin insan merkezli dönüşümü; insan teknolojinin aracı değil amacı ve ölçütü, insan onuru ve özgür irade, farklı insanlar birlikte dünyayı dönüştürüyor, yerelden dünyaya açık katılım ve sürekli gelişim. Önceki logo, şekil, renk veya rakip örnek verilmedi. Her yapay zekâ kendi logosunu özgür tasarlasın, adı ve anlamını, beş bakıştan değerlendirme ve en ciddi itirazı versin. Nihai karar insanın. Bu, örnekli turdan ayrı deneysel tasarım koşuludur.

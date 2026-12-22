@@ -1,0 +1,2 @@
+# Geliştirme 4/4 — Genel tur 7
+Kullanıcı özellikle [Gemini Açık Avlu'nun 45° saat yönünde döndürülmüş SVG'sini](../../assets/round-0004-gemini-right45.svg) geliştirip dördüncü tura koymayı istedi. Başka adaylara geçilmez. Dört öğe: insan, iki açık yumuşak köşe, geniş alt ortak zemin. Duruş, anlam, optik denge, açık katılım ve küçük boyutta kullanım. Beş açı; her sağlayıcı kendi SVG'si, anlamı, güçlü yanı ve itirazını sunar; yeni sentez ve rapor. Kullanıcı nihai logo ilan etmedi.

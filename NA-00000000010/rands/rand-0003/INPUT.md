@@ -1,0 +1,2 @@
+# Round 3 — Unanchored independent creation
+Meaning only: future human-centered transformation, people as the purpose and measure of technology rather than its instruments, dignity and agency, diverse people transforming the world together, open local-to-global participation, continuous development. No previous logo, shape, color or peer example is supplied. Each AI designs its own symbol, gives name and meaning, five perspectives and its strongest objection. Final human decision. This is a separate unanchored design condition.

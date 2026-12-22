@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="na-title na-desc">
+  <title id="na-title">NextAgora — Genişleyen Meydan</title>
+  <desc id="na-desc">Merkezde insanı temsil eden sıcak kiremit rengi bir çekirdek ve onun etrafında yerelden dünyaya doğru kademeli olarak açılan üç farklı yarıçaplı açık yay.</desc>
+  <g transform="translate(3, -14)">
+    <circle cx="128" cy="128" r="22" fill="#C85A32" />
+    <path d="M 91.23 164.77 A 52 52 0 0 1 141.46 77.77" fill="none" stroke="#2B6E5B" stroke-width="16" stroke-linecap="round" />
+    <path d="M 114.11 49.22 A 80 80 0 0 1 179.42 189.28" fill="none" stroke="#222930" stroke-width="16" stroke-linecap="round" />
+    <path d="M 225.88 173.64 A 108 108 0 0 1 23.68 155.95" fill="none" stroke="#DF9A28" stroke-width="16" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,2 @@
+# Expanding Square refinement 1/3 (overall round 4)
+The user preferred this design and requested three further refinement rounds. Both external models received the same [actual starting SVG](../../assets/gemini-expanded-refinement.svg). Five lenses (Light, Dark, Human, unframed, technical), strongest objection, own revised safe SVG mark and meaning, proposed test. Human as purpose/measure, local-to-global development, open participation, agency. Reduce orbit, authority and Wi-Fi associations. New synthesis and report each round; human decision.

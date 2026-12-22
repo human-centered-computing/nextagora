@@ -1,0 +1,2 @@
+# Round 8 — color brief
+Keep the current Rising Courtyard geometry. The user wants distinct, vivid pastel red, green, blue above and matching pastel gold below; earlier dusty and extremely pale palettes were unsatisfactory. Ask Gemini and Claude independently about human-centered meaning, RGB symbolism, harmony, accessibility and timelessness; four exact hex values and test limitations. Human decision authority.

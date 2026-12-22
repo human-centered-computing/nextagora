@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="600" height="600" role="img" aria-label="Açık Meydan">
+  <rect width="200" height="200" fill="#FAF7F1"/>
+  <g fill="none" stroke="#1F2A44" stroke-width="20" stroke-linejoin="miter">
+    <path d="M40 88V80A40 40 0 0 1 80 40H88"/>
+    <path d="M112 40H160V88"/>
+    <path d="M40 112V132L68 160H88"/>
+  </g>
+  <circle cx="100" cy="100" r="20" fill="#C4521E"/>
+</svg>
