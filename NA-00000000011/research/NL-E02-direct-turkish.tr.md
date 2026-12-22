@@ -25,3 +25,16 @@ E02-A: E01'deki aynı 14 sentetik metin ve hedef dili her sohbet modeline sabit 
 
 ## 4. Makale yönü
 “Doğrudan Türkçe Dil Modeli Kullanımı ve Çeviri Arayüzlerinin Karşılaştırılması: İnsan Merkezli Yapay Zekâ İçin Tekrarlanabilir Bir Değerlendirme”. İngilizce başlık: “Direct Turkish Language Modeling versus Translation Interfaces: A Reproducible Evaluation for Human-Centered AI”. Yöntem: eşleştirilmiş halka açık ve sentetik görevler, bağımsız iki dilli inceleme, hataların türlere ayrılması, kaynak/maliyet. Sonuçlar gerçek deney tamamlanana kadar beklemede.
+
+## 5. Model avantaj/dezavantajları ve kullanım lisansları (ön karşılaştırma)
+| Model | Lisans ve kullanım | Güçlü taraf | Sınırlama |
+|---|---|---|---|
+| GPT-OSS 20B | Apache-2.0, kullanım/uyarlama/yeniden dağıtım, bildirimleri koru; [üretici kartı](https://openai.com/index/gpt-oss-model-card/) | Az aktif parametreli MoE; muhakeme, araç desteği, yerel kullanım | Türkçe/Kurmancî yayımlanan 14 dil ölçümünde yok; eğitim veri kümesi tamamen açık değil. |
+| GPT-OSS 120B | Aynı | Daha güçlü muhakeme | Bellek ve hesaplama maliyeti yüksek, Mac CPU kıyasında ilk aşamada yok. |
+| Qwen3.5 9B | [Apache-2.0](https://huggingface.co/Qwen/Qwen3.5-9B), ticari kullanım ve türev mümkün; bildirimleri koru | Çok dilli geniş kapsama, küçük/orta boyut, görsel ve metin görevleri | Dil ve lehçe başına gerçek kalite farklı; tüm eğitim verisi açık değil. |
+| DeepSeek-R1-Distill-Qwen-14B | [MIT](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B) ve temel Qwen lisans bildirimleri | Alternatif senaryo ve muhakeme, Qwen kökeni | Uzun muhakeme CPU süresini artırabilir; eğitimin tamamı ve Türkçe kalitesi ayrı denetim gerektirir. |
+| Apertus-8B-Instruct-2509 | [Apache-2.0](https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509), uyarlama ve dağıtım mümkün | Swiss AI Initiative açık veri/eğitim belgeleri ve çok dilli yaklaşımı; veri kökeni denetiminde öne çıkar | Cevap kanıtını garanti etmez; Türkçe, Kurmancî, araç ve muhakeme testi gerekli. Resmî uyumlu ağırlık sürümü bulunarak eklenmeli, topluluk dönüşümü ayrı etiketlenmeli. |
+| Bilge 9B | [bilge-community-1.0](https://www.bilge.gov.tr/lisans/), Apache-2.0 tabanı + ek koşullar, adlandırma ve görünür Bilge bildirimi; indirme sırasında kabul gerekir | Türkçeye öncelik veren özgün temel eğitim, yerel altyapı | Sohbet uyarlaması gerekebilir; standart Apache-2.0 değil, kabul ve koşulların kontrolü gerekli. |
+| Bilge 27B Translate | Gemma kullanım şartları + Bilge ek şartları, görünür kaynak bildirimi | Türkçe-İngilizce özel model | 80 GB BF16 GPU alt sınırı; ek çeviri maliyeti kararla durduruldu. |
+
+Yerel test: 22 Aralık 16.17 TSİ, ilk üç genel modelin Ollama CPU deneyi başlatıldı; sürüm etiketi ve indirilen gerçek digest, quantization, çalışma koşulları ve çıktılar kaydedilecek. Paketlerin açılışı/indirmesi sürüyor, başarı sonucu yok. MXFP4 (GPT-OSS) ve Q4_K_M (Qwen/DeepSeek) farklı kuantizasyonlar; aynı koşullu karşılaştırmada açıkça belirtilecek, özgün FP32 MADLAD ile kaynak hassasiyetleri özdeş değil. İlk tur 14 çeviri + 12 doğrudan sentetik Türkçe görev (her aday aynı); üç tekrarlı akademik genişletme sonraki aşamadır.
