@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Açık Mihver">
+  <path d="M 54.25 83.45 A 36 36 0 0 1 30 16.82" fill="none" stroke="#142B4F" stroke-width="8" stroke-linecap="round" />
+  <path d="M 51.4 9.15 A 39 39 0 0 1 75.58 75.58" fill="none" stroke="#149A9A" stroke-width="8" stroke-linecap="round" />
+  <circle cx="48" cy="35" r="6" fill="#E09118" />
+  <path d="M 36 58 A 14 14 0 0 1 60 58" fill="none" stroke="#E09118" stroke-width="7" stroke-linecap="round" />
+</svg>

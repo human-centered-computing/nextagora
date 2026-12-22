@@ -1,0 +1,2 @@
+# Runde 3 – Eigenständige Gestaltung ohne Vorlage
+Nur Bedeutung: zukunftsorientierte menschenzentrierte Transformation, Mensch als Zweck und Maßstab der Technik, Würde und Freiheit, gemeinsame Transformation, offene Beteiligung vom Lokalen zur Welt, ständige Entwicklung. Keine früheren Logos, Formen oder Farben vorgegeben. Jede KI entwirft ein eigenes Zeichen, Name und Bedeutung, fünf Perspektiven, stärkster Einwand. Entscheidung durch den Menschen.

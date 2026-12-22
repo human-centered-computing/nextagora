@@ -1,0 +1,2 @@
+# Refinement 3/3 — Overall round 6
+Both models received actual [A Open Horizon](../../assets/round-0005-synthesis.svg) and [B 45° Open Courtyard](../../assets/round-0004-gemini-right45.svg) SVGs. Compare five lenses, design one final own SVG candidate preserving meaning, explain objection and test limitations. User requested B orientation, not final selection. Four elements, rounded ends, dignity, agency, local-to-global participation. No human study or trademark clearance.

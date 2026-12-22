@@ -1,0 +1,4 @@
+# Round 1 design task
+Propose one shared language-independent mark for the worldwide movement and Turkish association. The person remains at the center as the world transforms. Local experience reaches global knowledge; dignity, inclusion and openness. Navy, teal, amber, rounded tips, no text, political or national marks. Avoid clutter and dependence on color.
+
+Return **logo image or self-contained SVG + name + meaning + strength + strongest objection + proposed test**. Five lenses: Light, Dark, Human, unframed, technical/practical. Submit separate first opinions and challenge the strongest objections; synthesize one new logo and explanation per round while preserving dissent and originals. Human final decision. Attribute external providers only when actual responses are received; same-model roles are not independent external review.

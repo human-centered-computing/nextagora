@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="na-v3-title na-v3-desc">
+  <title id="na-v3-title">NextAgora — Genişleyen Meydan V3 (Açık Akış)</title>
+  <desc id="na-v3-desc">Merkezden hafif sola kaymış kiremit rengi nokta ve farklı merkezlerden yerelden küresele doğru genişleyen üç akıcı, yuvarlak uçlu yay.</desc>
+  <circle cx="108" cy="122" r="20" fill="#C85A32" />
+  <path d="M71.47 171.50 A68 68 0 0 1 100.99 61.33" fill="none" stroke="#2B6E5B" stroke-width="16" stroke-linecap="round" />
+  <path d="M128.06 33.45 A116 116 0 0 1 216 146" fill="none" stroke="#222930" stroke-width="16" stroke-linecap="round" />
+  <path d="M229.06 184.90 A160 160 0 0 1 32.53 198.65" fill="none" stroke="#DF9A28" stroke-width="16" stroke-linecap="round" />
+</svg>

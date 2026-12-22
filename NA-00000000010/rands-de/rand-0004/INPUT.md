@@ -1,0 +1,2 @@
+# Weiterentwicklung 1/3 (Runde 4)
+Nutzer bevorzugte das Zeichen. Beide Modelle erhielten [identisches SVG](../../assets/gemini-expanded-refinement.svg). Fünf Perspektiven, stärkster Einwand, eigener SVG-Entwurf, Bedeutung, Prüfidee. Mensch als Zweck und Maßstab, Wachstum vom Lokalen zur Welt, offene Beteiligung und Freiheit. Risiko der Umlaufbahn/WLAN/Autorität reduzieren. Jede Runde: Synthese und Bericht; menschliche Entscheidung.

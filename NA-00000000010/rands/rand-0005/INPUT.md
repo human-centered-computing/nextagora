@@ -1,0 +1,2 @@
+# Refinement 2/3 – Overall round 5
+Prior rounded terrace concepts risk maze/frame imagery. Shared [Open Flow synthesis](../../assets/round-0004-synthesis.svg) tests equal weight and offset centers preserving the fluid emblem. Both AI providers compare peer concepts through five lenses and offer own revised four-element flowing SVG, retaining palette and rounded ends. User's 45° clockwise orientation is recorded separately. Human decision authority.

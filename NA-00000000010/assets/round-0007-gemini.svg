@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="na-v4-title na-v4-desc">
+  <title id="na-v4-title">NextAgora — Açık Avlu V4 (Yükselen Eşik)</title>
+  <desc id="na-v4-desc">Geniş ve yukarı açık bir avlunun odağında kiremit rengi insan noktası, sol yerelden sağ ortak yapıya kademeli büyüyen iki yuvarlak köşe ve altta sağa doğru hafif yükselen geniş safran V formlu ortak zemin.</desc>
+  <g transform="translate(-4 3) rotate(45 128 128)">
+    <circle cx="105" cy="103" r="22" fill="#C85A32" />
+    <path d="M48 98 V128 A38 38 0 0 0 86 166 H128" fill="none" stroke="#2B6E5B" stroke-width="18" stroke-linecap="round" />
+    <path d="M76 40 H118 A46 46 0 0 1 164 86 V136" fill="none" stroke="#222930" stroke-width="18" stroke-linecap="round" />
+    <path d="M74 210 H154 A54 54 0 0 0 208 156 V58" fill="none" stroke="#DF9A28" stroke-width="18" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,2 @@
+# Refinement 4/4 — Overall round 7
+User requested specifically [Gemini Open Courtyard, 45° clockwise](../../assets/round-0004-gemini-right45.svg) be developed in a fourth further round. Do not switch designs. Four elements: human, two open rounded corners, broad lower shared ground; posture, meaning, optical balance, participation, small sizes. Five lenses; each provider gives own SVG, meaning, strength and objection; synthesis and report. No final selection.

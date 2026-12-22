@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Living Weave">
+  <g fill="none" stroke-width="9" stroke-linecap="round">
+    <path stroke="#142B46" d="M23 77C8 48 28 22 55 22c22 0 38 15 38 35 0 14-7 25-17 32"/>
+    <path stroke="#007C78" d="M97 43c15 29-5 55-32 55-22 0-38-15-38-35 0-14 7-25 17-32"/>
+  </g>
+  <circle cx="60" cy="60" r="10" fill="#C87910"/>
+</svg>
