@@ -57,3 +57,5 @@ Yeniden üretim: doğrulanmış yerel konteyner sağlıklıyken NextLanguage diz
 ## NextArticle'a geçiş
 
 Her deney için NextAgora tartışması ve doğrulanabilir sonuç raporu; tartışma protokolü olgunlaştığında sonuçlar, karşı görüşler ve sınırlar ile ayrı NextArticle makalesi. NH-001 üç merkez araştırması ile çapraz referans, aynı bulguyu iki kez özgün sonuç diye sunmamak. Bağımsız bilimsel inceleme ve yayın ayrı.
+
+22 Dec 2026: [NL-E02 direct Turkish comparison](NL-E02-direct-turkish.md) · [Türkçe](NL-E02-direct-turkish.tr.md) · [public reproducibility evidence](https://github.com/human-centered-computing/nextevidence-public/blob/775638ab43e778c5a54369a9c6f53e7741312a54/NextAgora/NA-00000000011/NL-E01/README.md). Translation infrastructure and further spending paused by human decision.

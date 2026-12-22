@@ -57,3 +57,5 @@ Reproduction: in the NextLanguage checkout with the verified local container hea
 ## Article handoff
 
 First discuss NL-E01 in NextAgora, amend protocol, lock versions and run comparisons; archive evidence, negative results and dissent. Then prepare a separate NextArticle manuscript for this experiment series, cross-reference NH-001 multilingual ablation without duplicating claims. Clearly distinguish pilot evidence, peer review and publication. No automatic scientific acceptance.
+
+22 Dec 2026: [NL-E02 direct Turkish comparison](NL-E02-direct-turkish.md) · [Türkçe](NL-E02-direct-turkish.tr.md) · [public reproducibility evidence](https://github.com/human-centered-computing/nextevidence-public/blob/775638ab43e778c5a54369a9c6f53e7741312a54/NextAgora/NA-00000000011/NL-E01/README.md). Translation infrastructure and further spending paused by human decision.

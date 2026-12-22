@@ -4,9 +4,16 @@
   "no": "00000000011",
   "origin": "NextLanguage NL-E01 experimental design",
   "defaultLanguage": "en",
-  "title": {"en": "NextLanguage: multilingual translation for NextLife", "tr": "NextLanguage: NextLife için çok dilli çeviri"},
+  "title": {
+    "en": "NextLanguage: multilingual translation for NextLife",
+    "tr": "NextLanguage: NextLife için çok dilli çeviri"
+  },
   "discussionStatus": "open",
   "decisionAuthority": "human",
-  "records": {"discussion":"README.md","rounds":"rands/rand-0001/README.md","turkish":"rands-tr/rand-0001/README.md"},
-  "activeRound":"rand-0001"
+  "records": {
+    "discussion": "README.md",
+    "rounds": "rands/rand-0002/README.md",
+    "turkish": "rands-tr/rand-0002/README.md"
+  },
+  "activeRound": "rand-0002"
 }
