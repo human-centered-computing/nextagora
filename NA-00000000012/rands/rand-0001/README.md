@@ -8,4 +8,4 @@
 - [Three Centers Together / Üç Merkez Birlikte](dark-light-human-center/README.md)
 - [Free / As Oneself · Serbest / Merkezsiz](free-center/README.md)
 
-Human design owner opens first in the [unassigned ledger](unassigned/README.md); then genuine external Gemini and Claude consultations and three separate internal reviews. [Working synthesis](RESOLVE.md) preserves dissent and distinguishes requirements from measured evidence. Formal five-track closure is not claimed.
+Human design owner opens first in the [unassigned ledger](unassigned/README.md); then genuine external Gemini and Claude consultations and three separate internal reviews. [Working synthesis](RESOLVE.md) preserves dissent and distinguishes requirements from measured evidence. The [actual Gemini reciprocal review](evidence/reference/gemini-reciprocal-review.md) is now linked as additional evidence, followed by the [human designer-mode direction](evidence/reference/human-designer-followup.md). Formal five-track closure is not claimed.
