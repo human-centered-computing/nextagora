@@ -14,6 +14,7 @@ NextAgora, fikirleri kanıt, tartışma ve bağımsız incelemeyle geliştirir. 
 - **NA-00000000004** · [Eğitim ve sağlıkta kişiselleştirme ve mahremiyet](NA-00000000004/README.md)
 - **NA-00000000005** · [NextVote, NextVoice ve NextSupport ile insana faydanın ölçülmesi](NA-00000000005/rands-tr/rand-0001/README.md)
 - **NA-00000000006** · [İnsan Merkezli Birlikte Çalışma Sözleşmesi](NA-00000000006/rands-tr/rand-0001/README.md)
+- **NA-00000000012** · [KidsWorld — nasıl bir oyun yazacağız, nasıl yapacağız?](NA-00000000012/rands-tr/rand-0001/README.md)
 
 ## Etiketleri değil, katkıları değerlendirin
 

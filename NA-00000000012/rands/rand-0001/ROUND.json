@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "topic": "NA-00000000012",
+  "round": "rand-0001",
+  "status": "open",
+  "mode": "multi-model",
+  "commonInput": "INPUT.md",
+  "prior": null,
+  "participants": [
+    {
+      "id": "human-design-owner",
+      "role": "human",
+      "attribution": "Human design owner; public-safe paraphrase"
+    },
+    {
+      "id": "gemini-web",
+      "role": "ai",
+      "attribution": "Observed external review",
+      "provider": "google-gemini",
+      "model": "Web UI serving model unverified"
+    },
+    {
+      "id": "biology-reviewer",
+      "role": "ai",
+      "attribution": "Internal AI biology review, separately gathered",
+      "provider": "internal-ai",
+      "model": "Internal specialist instance; exact model not established"
+    },
+    {
+      "id": "architecture-reviewer",
+      "role": "ai",
+      "attribution": "Internal AI architecture review, separately gathered",
+      "provider": "internal-ai",
+      "model": "Internal specialist instance; exact model not established"
+    },
+    {
+      "id": "ux-reviewer",
+      "role": "ai",
+      "attribution": "Internal AI ux review, separately gathered",
+      "provider": "internal-ai",
+      "model": "Internal specialist instance; exact model not established"
+    },
+    {
+      "id": "claude-web",
+      "role": "ai",
+      "attribution": "Observed genuine external counter-review relayed by assigned assistant",
+      "provider": "anthropic-claude",
+      "model": "UI displayed Sonnet 5.6 Orta; serving revision unverified"
+    }
+  ],
+  "providerAttempts": [],
+  "contributions": [
+    {
+      "id": "human-opening",
+      "participant": "human-design-owner",
+      "lane": null,
+      "selection": "not-recorded",
+      "selectionReason": "No verified participation-track choice; retrospective archive",
+      "file": "unassigned/human-opening.md",
+      "phase": "opening",
+      "recordedAt": "2027-01-01T22:12:44Z",
+      "inputSha256": "7dc004587668b5b278439d2b71ac5a563624bdfeeebe724086492d57cc649d3a"
+    },
+    {
+      "id": "gemini-review",
+      "participant": "gemini-web",
+      "lane": null,
+      "selection": "not-recorded",
+      "selectionReason": "No verified participation-track choice; retrospective archive",
+      "file": "unassigned/gemini-review.md",
+      "phase": "opening",
+      "recordedAt": "2027-01-01T22:12:44Z",
+      "inputSha256": "7dc004587668b5b278439d2b71ac5a563624bdfeeebe724086492d57cc649d3a",
+      "provenance": "unassigned/gemini-review.md; observed external temporary-chat response; no durable share URL"
+    },
+    {
+      "id": "biology-review",
+      "participant": "biology-reviewer",
+      "lane": null,
+      "selection": "not-recorded",
+      "selectionReason": "No verified participation-track choice; retrospective archive",
+      "file": "unassigned/biology-review.md",
+      "phase": "opening",
+      "recordedAt": "2027-01-01T22:12:44Z",
+      "inputSha256": "7dc004587668b5b278439d2b71ac5a563624bdfeeebe724086492d57cc649d3a",
+      "provenance": "unassigned/biology-review.md; separately relayed internal reviewer summary"
+    },
+    {
+      "id": "architecture-review",
+      "participant": "architecture-reviewer",
+      "lane": null,
+      "selection": "not-recorded",
+      "selectionReason": "No verified participation-track choice; retrospective archive",
+      "file": "unassigned/architecture-review.md",
+      "phase": "opening",
+      "recordedAt": "2027-01-01T22:12:44Z",
+      "inputSha256": "7dc004587668b5b278439d2b71ac5a563624bdfeeebe724086492d57cc649d3a",
+      "provenance": "unassigned/architecture-review.md; separately relayed internal reviewer summary"
+    },
+    {
+      "id": "ux-review",
+      "participant": "ux-reviewer",
+      "lane": null,
+      "selection": "not-recorded",
+      "selectionReason": "No verified participation-track choice; retrospective archive",
+      "file": "unassigned/ux-review.md",
+      "phase": "opening",
+      "recordedAt": "2027-01-01T22:12:44Z",
+      "inputSha256": "7dc004587668b5b278439d2b71ac5a563624bdfeeebe724086492d57cc649d3a",
+      "provenance": "unassigned/ux-review.md; separately relayed internal reviewer summary"
+    },
+    {
+      "id": "claude-counter-review",
+      "participant": "claude-web",
+      "lane": null,
+      "selection": "not-recorded",
+      "selectionReason": "No verified participation-track choice; bounded actual counter-review",
+      "file": "unassigned/claude-counter-review.md",
+      "phase": "reply",
+      "replyTo": "gemini-review",
+      "recordedAt": "2027-01-01T22:13:21Z",
+      "inputSha256": "7dc004587668b5b278439d2b71ac5a563624bdfeeebe724086492d57cc649d3a",
+      "provenance": "unassigned/claude-counter-review.md; genuine external completed reply observed by separate assistant, relayed; no private URL"
+    }
+  ],
+  "lanes": {
+    "dark-center": {
+      "status": "no-verified-contribution"
+    },
+    "light-center": {
+      "status": "no-verified-contribution"
+    },
+    "human-center": {
+      "status": "no-verified-contribution"
+    },
+    "dark-light-human-center": {
+      "status": "no-verified-contribution"
+    },
+    "free-center": {
+      "status": "no-verified-contribution"
+    }
+  },
+  "closure": null
+}
