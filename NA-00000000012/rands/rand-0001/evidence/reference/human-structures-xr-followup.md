@@ -1,0 +1,10 @@
+# Human design-owner follow-up · architecture objects and optional 2D headset view
+
+**Provenance:** Subsequent explicit design-owner directions relayed by the coordinating assistant after the Human designer-mode decision; public-safe paraphrase. Earlier human opening and AI reviews remain unchanged.
+
+- **Architecture in the Human studio:** create/place scene-bound, child-friendly virtual structures such as a bridge, shelter and treehouse in addition to art, story and music. Preserve drafts and scene coordinates across role switches. A decorative structure does not automatically become traversable, load-bearing or biologically suitable. Enable virtual collision, accessibility and ecosystem effects only after defined tests. No real-world construction instructions or automatic sharing.
+- **Future optional headset view:** the human clarified that the game remains 2D even when used with 3D glasses. Retain the ecology model, 2D art and controls; a future compatible XR client could display the 2D canvas on an immersive virtual plane/layer, optionally mapping head turns to a deliberate view control. Do not convert the game into a 3D world or require stereo scene depth. The present game is 2D in a browser; no headset integration is implemented or tested.
+
+Godot documents [XR setup](https://docs.godotengine.org/en/stable/tutorials/xr/setting_up_xr.html) and its [WebXRInterface](https://docs.godotengine.org/en/stable/classes/class_webxrinterface.html). The documentation describes XR interface/camera/viewpoint architecture, browser export and runtime support/session lifecycle. These demonstrate a possible future path, not automatic compatibility or a ready-made 2D headset interface. A separate opt-in pilot needs actual compatible browser/headset tests; hand/controller input and optional head-turn mapping; comfort, child age-appropriate use, accessibility and a safe ordinary 2D fallback on failed/denied session or exit, preserving state. No unapproved tracking collection, camera access or external sharing.
+
+Actual AI review of these new additions is not yet obtained. The human direction is recorded; implementation and verification are open.
