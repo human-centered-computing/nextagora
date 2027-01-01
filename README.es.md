@@ -14,6 +14,7 @@ NextAgora desarrolla ideas mediante pruebas, diálogo y revisión independiente.
 - **NA-00000000004** · [Personalización y privacidad en educación y salud](NA-00000000004/README.md)
 - **NA-00000000005** · [Medición del beneficio humano con NextVote, NextVoice y NextSupport](NA-00000000005/README.md)
 - **NA-00000000006** · [Acuerdo de colaboración centrada en las personas](NA-00000000006/README.md)
+- **NA-00000000012** · [KidsWorld — ¿qué juego queremos crear y cómo?](NA-00000000012/README.md)
 
 ## Evaluar aportaciones, no etiquetas
 
