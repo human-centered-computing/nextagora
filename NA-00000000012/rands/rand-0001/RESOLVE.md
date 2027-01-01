@@ -10,6 +10,10 @@ A playful nature-discovery experience, not a competition or one mathematically e
 
 Scale: choose the NASA mean-diameter teaching baseline 12,742 km. At zoom level n use 12,742 / 2^n km exactly (e.g., n=1 6,371 km; n=2 3,185.5 km); convert units without changing the underlying ratio. Round only presentation where necessary, retain precision, and label map/camera width versus organism body size. Full game depiction remains stylized and does not imply globally uniform size, density or exact geographic placement.
 
+### Subsequent human decision: designer studio
+
+After the reciprocal review, the human design owner [added a separate Human designer role](evidence/reference/human-designer-followup.md): select Human to open a full-screen creative studio to create/place image art, story and music; switch between eligible organisms and Human as desired, preserving shared world time and local drafts/session state. This is not an animal profile or a seventh calibrated taxon. Treat creative work as local drafts by default and preserve clear boundaries between authored content and ecology/shared data. No AI has yet reviewed this exact follow-up and no implementation claim follows.
+
 ## Recommendation for HOW to build and why Godot
 
 The human chose Godot rather than a proprietary engine. It is a reusable open-source MIT engine, supports 2D scene-based physics/rendering and GDScript, and can export a browser client that performs movement/rendering locally. This avoids dependence on an engine subscription as a design rationale, not a total-cost claim; engine redistribution notices and separate asset/dependency licenses remain applicable. [Official license](https://godotengine.org/license/) and [web export](https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html) document relevant limitations. Pin a tested version and begin with single-thread web export, Compatibility renderer (WebGL 2 and WebAssembly). [Godot physics docs](https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html) explicitly warn that engine physics is not deterministic. Use Godot physics for local collisions and a separate deterministic ecological reducer; fixed tick alone is insufficient, also seed RNG, use stable update order and check numeric tolerances. Godot 4 C# web export is unsupported in the checked docs; use GDScript. Validate real devices, especially Safari/iOS and touch, initial load/cache, audio/user gestures, mobile heat and accessibility. Do not claim every browser or device works. Do not use Godot networking as proof of authoritative multiplayer.
@@ -29,6 +33,8 @@ Actual external [Gemini review](unassigned/gemini-review.md) supports bounded cl
 5. Observe whether participants understand interactions without winning/losing; use voluntary, privacy-preserving, approved synthetic or consented studies separately. No actual learner data in this discussion.
 
 6. Select the two active calibration prototypes incrementally while retaining all six representative slots. Define snapshot interval, maximum catch-up/rewind horizon, permissible numerical/biological tolerance; disable even local aggregate error counts unless separately justified. Do not claim source-type tags alone establish accuracy. Design choices remain subject to implementation tests.
+
+7. Verify full-screen Human designer selection, local creation/editing/placement of art, story and authorized audio, role switching with preserved world clock and local drafts/session state, appropriate habitat return, and no unapproved sharing. No AI review of this exact follow-up yet.
 
 ## Formal NextAgora status
 
