@@ -19,4 +19,4 @@ These are reference links supplied by the specialist, not an assertion that ever
 
 ## Consultation record
 
-[Gemini observed review and limits](../../unassigned/gemini-review.md); exact public-safe question in [round input](../../INPUT.md). [Claude actual external reply](../../unassigned/claude-counter-review.md). [Internal review provenance](../../unassigned/README.md). No private content, local project files, personal records or credentials were transmitted.
+[Gemini observed review and limits](../../unassigned/gemini-review.md); exact public-safe question in [round input](../../INPUT.md). [Claude actual external reply](../../unassigned/claude-counter-review.md). [Actual reciprocal Gemini review of Claude](gemini-reciprocal-review.md) (observed by a separate browser assistant; model selector Automatic, serving model unverified). [Internal review provenance](../../unassigned/README.md). No private content, local project files, personal records or credentials were transmitted.
